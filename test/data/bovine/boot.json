@@ -1,0 +1,18 @@
+{
+  "status": 1,
+  "data": {
+    "widgets": {
+      "235dbcca-3a0a-4622-a874-ce1dd5f36933": {
+        "status": 1,
+        "data": {
+          "app": "event-calendar",
+          "settings": {
+            "source": "4b93a4d6-3be7-4a05-a794-543e6227fbd2",
+            "events": []
+          },
+          "public_widget_token": "test-widget-token"
+        }
+      }
+    }
+  }
+}

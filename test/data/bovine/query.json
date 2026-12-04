@@ -1,0 +1,125 @@
+{
+  "payload": {
+    "upcoming": {
+      "none": [
+        {
+          "eventId": "c721a3c7-5d33-48ba-b781-cac6bb4d436d",
+          "occurrenceId": "c721a3c7-5d33-48ba-b781-cac6bb4d436d-1796349600000",
+          "start": {
+            "date": "2026-12-03",
+            "time": "21:00:00",
+            "type": "datetime"
+          },
+          "end": {
+            "date": "2026-12-04",
+            "time": "04:00:00",
+            "type": "datetime"
+          },
+          "timeZone": "America/Toronto"
+        },
+        {
+          "eventId": "7f07223c-b15d-4adb-ba45-55f119155c6a",
+          "occurrenceId": "7f07223c-b15d-4adb-ba45-55f119155c6a-1796436000000",
+          "start": {
+            "date": "2026-12-04",
+            "time": "21:00:00",
+            "type": "datetime"
+          },
+          "end": {
+            "date": "2026-12-05",
+            "time": "04:00:00",
+            "type": "datetime"
+          },
+          "timeZone": "America/Toronto"
+        },
+        {
+          "eventId": "36a3190f-caae-4ef6-95e5-13aced9aaa46",
+          "occurrenceId": "36a3190f-caae-4ef6-95e5-13aced9aaa46-1796954400000",
+          "start": {
+            "date": "2026-12-10",
+            "time": "21:00:00",
+            "type": "datetime"
+          },
+          "end": {
+            "date": "2026-12-11",
+            "time": "04:00:00",
+            "type": "datetime"
+          },
+          "timeZone": "America/Toronto"
+        },
+        {
+          "eventId": "fa1bfdbc-71eb-4905-9b31-099b040426cb",
+          "occurrenceId": "fa1bfdbc-71eb-4905-9b31-099b040426cb-1797040800000",
+          "start": {
+            "date": "2026-12-11",
+            "time": "21:00:00",
+            "type": "datetime"
+          },
+          "end": {
+            "date": "2026-12-12",
+            "time": "04:00:00",
+            "type": "datetime"
+          },
+          "timeZone": "America/Toronto"
+        },
+        {
+          "eventId": "b906049b-5236-4813-aacf-a09710a0ee13",
+          "occurrenceId": "b906049b-5236-4813-aacf-a09710a0ee13-1797127200000",
+          "start": {
+            "date": "2026-12-12",
+            "time": "21:00:00",
+            "type": "datetime"
+          },
+          "end": {
+            "date": "2026-12-13",
+            "time": "04:00:00",
+            "type": "datetime"
+          },
+          "timeZone": "America/Toronto"
+        },
+        {
+          "eventId": "db5b45a5-1d14-4ad3-a5cf-e368f3733bf1",
+          "occurrenceId": "db5b45a5-1d14-4ad3-a5cf-e368f3733bf1-1797645600000",
+          "start": {
+            "date": "2026-12-18",
+            "time": "21:00:00",
+            "type": "datetime"
+          },
+          "end": {
+            "date": "2026-12-19",
+            "time": "04:00:00",
+            "type": "datetime"
+          },
+          "timeZone": "America/Toronto"
+        },
+        {
+          "eventId": "6d1eac21-913d-41f4-abe5-83bb6cdfc789",
+          "occurrenceId": "6d1eac21-913d-41f4-abe5-83bb6cdfc789-1797732000000",
+          "start": {
+            "date": "2026-12-19",
+            "time": "21:00:00",
+            "type": "datetime"
+          },
+          "end": {
+            "date": "2026-12-20",
+            "time": "04:00:00",
+            "type": "datetime"
+          },
+          "timeZone": "America/Toronto"
+        }
+      ]
+    },
+    "past": [],
+    "pageInfo": {
+      "nextCursor": null,
+      "hasNextPage": false
+    },
+    "counts": {
+      "upcoming": 7,
+      "past": 111,
+      "total": 118
+    }
+  },
+  "code": 200,
+  "message": ""
+}

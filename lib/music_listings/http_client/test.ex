@@ -73,6 +73,12 @@ defmodule MusicListings.HttpClient.Test do
 
   defp fixtures do
     [
+      # Bovine Sex Club - its Elfsight widget's boot response, and the
+      # occurrences and events from the widget's source
+      {"core.service.elfsight.com/p/boot/?page=https%3A%2F%2Fwww.bovinesexclub.com",
+       "bovine/boot.json"},
+      {"sources/4b93a4d6-3be7-4a05-a794-543e6227fbd2/query?", "bovine/query.json"},
+      {"sources/4b93a4d6-3be7-4a05-a794-543e6227fbd2/items?", "bovine/items.json"},
       # Massey Hall, Roy Thomson Hall and TD Music Hall - an event's details
       # page, as a browser renders it (see MhRthTdmhParser.showings/1)
       {"roythomsonhall.mhrth.com/tickets/", "roy_thomson_hall/detail.html"},
