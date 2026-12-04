@@ -5,6 +5,8 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParserTest do
   alias MusicListings.Parsing.Price
   alias MusicListings.Parsing.VenueParsers.HemingwaysParser
 
+  # Dates without a year have it inferred relative to the test env's mock date
+  # of 2024-08-01, making those events 2024 dates; dates with a year use it.
   setup do
     index_file_path = Path.expand("#{File.cwd!()}/test/data/hemingways/index.html")
     index_html = File.read!(index_file_path)
@@ -17,24 +19,17 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParserTest do
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "https://hemingways.to/events" == HemingwaysParser.source_url()
+      assert "https://controlcenter.oneduck.ca/embed/events/hemingways" ==
+               HemingwaysParser.source_url()
     end
   end
 
   describe "events/1" do
     test "returns only the live music events", %{events: events} do
-      assert 11 == Enum.count(events)
+      assert 26 == Enum.count(events)
 
-      assert [] ==
-               events
-               |> Enum.map(&HemingwaysParser.event_title/1)
-               |> Enum.filter(&(&1 =~ ~r/trivia|nations championship|thanksgiving/i))
-    end
-
-    test "has a unique id for each event", %{events: events} do
-      ids = Enum.map(events, &HemingwaysParser.event_id/1)
-
-      assert ids == Enum.uniq(ids)
+      titles = Enum.map(events, &HemingwaysParser.event_title/1)
+      refute Enum.any?(titles, &(&1 =~ ~r/trivia|ufc|boxing|christmas/i))
     end
   end
 
@@ -46,34 +41,40 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParserTest do
 
   describe "event_id/1" do
     test "returns event id", %{event: event} do
-      assert "23867" == HemingwaysParser.event_id(event)
+      assert "hemingways_oneduck_48" == HemingwaysParser.event_id(event)
     end
   end
 
   describe "ignored_event_id/1" do
     test "returns ignored event id", %{event: event} do
-      assert "23867" == HemingwaysParser.ignored_event_id(event)
+      assert "hemingways_oneduck_48" == HemingwaysParser.ignored_event_id(event)
     end
   end
 
   describe "event_title/1" do
     test "returns the title without the live music prefix", %{event: event} do
-      assert "Bailey Jordan-Neil" == HemingwaysParser.event_title(event)
+      assert "Dan Kosub" == HemingwaysParser.event_title(event)
     end
   end
 
   describe "performers/1" do
     test "returns the event performers", %{event: event} do
-      assert %Performers{
-               headliner: "Bailey Jordan-Neil",
-               openers: []
-             } == HemingwaysParser.performers(event)
+      assert %Performers{headliner: "Dan Kosub", openers: []} ==
+               HemingwaysParser.performers(event)
     end
   end
 
   describe "event_date/1" do
     test "returns the event date", %{event: event} do
-      assert ~D[2024-11-06] == HemingwaysParser.event_date(event)
+      assert ~D[2024-12-03] == HemingwaysParser.event_date(event)
+    end
+
+    test "reads a date with an abbreviated weekday", %{events: events} do
+      # listed as "Fri, Jan 8, 2027 · 9:00 pm – Sat, Jan 9, 2027 · 11:45 pm"
+      event = Enum.find(events, &(HemingwaysParser.event_title(&1) == "Jeff Eager"))
+
+      assert ~D[2027-01-08] == HemingwaysParser.event_date(event)
+      assert ~T[21:00:00] == HemingwaysParser.event_time(event)
     end
   end
 
@@ -84,14 +85,14 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParserTest do
   end
 
   describe "event_time/1" do
-    test "returns the event start time", %{event: event} do
-      assert ~T[21:00:00] == HemingwaysParser.event_time(event)
+    test "returns the start time", %{event: event} do
+      assert ~T[20:00:00] == HemingwaysParser.event_time(event)
     end
   end
 
   describe "price/1" do
-    test "returns the event price", %{event: event} do
-      assert %Price{format: :unknown, hi: nil, lo: nil} == HemingwaysParser.price(event)
+    test "returns unknown", %{event: event} do
+      assert Price.unknown() == HemingwaysParser.price(event)
     end
   end
 
@@ -102,14 +103,14 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParserTest do
   end
 
   describe "ticket_url/1" do
-    test "returns the event ticket url", %{event: event} do
+    test "returns nil when there are no tickets", %{event: event} do
       assert nil == HemingwaysParser.ticket_url(event)
     end
   end
 
   describe "details_url/1" do
-    test "returns the event details url without the empty query string", %{event: event} do
-      assert "https://hemingways.to/events/23867/live-music-colin-jennison-copy-9" ==
+    test "returns the event's page", %{event: event} do
+      assert "https://controlcenter.oneduck.ca/embed/events/hemingways/48" ==
                HemingwaysParser.details_url(event)
     end
   end

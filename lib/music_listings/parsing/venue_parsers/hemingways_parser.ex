@@ -2,45 +2,40 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParser do
   @moduledoc """
   Parser for extracting events from https://hemingways.to/events
 
-  The site is on Sociavore and renders all of its events into one page.  Only
-  the cards in the "Live Music" category are of interest, the rest are sports,
-  trivia and the like.  Posts are copied from older ones, so a slug can name some
-  other act or even another kind of event: go by the category and the numeric id.
+  The site's events are in a OneDuck widget (see `OneDuckParser`).  Only the
+  events in the "Live Music" category are of interest, the rest are sports,
+  trivia and the like (some uncategorised, so it's not enough to drop the
+  non-music categories).  Titles are prefixed "Live Music: ", which is dropped.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
-  import Meeseeks.CSS
-
-  alias MusicListings.HttpClient
-  alias MusicListings.Parsing.ParseHelpers
   alias MusicListings.Parsing.Performers
-  alias MusicListings.Parsing.Price
-  alias MusicListings.Parsing.Selectors
+  alias MusicListings.Parsing.VenueParsers.BaseParsers.OneDuckParser
 
-  @base_url "https://hemingways.to"
+  @venue_name "hemingways"
+  @slug "hemingways"
   @title_prefix_regex ~r/^live music\s*[-–—:]\s*/i
 
   @impl true
-  def source_url, do: "#{@base_url}/events"
+  def source_url, do: OneDuckParser.source_url(@slug)
 
   @impl true
-  def retrieve_events_fun do
-    fn url -> HttpClient.get(url) end
-  end
+  defdelegate retrieve_events_fun, to: OneDuckParser
 
   @impl true
   def events(body) do
-    Selectors.all_matches(body, css(".event-container[data-events-category*='Live Music']"))
+    body
+    |> OneDuckParser.events()
+    |> Enum.filter(fn event ->
+      Enum.any?(event.categories, &(String.downcase(&1) == "live music"))
+    end)
   end
 
   @impl true
-  def next_page_url(_body, _current_url), do: nil
+  defdelegate next_page_url(body, current_url), to: OneDuckParser
 
   @impl true
-  def event_id(event) do
-    [_path, id] = Regex.run(~r{^/events/(\d+)/}, event_path(event))
-    id
-  end
+  def event_id(event), do: OneDuckParser.event_id(@venue_name, event)
 
   @impl true
   def ignored_event_id(event), do: event_id(event)
@@ -48,7 +43,7 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParser do
   @impl true
   def event_title(event) do
     event
-    |> Selectors.text(css(".event__title"))
+    |> OneDuckParser.event_title()
     |> String.replace(@title_prefix_regex, "")
   end
 
@@ -59,47 +54,23 @@ defmodule MusicListings.Parsing.VenueParsers.HemingwaysParser do
   end
 
   @impl true
-  def event_date(event) do
-    [_day_of_week, month_string, day_string | _times] = date_parts(event)
-
-    {:ok, date} = ParseHelpers.build_date_from_month_day_strings(month_string, day_string)
-    date
-  end
+  defdelegate event_date(event), to: OneDuckParser
 
   @impl true
-  def additional_dates(_event), do: []
+  defdelegate additional_dates(event), to: OneDuckParser
 
   @impl true
-  def event_time(event) do
-    [_day_of_week, _month_string, _day_string | times] = date_parts(event)
-
-    times
-    |> List.first()
-    |> ParseHelpers.time_from_time_string()
-  end
+  defdelegate event_time(event), to: OneDuckParser
 
   @impl true
-  def price(_event), do: Price.unknown()
+  defdelegate price(event), to: OneDuckParser
 
   @impl true
-  def age_restriction(_event), do: :unknown
+  defdelegate age_restriction(event), to: OneDuckParser
 
   @impl true
-  def ticket_url(_event), do: nil
+  defdelegate ticket_url(event), to: OneDuckParser
 
   @impl true
-  def details_url(event), do: "#{@base_url}#{event_path(event)}"
-
-  # i.e. "Friday, Nov 06  9:00pm - 11:45pm"
-  defp date_parts(event) do
-    event
-    |> Selectors.text(css(".event__date"))
-    |> String.split()
-  end
-
-  defp event_path(event) do
-    event
-    |> Selectors.url(css("a.event__title"))
-    |> String.trim_trailing("?")
-  end
+  defdelegate details_url(event), to: OneDuckParser
 end
