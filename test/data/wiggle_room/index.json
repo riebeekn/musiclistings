@@ -1,0 +1,2589 @@
+{
+  "events": [
+    {
+      "id": 30473,
+      "global_id": "wiggleroomtoronto.com?id=30473",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30473"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-10-22 14:31:01",
+      "date_utc": "2026-10-22 18:31:01",
+      "modified": "2026-12-04 14:01:18",
+      "modified_utc": "2026-12-04 19:01:18",
+      "url": "https://wiggleroomtoronto.com/event/wr-records-marc-depulse-ger-tyler-hill-release-party/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30473",
+      "title": "WR Records: Marc DePulse [GER] &#038; Tyler Hill | 4AM LAST CALL",
+      "description": "<p>Fri Dec 4: <a href=\"https://soundcloud.com/marc-depulse\" target=\"_blank\" rel=\"noopener\">Marc DePulse</a> [Germany]<br />\nTyler Hill | RandomDoug | Anthony Cole | CRISTI:ANA</p>\n<p>Hailing from Leipzig, Germany, Marc DePulse is an internationally respected DJ and producer known for his signature blend of melodic house, indie dance and driving underground grooves. He&#8217;s been rocking it for over 25 years in electronic music with  hundreds of releases on respected labels including Diynamic, Einmusika and Katermukke, and now Wiggle Room Records.</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2490607\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $20<br />\nThe Wiggler: $25</p>\n<p>Performances:<br />\n10-11:30  Anthony Cole<br />\n11:30-1  RandomDoug<br />\n1-3:30  MARC DEPULSE<br />\n3:30-close  Tyler Hill<br />\nVJ Amir Nian</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats<br />\nOptions for prepaid table/ticket packages (ONE ticket = everything mentioned):</p>\n<p>1) The 3rd Wheel: $363<br />\nincludes: 3 General Admissions; 1 Bottle of Stoli Vodka</p>\n<p>2) Regular Package: $700<br />\nincludes: 6 General Admissions; 2 Regular Bottles of Choice (may email wigglyevents@gmail.com to specify choice)</p>\n<p>3) Premium Package: $900<br />\nincludes: 6 General Admissions; 2 Premium Bottles of Choice (email wigglyevents@gmail.com to specify choice)</p>\n<p>To Arrange Special Packages &#8211; wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>hosted by:  Wiggle Room Records; Wiggly Events; R&R; and Wiggle Room Toronto; Sunshine Frequencies; OG Entertainment </p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "wr-records-marc-depulse-ger-tyler-hill-release-party",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party.jpg",
+        "id": 31350,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 142739,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 28451,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 116942,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 21296,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 81073,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 17352,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 32127,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 33015,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 17352,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/marc-depulse-tyler-hill-wiggleroom-release-party-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-04 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-05 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-05 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-05 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2490607",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30690,
+      "global_id": "wiggleroomtoronto.com?id=30690",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30690"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-11 13:18:56",
+      "date_utc": "2026-11-11 18:18:56",
+      "modified": "2026-11-11 13:18:56",
+      "modified_utc": "2026-11-11 18:18:56",
+      "url": "https://wiggleroomtoronto.com/event/rise-essel-toolroom/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30690",
+      "title": "RISE: ESSEL [Toolroom]",
+      "description": "<p>Sat Dec 5:  ESSEL [UK]<br />\n3DAH! | SHERA | MIZ MEGS | Melanie Sutherland</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2527478\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $25<br />\nThe Wiggler: $30</p>\n<p>RISE &#8211; proper house music with DJs who know how to move a room.<br />\nBuilt with intention — creating space, shifting balance, and pushing the culture forward without making a spectacle of it.<br />\nWiggle Room is a Safer Dance Space, where respect on the floor matters as much as what comes through the speakers.<br />\nCome for the music. Stay for the energy.<br />\n~ RISE ~<br />\nStraight from the UK and signed to the iconic Toolroom Records, ESSEL brings her signature sound and dancefloor energy to Toronto. Get ready for a proper night of bouncy house music!</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2527478\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $25<br />\nThe Wiggler: $30</p>\n<p>Performances:<br />\n10-12 Melanie Sutherland<br />\n12-1 Shera<br />\n1-2 ESSEL<br />\n2-3 3DAH!<br />\n3-close Miz Megs</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats<br />\nOptions for prepaid table/ticket packages (ONE ticket = everything mentioned):</p>\n<p>To Arrange Special Packages: wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>Hosted by:  1lvl1 Entertainment; Wiggly Events; Wiggle Room Toronto; Sunshine Frequencies; RISE</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "rise-essel-toolroom",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5.jpg",
+        "id": 30692,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 114601,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 26498,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 96374,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 19931,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 67168,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 16971,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 27797,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 29932,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 16971,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/essel-rise-home-of-bouncy-beats-dec-5-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-05 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-06 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-06 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-06 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2527478",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30627,
+      "global_id": "wiggleroomtoronto.com?id=30627",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30627"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-06 11:46:51",
+      "date_utc": "2026-11-06 16:46:51",
+      "modified": "2026-11-06 11:46:51",
+      "modified_utc": "2026-11-06 16:46:51",
+      "url": "https://wiggleroomtoronto.com/event/sunday-service-chris-campos-manzone-strong/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30627",
+      "title": "Sunday SerVice: Chris Campos | Manzone &#038; Strong",
+      "description": "<p>Thank Goodness It&#8217;s Sunday 🙂</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2518444\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nThe Wiggler: $23 (includes Coat or Bag Check)<br />\nDo you know who I am? (FREE before 10pm)</p>\n<p>Put on your Sunday best, sip your tips, or ride that bender.  Join us for a late check-out and reset your week at Wiggle Room at the Industry Weekly Social.</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats</p>\n<p>Every funky Sunday funday, at your service!<br />\nwith Toronto&#8217;s finest: MANZONE &#038; STRONG and the Wiggly family.<br />\nCOMPLIMENTARY Entry before 10pm with RSVP<br />\nOpen at 8pm  ~ $6 Vodka &#038; Beer specials before 11pm</p>\n<p>it&#8217;s a Sunday thang&#8230;</p>\n<p>Sun Dec 6 : Chris Campos |  Manzone &#038; Strong |  Elyx | missKriss</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2518444\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nThe Wiggler: $23 (includes Coat or Bag Check)<br />\nDo you know who I am? (FREE before 10pm)</p>\n<p>Performers:<br />\n8-9:30  Elyx<br />\n9:30-11  missKriss<br />\n11-2  CHRIS CAMPOS<br />\n2-close Manzone &#038; Strong<br />\nVJ Amir Nian</p>\n<p>To Arrange Special Packages &#038; Table Reservations &#8211; wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n19+ event</p>\n<p>Hosted by:  Toronto House Community / Wiggly Events /  Manzone &#038; Strong / Sunshine Frequencies / Wiggle Room Toronto</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Tyler Hill,  DTM (coat check), and Monique (bar) are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "sunday-service-chris-campos-manzone-strong",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto.jpg",
+        "id": 30628,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 126199,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 27980,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 103816,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 21216,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 72218,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 18028,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 29975,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 31900,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 18028,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/chris-campos-dj-sunday-service-wiggle-room-toronto-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-06 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-07 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "07",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-07 01:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "07",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-07 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "07",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2518444",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 31025,
+      "global_id": "wiggleroomtoronto.com?id=31025",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=31025"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-25 13:36:50",
+      "date_utc": "2026-11-25 18:36:50",
+      "modified": "2026-11-25 14:11:43",
+      "modified_utc": "2026-11-25 19:11:43",
+      "url": "https://wiggleroomtoronto.com/event/kitty-cat-soiree/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/31025",
+      "title": "Kitty Cat Soiree",
+      "description": "<p>Fri Dec 11:  Kitty Cat Soiree<br />\nHolly Housecat [bday] | CorVett | Barroness | Phoenesse | Dick Diamonds | Chris LVck | Martino Eduardo</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2554346\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $15<br />\nThe Wiggler: $20</p>\n<p>Performances:<br />\n10-11 Phoenesse<br />\n11-12 Dick Diamonds<br />\n12-1 Holly Housecat<br />\n1-2 Barroness<br />\n2-3 Chris LVck<br />\n3-4 CorVett<br />\n4-5 Martino Eduardo</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats</p>\n<p>To Arrange Special Packages: wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>Hosted by:   Wiggly Events; Wiggle Room Toronto; Sunshine Frequencies; Holly Housecat</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "kitty-cat-soiree",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02.jpg",
+        "id": 31026,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 152319,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 31134,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 119522,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 23731,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 82971,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 20484,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 32814,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 34692,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 20484,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/12_Dec11_KittyCatSoiree-02-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-11 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "11",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-12 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-12 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-12 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2554346",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30496,
+      "global_id": "wiggleroomtoronto.com?id=30496",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30496"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-10-23 16:10:46",
+      "date_utc": "2026-10-23 20:10:46",
+      "modified": "2026-12-04 12:44:09",
+      "modified_utc": "2026-12-04 17:44:09",
+      "url": "https://wiggleroomtoronto.com/event/nervous-records-mike-nervous-mandiz-extended-set/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30496",
+      "title": "Nervous Records: MIKE NERVOUS &#038; MANDIZ [Extended Set]",
+      "description": "<p>Sat Dec 12:  MIKE NERVOUS &#038; MANDIZ [Extended Set]<br />\nTyler Hill  | Nour</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2492667\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $25<br />\nThe Wiggler: $30</p>\n<p>Straight outta NYC, Mike Nervous, label boss of the legendary Nervous Records and a true OG of the dance music scene, goes back-to-back with Montreal’s rising talent Mandiz, bringing fresh energy and serious heat to the dance floor.  </p>\n<p>Get ready for an extended B2B set where NYC house music history meets the next wave of underground talent. With Mandiz holding down a bi-monthly residency at Wiggle Room, this is a link-up built for the heads, the dancers, and everyone who lives for the bouncy beats.</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2492667\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $25<br />\nThe Wiggler: $30</p>\n<p><strong>Performances:</strong><br />\n10-11:30 Nour<br />\n11:30-1 Tyler Hill<br />\n1-1:30  Mike Nervous<br />\n1:30-2  Mandiz<br />\n2-close  Mike Nervous b2b Mandiz</p>\n<p><div class=\"ose-youtube ose-uid-9e9497b7480890b0e3bc897e934e7a60 ose-embedpress-responsive\" style=\"width:600px; height:550px; max-height:550px; max-width:100%; display:inline-block;\" data-embed-type=\"Youtube\"><iframe loading=\"lazy\" allowFullScreen=\"true\" width=\"600\" height=\"550\" src=\"https://www.youtube.com/embed/EbVW41yl8Zo?feature=oembed&color=red&rel=0&controls=1&start=&end=&fs=0&iv_load_policy=0&autoplay=0&mute=0&modestbranding=0&cc_load_policy=1&playsinline=1\" frameborder=\"0\" allow=\"accelerometer; encrypted-media;accelerometer;autoplay;clipboard-write;gyroscope;picture-in-picture clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen referrerpolicy=\"origin\"></iframe></div></p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats<br />\nOptions for prepaid table/ticket packages (ONE ticket = everything mentioned):</p>\n<p>1) The 3rd Wheel: $363<br />\nIncludes: 3 General Admissions; 1 Bottle of Stoli Vodka</p>\n<p>2) Regular Package: $700<br />\nIncludes: 6 General Admissions; 2 Regular Bottles of Choice (may email wigglyevents@gmail.com to specify choice)</p>\n<p>3) Premium Package: $900<br />\nIncludes: 6 General Admissions; 2 Premium Bottles of Choice (email wigglyevents@gmail.com to specify choice)</p>\n<p>To Arrange Special Packages: wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>Hosted by:  1lvl1 Entertainment; Wiggly Events; Wiggle Room Toronto; Sunshine Frequencies; Toronto House Community</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "nervous-records-mike-nervous-mandiz-extended-set",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02.jpg",
+        "id": 30497,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 288371,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 40754,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 216444,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 29182,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 140172,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 23662,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 44987,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 47664,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 23662,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec12_MikeNervousMandiz-02-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-12 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-13 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-13 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-13 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2492667",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30699,
+      "global_id": "wiggleroomtoronto.com?id=30699",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30699"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-12 14:04:46",
+      "date_utc": "2026-11-12 19:04:46",
+      "modified": "2026-11-20 14:28:12",
+      "modified_utc": "2026-11-20 19:28:12",
+      "url": "https://wiggleroomtoronto.com/event/sunday-service-mark-farina-mushroom-jazz-to-house-extended-set-3/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30699",
+      "title": "Sunday SerVice: MARK FARINA [Mushroom Jazz to House Extended Set",
+      "description": "<p>Thank Goodness It&#8217;s Sunday 🙂</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2529863\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nDo You Know Who I Am? (FREE Entry before 9pm)<br />\nSuper Early Wiggler: $25<br />\nThe Wiggler: $30</p>\n<p>Toronto, you already know what happens when Mark Farina takes us on this journey. Every time he&#8217;s brought this special set to Wiggle Room, we&#8217;ve SOLD OUT!</p>\n<p>Get ready for a truly unforgettable musical experience. Mark starts things off deep in his signature Mushroom Jazz territory, weaving together eclectic sounds, jazzy grooves, soulful rhythms and unexpected musical gems. Then, as the hours roll by, he gradually turns up the energy, building the vibe into the irresistible, bouncy house music we all love.</p>\n<p>It&#8217;s a musical journey that unfolds naturally, taking you from trippy grooves to full-on dance floor euphoria.</p>\n<p>Put on your Sunday best, sip your tips, or ride that bender.  Join us for a late check-out and reset your week at Wiggle Room at the Industry Weekly Social.</p>\n<p>Every funky Sunday funday, at your service!<br />\nwith Toronto&#8217;s finest: MANZONE &#038; STRONG and the Wiggly family.<br />\nCOMPLIMENTARY Entry before 9pm with RSVP<br />\nOpen at 8pm </p>\n<p>it&#8217;s a Sunday thang&#8230;</p>\n<p>Sun Dec 13:  MARK FARINA | Manzone &#038; Strong | Mr Haze<br />\nLast year, when Mark Farina played at Sunday SerVice, we were sold out, and we anticipate a sold-out show again.  Please get your tickets in advance and arrive early.</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2529863\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nDo You Know Who I Am? (FREE Entry before 9pm)<br />\nSuper Early Wiggler: $25<br />\nThe Wiggler: $30</p>\n<p><strong>Performers:</strong><br />\n8-9:30:   Mr Haze<br />\n9:30-11: MARK FARINA (Mushroom Jazz)<br />\n11-1+:  MARK FARINA (House)<br />\n-close:  Manzone &#038; Strong<br />\nVJ Amir Nian</p>\n<p><div class=\"ose-youtube ose-uid-806b378e4c4835f47b07dbf2a4f96beb ose-embedpress-responsive\" style=\"width:600px; height:550px; max-height:550px; max-width:100%; display:inline-block;\" data-embed-type=\"Youtube\"><iframe loading=\"lazy\" allowFullScreen=\"true\" width=\"600\" height=\"550\" src=\"https://www.youtube.com/embed/bog3HMRdVW8?feature=oembed&color=red&rel=0&controls=1&start=&end=&fs=0&iv_load_policy=0&autoplay=0&mute=0&modestbranding=0&cc_load_policy=1&playsinline=1\" frameborder=\"0\" allow=\"accelerometer; encrypted-media;accelerometer;autoplay;clipboard-write;gyroscope;picture-in-picture clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen referrerpolicy=\"origin\"></iframe></div></p>\n<p>To Arrange Special Packages &#038; Table Reservations &#8211; wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n19+ event</p>\n<p>hosted by:  Toronto House Community / Wiggly Events /  Manzone &#038; Strong / Wiggle Room Toronto</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Tyler Hill,  DTM (coat check), Mitch (lead security), and Monique or Jen (bar) are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "sunday-service-mark-farina-mushroom-jazz-to-house-extended-set-3",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto.jpg",
+        "id": 30700,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 127803,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 27726,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 104150,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 20600,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 72563,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 17655,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 28597,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 31723,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 17655,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/mark-farina-dj-set-sunday-service-toronto-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-13 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-14 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "14",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-14 01:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "14",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-14 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "14",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2529863",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30532,
+      "global_id": "wiggleroomtoronto.com?id=30532",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30532"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-10-29 11:37:58",
+      "date_utc": "2026-10-29 15:37:58",
+      "modified": "2026-10-30 13:02:35",
+      "modified_utc": "2026-10-30 17:02:35",
+      "url": "https://wiggleroomtoronto.com/event/tribal-bounce-saeed-younan-wr-records-release-party/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30532",
+      "title": "Tribal &#038; Bounce: SAEED YOUNAN | WR Records Release Party",
+      "description": "<p>Sat Dec 19: SAEED YOUNAN<br />\nTAKiN | 3ROC | Melanie Sutherland [bday beats]</p>\n<p>Tribal house master Saeed Younan lands at Wiggle Room Toronto for a special release party celebrating his debut release on Wiggle Room Records.  Founder of the renowned Younan Records, Saeed returns to Wiggle Room to bring the tribal rhythms, hypnotic grooves and dance floor fire he’s known for.  He will be joined by Wiggle Room label boss TAKiN, along with 3ROC and birthday beats from Melanie Sutherland.</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2502680\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $20<br />\nThe Wiggler: $25</p>\n<p>Performances:<br />\n10-12  Melanie Sutherland [bday]<br />\n12-1  TAKiN<br />\n1-4   SAEED YOUNAN<br />\n4-close  3ROC<br />\nVJ Amir Nian</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats<br />\nOptions for prepaid table/ticket packages (ONE ticket = everything mentioned):</p>\n<p>1) The 3rd Wheel: $363<br />\nincludes: 3 General Admissions; 1 Bottle of Stoli Vodka</p>\n<p>2) Regular Package: $700<br />\nincludes: 6 General Admissions; 2 Regular Bottles of Choice (may email wigglyevents@gmail.com to specify choice)</p>\n<p>3) Premium Package: $900<br />\nincludes: 6 General Admissions; 2 Premium Bottles of Choice (email wigglyevents@gmail.com to specify choice)</p>\n<p>To Arrange Special Packages &#8211; wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>hosted by:  Wiggle Room Records; 1lvl1 Entertainment; Wiggly Events; and Wiggle Room Toronto; Sunshine Frequencies; OG Entertainment </p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "tribal-bounce-saeed-younan-wr-records-release-party",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1.jpg",
+        "id": 30546,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 197180,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 44360,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 162835,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 32973,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 114008,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 28466,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 44585,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 49917,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 28466,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/10/12_Dec19_SaeedYounan-02-1-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-19 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-20 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-20 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-20 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2502680",
+      "show_map": true,
+      "show_map_link": false,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30734,
+      "global_id": "wiggleroomtoronto.com?id=30734",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30734"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-17 14:21:01",
+      "date_utc": "2026-11-17 19:21:01",
+      "modified": "2026-11-17 14:29:23",
+      "modified_utc": "2026-11-17 19:29:23",
+      "url": "https://wiggleroomtoronto.com/event/sunday-service-wigglys-annual-holiday-toy-drive-bring-your-kids-to-the-rave/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30734",
+      "title": "Sunday SerVice: Wiggly&#8217;s Annual Holiday Toy Drive + Bring Your Kids To The Rave",
+      "description": "<p>Thank Goodness It&#8217;s Sunday 🙂<br />\nWIGGLY&#8217;S ANNUAL HOLIDAY PARTY &#038; TOY DRIVE!</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2538853\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nDo You Know Who I Am? (FREE Entry before 10pm)<br />\nThe Wiggler: $23</p>\n<p>BRING A TOY, SPREAD SOME JOY, AND GET WIGGLY!</p>\n<p>It&#8217;s that magical time of year again when the Wiggly family comes together to celebrate the holidays, give back to our community, and dance the night away!</p>\n<p>Every year, our amazing community collects more toys than the year before, and this year we&#8217;re determined to SMASH LAST YEAR&#8217;S RECORD!  We suggest an unwrapped toy.</p>\n<p>This year we partnered up with our friends at the Red Door Family Shelter.  All toys collected will be donated to Red Door Family Shelter, helping organize birthday parties for children living in local shelters. Let&#8217;s make sure every child gets to feel special on their birthday!</p>\n<p>6 PM – 10 PM | FAMILY HOLIDAY FUN!</p>\n<p>Bring the little Wigglers! Kids are welcome with a parent or guardian. Enjoy special holiday mocktails, festive cheer, and rumour has it&#8230; SANTA might even make an appearance!</p>\n<p>10 PM – EARLY MONDAY MORNING | LET&#8217;S GET WIGGLY!</p>\n<p>Once the little ones head home, the party kicks into high gear with BOUNCY BEATS, holiday mischief, and a dance floor full of Wiggly love!</p>\n<p>BOUNCY BEATS TILL EARLY MONDAY MORNING!</p>\n<p>Put on your Sunday best, sip your tips, or ride that bender.  Join us for a late check-out and reset your week at Wiggle Room at the Industry Weekly Social.</p>\n<p>Every funky Sunday funday, at your service!<br />\nwith Toronto&#8217;s finest: MANZONE &#038; STRONG and the Wiggly family.<br />\nCOMPLIMENTARY Entry before 10pm with RSVP<br />\nOpen at 6 pm  ~ $6 Vodka &#038; Beer specials before 11pm<br />\n+ Wellness Cabin by Sacred Hands</p>\n<p>it&#8217;s a Sunday thang&#8230;</p>\n<p>Sun Dec 20:  Manzone &#038; Strong | TAKiN | Tyler Hill | Barroness | Nikki Atana | Paolo | ﻿Dick Diamonds &#038; Wiley Coyote | Louise Nox | ﻿Queen GaGa</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2538853\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nDo You Know Who I Am? (FREE Entry before 10pm)<br />\nThe Wiggler: $23</p>\n<p>Performers:<br />\n6-7 Louise Nox<br />\n7-8 Queen GaGa<br />\n8-9 Barroness<br />\n9-10:30  Wiley Coyote &#038; Dick Diamonds<br />\n10:30-12 Paolo &#038; Nikki Atana<br />\n12-1 TAKiN<br />\n1-2 Tyler Hill<br />\n2-close Manzone &#038; Strong<br />\nVJ Amir Nian</p>\n<p>To Arrange Special Packages &#038; Table Reservations &#8211; wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n19+ event</p>\n<p>hosted by:  Toronto House Community / Wiggly Events /  Manzone &#038; Strong / Wiggle Room Toronto</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Tyler Hill,  DTM (coat check), and Monique  (bar) are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "sunday-service-wigglys-annual-holiday-toy-drive-bring-your-kids-to-the-rave",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom.jpg",
+        "id": 30735,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 216784,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 37141,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 176182,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 26687,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 119602,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 21269,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 42071,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 44021,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 21269,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-kids-rave-toy-drive-wiggleroom-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-20 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-21 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "21",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-21 01:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "21",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-21 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "21",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2538853",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30584,
+      "global_id": "wiggleroomtoronto.com?id=30584",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30584"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-04 18:55:44",
+      "date_utc": "2026-11-04 23:55:44",
+      "modified": "2026-11-04 18:55:44",
+      "modified_utc": "2026-11-04 23:55:44",
+      "url": "https://wiggleroomtoronto.com/event/boxing-day-special-kenny-glasgow-house-set/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30584",
+      "title": "Boxing Day Special: KENNY GLASGOW [House Set]",
+      "description": "<p>Sat Dec 26:  KENNY GLASGOW<br />\nManzone &#038; Strong | TAKiN | Nour</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2514056\" target=\"_blank\" rel=\"noopener\">Advance Tickets [Boxing Day pricing]:</a><br />\nEarly Wiggler: $15<br />\nThe Wiggler: $20</p>\n<p>Hometown hero KENNY GLASGOW returns to Wiggle Room for our annual Boxing Day Beats playing a special house set.  Toronto&#8217;s finest on this lineup, including Manzone &#038; Strong, TAKiN, and opening vibes by Nour.</p>\n<p>Performances:<br />\n10-12  NOUR<br />\n12-1  TAKiN<br />\n1-3  KENNY GLASGOW<br />\n3-close  Manzone &#038; Strong</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats<br />\nOptions for prepaid table/ticket packages (ONE ticket = everything mentioned):</p>\n<p>1) The 3rd Wheel: $363<br />\nIncludes: 3 General Admissions; 1 Bottle of Stoli Vodka</p>\n<p>2) Regular Package: $700<br />\nIncludes: 6 General Admissions; 2 Regular Bottles of Choice (may email wigglyevents@gmail.com to specify choice)</p>\n<p>3) Premium Package: $900<br />\nIncludes: 6 General Admissions; 2 Premium Bottles of Choice (email wigglyevents@gmail.com to specify choice)</p>\n<p>To Arrange Special Packages: wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>Hosted by:   Wiggly Events; Wiggle Room Toronto; Sunshine Frequencies; OG Entertainment </p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "boxing-day-special-kenny-glasgow-house-set",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room.jpg",
+        "id": 30586,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 178991,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 43116,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 149844,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 32923,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 106436,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 28400,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 44559,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 48155,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 28400,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/kenny-glasgow-boxing-day-wiggle-room-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-26 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "26",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-27 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-27 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-27 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2514056",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30713,
+      "global_id": "wiggleroomtoronto.com?id=30713",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30713"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-13 12:36:41",
+      "date_utc": "2026-11-13 17:36:41",
+      "modified": "2026-11-13 12:36:41",
+      "modified_utc": "2026-11-13 17:36:41",
+      "url": "https://wiggleroomtoronto.com/event/sunday-service-digiram-buf-manzone-strong/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30713",
+      "title": "Sunday SerVice: Digiram [Buf] | Manzone &#038; Strong",
+      "description": "<p>Thank Goodness It&#8217;s Sunday 🙂</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2531613\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nThe Wiggler: $23<br />\nDo you know who I am? (FREE before 10pm)</p>\n<p>Put on your Sunday best, sip your tips, or ride that bender.  Join us for a late check-out and reset your week at Wiggle Room at the Industry Weekly Social.</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats</p>\n<p>Every funky Sunday funday, at your service!<br />\nwith Toronto&#8217;s finest: MANZONE &#038; STRONG and the Wiggly family.<br />\nCOMPLIMENTARY Entry before 10pm with RSVP<br />\nOpen at 8pm</p>\n<p>it&#8217;s a Sunday thang&#8230;</p>\n<p>Sun Dec 27:  Digiram [Buffalo]  | Manzone &#038; Strong | Barroness | KTD</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2531613\" target=\"_blank\" rel=\"noopener\">RSVP &#038; Advance Tickets:</a><br />\nThe Wiggler: $23<br />\nDo you know who I am? (FREE before 10pm)</p>\n<p>Performers:<br />\n8-9:30  ASLI<br />\n9:30-12   Tyler Hill<br />\n12-2  DIGIRAM<br />\n2-close Manzone &#038; Strong<br />\nVJ Amir Nian</p>\n<p>To Arrange Special Packages &#038; Table Reservations &#8211; wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n19+ event</p>\n<p>Hosted by:  Toronto House Community / Wiggly Events /  Manzone &#038; Strong / Sunshine Frequencies / Wiggle Room Toronto</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Tyler Hill,  DTM (coat check), and Monique (bar) are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "sunday-service-digiram-buf-manzone-strong",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup.jpg",
+        "id": 30714,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 122828,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 28288,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 100857,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 21488,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 70908,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 18537,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 29540,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 31942,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 18537,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/sunday-service-wiggleroom-toronto-dj-lineup-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-27 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-28 05:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "28",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-28 01:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "28",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-28 10:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "28",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2531613",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 31048,
+      "global_id": "wiggleroomtoronto.com?id=31048",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=31048"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-27 12:12:44",
+      "date_utc": "2026-11-27 17:12:44",
+      "modified": "2026-12-02 20:45:50",
+      "modified_utc": "2026-12-03 01:45:50",
+      "url": "https://wiggleroomtoronto.com/event/nye-afterparty-9pm-7am/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/31048",
+      "title": "NYE 2026 + Afterparty | 9pm-7am | 4AM LAST CALL",
+      "description": "<h1>NYE + Afterparty | 9pm–7am</h1>\n<p> | 4AM LAST CALL</p>\n<p><strong>New Year&#8217;s Eve at Wiggle Room.</strong> Ten hours, one dance floor, and eight of our resident DJs taking you from the countdown to sunrise.</p>\n<p><strong>Featuring:</strong> Manzone &amp; Strong | TAKiN | Miz Megs | Tyler Hill | Barroness | RandomDoug | Nour | Sub.Txt (formerly Bigfoot)<br />\n<strong>Visuals by</strong> VJ Amir Nian</p>\n<h2>Tickets</h2>\n<p><a class=\"button\" href=\"https://buytickets.at/wigglyevents/2557213\" target=\"_blank\" rel=\"noopener\"><strong>Buy advance tickets</strong></a></p>\n<ul>\n<li>Tier 1: $45</li>\n<li>Tier 2: $55</li>\n<li>Tier 3: $65</li>\n<li>Tier 4: $75</li>\n<li>Final Tier: $85</li>\n<li><strong>Afterparty only</strong> (arrive after 2:30am): $45</li>\n</ul>\n<p><strong>Add a personal bottle of champagne</strong> (200mL) in advance for just $15 each.</p>\n<h2>Wiggle Room Lineup</h2>\n<ul>\n<li><strong>9–11pm:</strong> Nour (Bouncy House)</li>\n<li><strong>11pm–12am:</strong> TAKiN (Tribal &amp; Tech House)</li>\n<li><strong>12–2am:</strong> Manzone &amp; Strong (Tribal &amp; Tech House)</li>\n<li><strong>2–3am:</strong> Miz Megs (Bouncy Tech House)</li>\n<li><strong>3–4am:</strong> Tyler Hill (Dirty Minimal &amp; Bass House)</li>\n<li><strong>4–5am:</strong> RandomDoug (Bouncy Tech House)</li>\n<li><strong>5–6am:</strong> Sub.Txt (Bouncy House)</li>\n<li><strong>6–7am:</strong> Barroness (Bouncy Dirty Tech House)</li>\n</ul>\n<h2>Table &amp; Ticket Packages</h2>\n<p>Prepaid, and every package includes the minimum tip. One ticket covers everything listed.</p>\n<ul>\n<li><strong>The 3rd Wheel: $363</strong><br />3 General Admissions + 1 bottle of (BG) Vodka on special</li>\n<li><strong>Regular Package: $850</strong><br />6 General Admissions + 2 regular bottles of your choice</li>\n<li><strong>Premium Package: $1,200</strong><br />6 General Admissions + 2 premium bottles of your choice</li>\n</ul>\n<p>To choose your bottles, or to arrange a custom package (sold separately from admission), email <a href=\"mailto:wigglyevents@gmail.com\">wigglyevents@gmail.com</a>.</p>\n<h2>Good to Know</h2>\n<ul>\n<li>21+ event</li>\n<li>Full bar service</li>\n<li>ATM on site</li>\n</ul>\n<p><strong>Hosted by</strong> Wiggly Events, OG Entertainment, Sunshine Frequencies, and Wiggle Room Toronto</p>\n<h2>~ WiGGLE RESPONSIBLY ~</h2>\n<p>Wiggle Room is a Safer Dance Space, and we take that seriously. We have a strict code of conduct and reserve the right to refuse entry or service to anyone at any time.</p>\n<p>If anything makes you uncomfortable, including harassment, violations of personal space, solicitation or use of controlled substances, or over-intoxicated behaviour, please tell us. Use the safe word <strong>BANANA</strong>: ask any staff member for a Banana and we&#8217;ll guide you to a quiet, safe space.</p>\n<p>Our security staff wear marked clothing. Our team and event hosts are also here for you: Takin, Lindsay Fay, Tyler Hill, DTM (coat check), Mitch (lead security), and Monique or Tanya (bar).</p>",
+      "excerpt": "",
+      "slug": "nye-afterparty-9pm-7am",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer.jpg",
+        "id": 31318,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 283886,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 43458,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 220441,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 30588,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 143393,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 24936,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 47693,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 50553,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 24936,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/nye-afterparty-wiggly-room-toronto-flyer-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-31 21:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "21",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-01 07:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "07",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-01 02:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-01 12:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "12",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2557213",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [
+        {
+          "name": "Wiggly Events",
+          "slug": "wiggly-events",
+          "term_group": 0,
+          "term_taxonomy_id": 201,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 21,
+          "filter": "raw",
+          "id": 201,
+          "urls": {
+            "self": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/categories/201",
+            "collection": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [
+        {
+          "name": "nye",
+          "slug": "nye",
+          "term_group": 0,
+          "term_taxonomy_id": 218,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 4,
+          "filter": "raw",
+          "id": 218,
+          "urls": {
+            "self": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/tags/218",
+            "collection": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/tags"
+          }
+        }
+      ],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30756,
+      "global_id": "wiggleroomtoronto.com?id=30756",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30756"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-18 17:34:03",
+      "date_utc": "2026-11-18 22:34:03",
+      "modified": "2026-11-18 17:34:03",
+      "modified_utc": "2026-11-18 22:34:03",
+      "url": "https://wiggleroomtoronto.com/event/tribal-bounce-david-herrero-spain/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30756",
+      "title": "Tribal &#038; Bounce: DAVID HERRERO [Spain]",
+      "description": "<p>Sat Jan 2:  DAVID HERRERO [Spain]<br />\nJunior Lopez | Paolo | Melanie Sutherland | 3ROC</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2541567\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $20<br />\nThe Wiggler: $25</p>\n<p>We&#8217;re kicking off 2027 with a TRIBAL &#038; BOUNCE explosion as Spanish house music legend DAVID HERRERO takes over Wiggle Room on January 2!</p>\n<p>A true veteran of the global house music scene, with massive releases on InStereo, Nervous, Rawthentic, and Wiggle Room Records, Herrero brings decades of dancefloor mastery to the decks!</p>\n<p>First Wiggly party of 2027 — let&#8217;s start the year with a BANG!</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2541567\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $20<br />\nThe Wiggler: $25</p>\n<p>Performances:<br />\n10-12  Paolo &#038; Melanie Sutherland<br />\n12-1  Junior Lopez<br />\n1-4   DAVID HERRERO<br />\n4-close  3ROC</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats<br />\nOptions for prepaid table/ticket packages (ONE ticket = everything mentioned) &#8211; To Arrange Special Packages: wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>Hosted by:  1lvl1 Entertainment; Wiggly Events; Wiggle Room Toronto; Sunshine Frequencies</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "tribal-bounce-david-herrero-spain",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2.jpg",
+        "id": 30757,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 675,
+        "filesize": 162953,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 169,
+            "mime-type": "image/jpeg",
+            "filesize": 22581,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-300x169.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 576,
+            "mime-type": "image/jpeg",
+            "filesize": 129257,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-1024x576.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 12555,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 432,
+            "mime-type": "image/jpeg",
+            "filesize": 86208,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-768x432.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 8499,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 24069,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 197,
+            "mime-type": "image/jpeg",
+            "filesize": 27944,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-350x197.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 8499,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/david-herrero-tribal-bounce-wiggle-room-toronto-jan-2-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-01-02 22:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "02",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-03 05:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "03",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-03 03:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "03",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-03 10:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "03",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2541567",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 31327,
+      "global_id": "wiggleroomtoronto.com?id=31327",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=31327"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-12-03 13:11:40",
+      "date_utc": "2026-12-03 18:11:40",
+      "modified": "2026-12-03 13:11:40",
+      "modified_utc": "2026-12-03 18:11:40",
+      "url": "https://wiggleroomtoronto.com/event/wr-records-release-party-carabetta-us/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/31327",
+      "title": "WR Records Release Party: CARABETTA [US]",
+      "description": "<p>Sat Jan 16: CARABETTA<br />\nManzone &#038; Strong | Tyler HIl | Don_Tay</p>\n<p>CARABETTA, with releases on major labels such as Rawthentic, returns to Wiggle Room.  This time, he’s bringing the heat for a special Wiggle Room Records Release Party, celebrating two brand-new, banging house originals straight from the man himself. Fresh beats, serious grooves, and dancefloor weapons coming your way. Don’t miss this one!</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2567852\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $20<br />\nThe Wiggler: $25</p>\n<p>Performances:<br />\n10-11:30  Don_Tay<br />\n11:30-1  Tyler Hill<br />\n1-3   CARABETTA<br />\n3-close  Manzone &#038; Strong<br />\nVJ Amir Nian</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats<br />\nOptions for prepaid packages (ONE ticket = everything mentioned):</p>\n<p>1) The 3rd Wheel: $363<br />\nincludes: 3 General Admissions; 1 Bottle of Stoli Vodka</p>\n<p>2) Regular Package: $700<br />\nincludes: 6 General Admissions; 2 Regular Bottles of Choice (may email wigglyevents@gmail.com to specify choice)</p>\n<p>3) Premium Package: $900<br />\nincludes: 6 General Admissions; 2 Premium Bottles of Choice (email wigglyevents@gmail.com to specify choice)</p>\n<p>To Arrange Special Packages &#8211; wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p>hosted by:  Wiggle Room Records; Wiggly Events; and Wiggle Room Toronto; Sunshine Frequencies; OG Entertainment </p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "wr-records-release-party-carabetta-us",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16.jpg",
+        "id": 31330,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 169488,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 30614,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 139058,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 19628,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 93599,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 16374,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 28336,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 35124,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 16374,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/12/carabetta-release-party-wiggleroom-toronto-jan16-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-01-16 22:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "16",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-17 05:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "17",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-17 03:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "17",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-17 10:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "17",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2567852",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    },
+    {
+      "id": 30787,
+      "global_id": "wiggleroomtoronto.com?id=30787",
+      "global_id_lineage": [
+        "wiggleroomtoronto.com?id=30787"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-19 14:53:52",
+      "date_utc": "2026-11-19 19:53:52",
+      "modified": "2026-12-04 12:46:16",
+      "modified_utc": "2026-12-04 17:46:16",
+      "url": "https://wiggleroomtoronto.com/event/good-times-gang-shinnenkai/",
+      "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/30787",
+      "title": "Good Times Gang: Shinnenkai  w Baker., Ms Melony J, Nour, Dutch Doctor Pepper &#038; Scott Honsberger",
+      "description": "<p><strong>10 YEARS OF SHINNENKAI!</strong> &#8211; The Good Times Gang is back with their 10th Annual SHINNENKAI celebration! A decade of unforgettable memories, incredible music, and bringing good people together for great times. Join the crew as we kick off the new year in true Good Times Gang style — bigger, bouncier, and better than ever!</p>\n<p><a href=\"https://buytickets.at/wigglyevents/2543426\" target=\"_blank\" rel=\"noopener\">Advance Tickets:</a><br />\nEarly Wiggler: $20<br />\nThe Wiggler: $25</p>\n<p><strong>Performances:</strong><br />\n10-11  Scott Honsberger<br />\n11-12:30  Ms Melony J<br />\n12:30-2   Dutch Doctor Pepper<br />\n2-3:30  BAKER.<br />\n3:30-close  Nour<br />\nCustom lighing by Chris Harrison</p>\n<p>#WiggleRoomToronto is the #HomeofBouncyBeats</p>\n<p>Options for prepaid table/ticket packages (ONE ticket = everything mentioned) &#8211; To Arrange Special Packages: wigglyevents@gmail.com (sold separately from admission)</p>\n<p>ATM on site<br />\nFull Bar Service<br />\n21+ event</p>\n<p><strong>Hosted by:</strong>  Good Times Gang; Wiggly Events; Wiggle Room Toronto; Sunshine Frequencies</p>\n<p>~ WiGGLE RESPONSIBLY ~<br />\nWe have a strict code of conduct and reserve the right to refuse anyone at any time. Wiggle Room is a Safer Dance Space. We take this very seriously. We encourage everyone not to hesitate to bring to our attention anything you think that we should be made aware of, such as harassment, violation of personal space, solicitation or use of controlled substances, over-intoxicated behaviour, or anything else that may pose a risk or discomfort to you or others. You may use the safe word BANANA, ask any of our staff for a Banana, and we will direct you to a safe, quiet space. Our security staff are in marked clothing. Our team and event hosts, such as Takin, Lindsay Fay, Nour Bawab, Christina Barron, Tyler Hill, Mitch (lead security), and Tanya, are all available.</p>\n<p>~ Wiggle Wiggle ~<br />\n772 Dundas St West</p>",
+      "excerpt": "",
+      "slug": "good-times-gang-shinnenkai",
+      "image": {
+        "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02.jpg",
+        "id": 30788,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 679,
+        "filesize": 171944,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 170,
+            "mime-type": "image/jpeg",
+            "filesize": 35079,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-300x170.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 579,
+            "mime-type": "image/jpeg",
+            "filesize": 138392,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-1024x579.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 26211,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 435,
+            "mime-type": "image/jpeg",
+            "filesize": 96097,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-768x435.jpg"
+          },
+          "twentyseventeen-thumbnail-avatar": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 21344,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-100x100.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 250,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 38460,
+            "uncropped": false,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-250x250.jpg"
+          },
+          "woocommerce_single": {
+            "width": 350,
+            "height": 198,
+            "mime-type": "image/jpeg",
+            "filesize": 40041,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-350x198.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "filesize": 21344,
+            "url": "https://wiggleroomtoronto.com/wp-content/uploads/2026/11/02_Feb06_Shinenkai-02-100x100.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-02-06 22:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "06",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-02-07 05:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "07",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-02-07 03:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "07",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-02-07 10:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "07",
+        "hour": "10",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "https://buytickets.at/wigglyevents/2543426",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 2222,
+        "author": "7",
+        "status": "publish",
+        "date": "2022-05-29 19:31:42",
+        "date_utc": "2022-05-29 23:31:42",
+        "modified": "2024-05-25 20:38:12",
+        "modified_utc": "2024-05-26 00:38:12",
+        "url": "https://wiggleroomtoronto.com/venue/wiggle-room/",
+        "venue": "Wiggle Room",
+        "description": "<p>Please see our <a href=\"https://wiggleroomtoronto.com/about/\">About page</a>.</p>",
+        "slug": "wiggle-room",
+        "address": "772 Dundas St W",
+        "city": "Toronto",
+        "show_map": false,
+        "show_map_link": false,
+        "global_id": "wiggleroomtoronto.com?id=2222",
+        "global_id_lineage": [
+          "wiggleroomtoronto.com?id=2222"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 2202,
+          "author": "3",
+          "status": "publish",
+          "date": "2022-05-29 18:11:59",
+          "date_utc": "2022-05-29 22:11:59",
+          "modified": "2025-11-22 02:02:01",
+          "modified_utc": "2025-11-22 07:02:01",
+          "url": "https://wiggleroomtoronto.com/organizer/wiggly-events/",
+          "organizer": "Wiggly Events",
+          "slug": "wiggly-events",
+          "website": "https://wiggleroomtoronto.com/wigglyevents/",
+          "global_id": "wiggleroomtoronto.com?id=2202",
+          "global_id_lineage": [
+            "wiggleroomtoronto.com?id=2202"
+          ]
+        }
+      ],
+      "custom_fields": [],
+      "ticketed": false
+    }
+  ],
+  "rest_url": "https://wiggleroomtoronto.com/wp-json/tribe/events/v1/events/?page=1&per_page=50&start_date=2026-12-03 09:00:00&end_date=2028-12-05 08:59:59&status=publish",
+  "total": 14,
+  "total_pages": 1
+}

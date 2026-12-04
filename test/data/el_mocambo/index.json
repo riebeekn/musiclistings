@@ -1,0 +1,2319 @@
+{
+  "events": [
+    {
+      "id": 10752,
+      "global_id": "elmocambo.com?id=10752",
+      "global_id_lineage": [
+        "elmocambo.com?id=10752"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-03 08:25:55",
+      "date_utc": "2026-11-03 13:25:55",
+      "modified": "2026-11-03 08:25:55",
+      "modified_utc": "2026-11-03 13:25:55",
+      "url": "https://elmocambo.com/event/toronto-mic-drop-7-f-cancer-edition/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10752",
+      "title": "Toronto Mic Drop 7 : F* Cancer Edition",
+      "description": "<div dir=\"auto\">\n<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Get ready for a powerful night of live music, good vibes, and supporting an important cause. This edition features an amazing lineup of Toronto talent including <strong>headliner JRDN</strong>, <strong>co-headliner Wave Montega</strong>, and supporting acts Julius X, l Sky, WZURD, Young Yawdy, and Melo Griffith.</p>\n<p>The night will be hosted by <strong>Mr. All </strong><strong>Class</strong>, with music by <strong>DJ Maine</strong> and MCs <strong>Hood Prophet</strong> and <strong>Kingsz</strong>. All proceeds go to cancer research and patient programs, so come through, enjoy the music, and make a difference!</p>\n<p><strong>Doors open:</strong> 6:30 PM</p>\n<p><strong>Show starts:</strong> 8:00 PM</p>\n</div>\n</div>\n<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Toronto Mic Drop 7: Cancer Edition is a special fundraising event bringing artists and the community together to raise money in support of cancer treatment, research, and patient programs.</p>\n<p>This edition was inspired by Kevin Addo, also known as Mr. All Class, who was diagnosed with pancreatic cancer earlier this year and has been courageously fighting ever since. Determined to take an active role in his healing, Kevin has explored international treatment options beyond what is currently available through Canada’s healthcare system.</p>\n<p>His journey revealed significant gaps between cancer treatments available in Canada and those available internationally. Toronto Mic Drop 7: Cancer Edition was created to help bridge those gaps by raising funds, increasing awareness, and supporting individuals and families affected by cancer.</p>\n<p>Proceeds from ticket sales, along with additional donations, will support this mission. Every contribution helps expand access to vital resources, patient support, and potentially life-saving treatments. Together, we can enjoy an unforgettable night of music while raising funds to help save more lives. 💜</p>\n<p>&nbsp;</p>\n</div>\n</div>\n</div>",
+      "excerpt": "",
+      "slug": "toronto-mic-drop-7-f-cancer-edition",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1.jpeg",
+        "id": 10753,
+        "extension": "jpeg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 382167,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1-240x300.jpeg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1-819x1024.jpeg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1-150x150.jpeg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1-768x960.jpeg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1-300x300.jpeg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1-600x750.jpeg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/TorontoMicDrop7-DarkMode-1080x13501-1-100x100.jpeg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-06 18:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-06 18:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-06 23:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-06 23:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.eventbrite.com/e/toronto-mic-drop-7-f-cancer-edition-tickets-2001889856450?aff=JRDN",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10722,
+      "global_id": "elmocambo.com?id=10722",
+      "global_id_lineage": [
+        "elmocambo.com?id=10722"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-10-24 01:40:57",
+      "date_utc": "2026-10-24 05:40:57",
+      "modified": "2026-10-26 20:07:21",
+      "modified_utc": "2026-10-27 00:07:21",
+      "url": "https://elmocambo.com/event/the-frosty-return-of-the-jci-christmas-spectacular/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10722",
+      "title": "The Frosty Return of the JCI Christmas Spectacular",
+      "description": "<h3>A James Clark Institute Signature Event featuring:<br />\nGeorge Westerholm<br />\nJennifer Foster<br />\nTC Folkpunk<br />\nAnd MORE Surprises!</h3>\n<p>Join Toronto’s power pop veterans, The James Clark Institute for a wonderous and whimsical winter-ish evening as they celebrate the most wonderful time of the year with a shiny live show filled with music and mayhem. They’ll be joined by pop-folk singer/songwriter, Jennifer Foster; the raw and acoustic sounds of TC Folkpunk and musical comedy luminary, George Westerholm.</p>\n<p>Mark Saturday December 12th on your advent calendar and get yourself down to the legendary El Mocambo.</p>\n<p>We ho ho hope you can be there. Donations to the Daily Food Bank will be accepted.</p>\n<p>GENERAL ADMISSION TICKETS $20 in advance ($25 at the DOOR)</p>\n<h5>General Admission Tickets do not guarantee seating.</h5>\n<p>VIP MEZZANINE TICKETS $30 in advance ($35 at the DOOR)</p>\n<h5>VIP Tickets are seated.</h5>\n<h3>DOORS 7:30 PM * SHOW 8:00 PM</h3>",
+      "excerpt": "",
+      "slug": "the-frosty-return-of-the-jci-christmas-spectacular",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4.jpg",
+        "id": 10723,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1474823,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/The-2nd-Annual-Holly-Jolly-Ad-Mat-Post-v4-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-12 19:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-12 19:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-13 00:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "00",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-13 00:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "00",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/the-frosty-return-of-the-under-the-neon-palms-at-tickets/14397984?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10758,
+      "global_id": "elmocambo.com?id=10758",
+      "global_id_lineage": [
+        "elmocambo.com?id=10758"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-04 08:06:59",
+      "date_utc": "2026-11-04 13:06:59",
+      "modified": "2026-11-25 15:48:07",
+      "modified_utc": "2026-11-25 20:48:07",
+      "url": "https://elmocambo.com/event/notes-from-the-crowd/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10758",
+      "title": "NOTES FROM THE CROWD &#8211; Emerging Artists Showcase",
+      "description": "<p>Notes From The Crowd presents its first Emerging Artists Showcase at the legendary El Mocambo on Saturday, December 19, 2026.</p>\n<p>Discover six exciting artists in an all-women lineup featuring Melanna Orr, DANI, SUNETT, JASY, Mia Praught and Samantha Ava. The evening opens with intimate acoustic sets before turning up the energy with four full-band performances, keeping the music going past midnight.</p>\n<p>Come early, find your next favourite artist and celebrate a night of emerging talent on an iconic Toronto stage.</p>\n<p>Performance schedule:<br />\n7:00 PM • Melanna Orr<br />\n7:45 PM • DANI<br />\n8:30 PM • SUNETT<br />\n9:30 PM • JASY<br />\n10:30 PM • Mia Praught<br />\n11:30 AM • Samantha Ava</p>\n<p><strong>Doors:</strong> 6:30 PM</p>\n<p><strong>Show:</strong> 7:00 PM</p>\n<p>See you in the crowd!</p>",
+      "excerpt": "",
+      "slug": "notes-from-the-crowd",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post.jpg",
+        "id": 10836,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1113794,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Emerging-Artist-Showcase-Dec-19-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-19 18:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-19 18:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-19 23:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-19 23:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.eventbrite.ca/e/nftc-emerging-artists-showcase-tickets-2003426664083?utm_campaign=social&amp;utm_content=attendeeshare&amp;utm_medium=discovery&amp;utm_term=es1-listing-c&amp;aff=ebdsshcopyurl",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10841,
+      "global_id": "elmocambo.com?id=10841",
+      "global_id_lineage": [
+        "elmocambo.com?id=10841"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-27 11:48:12",
+      "date_utc": "2026-11-27 16:48:12",
+      "modified": "2026-12-02 12:02:58",
+      "modified_utc": "2026-12-02 17:02:58",
+      "url": "https://elmocambo.com/event/fm/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10841",
+      "title": "FM",
+      "description": "<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Legendary Canadian progressive rock band FM celebrates the 50 Year Mission of one of Canada&#8217;s most iconic rock albums, Black Noise</p>\n</div>\n</div>\n<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Featuring <strong>Cameron Hawkins</strong>, <strong>Hugh Marsh</strong>, <strong>Kevin Breit</strong>, and <strong>Paul Marangoni</strong>, this extraordinary lineup brings <em>Black Noise</em> to life in a powerful live performance, revisiting the music that helped define Canadian progressive rock. From soaring violin and masterful musicianship to atmospheric soundscapes and unforgettable songs, this is a rare opportunity to experience a true classic performed by world-class artists.</p>\n<p>Whether you&#8217;ve followed FM since the 1970s or are discovering them for the first time, this promises to be an immersive evening of virtuosity, innovation, and timeless music.</p>\n<p><strong>This is a seated event. General Admission and VIP tickets are seated.</strong></p>\n</div>\n</div>",
+      "excerpt": "",
+      "slug": "fm",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250.jpg",
+        "id": 10843,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1362360,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_0250-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-01-22 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "22",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-22 23:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "22",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-23 00:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "23",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-23 04:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "23",
+        "hour": "04",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.eventbrite.com/e/fm-tickets-2005514286217?aff=ebdsshcopyurl&amp;utm-campaign=social&amp;utm-content=attendeeshare&amp;utm-medium=discovery&amp;utm-term=",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10788,
+      "global_id": "elmocambo.com?id=10788",
+      "global_id_lineage": [
+        "elmocambo.com?id=10788"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-11 13:09:11",
+      "date_utc": "2026-11-11 18:09:11",
+      "modified": "2026-11-12 11:26:09",
+      "modified_utc": "2026-11-12 16:26:09",
+      "url": "https://elmocambo.com/event/the-canadian-mint-series-holiday-special/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10788",
+      "title": "THE CANADIAN MINT SERIES HOLIDAY SPECIAL",
+      "description": "<h2>TICKETS ON SALE NOW!</h2>\n<p><strong>THE CANADIAN MINT SERIES &#8211; a <em>new monthly showcase celebrating Canadian music under the Legendary Neon Palms.</em></strong></p>\n<h2><strong><em>To mark 79 years of the El Mo, get ALL FOUR shows (General Admission Tickets + Soundcheck) in ONE PACKAGE general admission price of $279!</em></strong></h2>\n<h3>DOORS 7:00 PM * SHOW 8:00 PM</h3>\n<h3>Canadian Mint Concert Series | First Four Dates<br />\nFebruary 6, 2027 — Honeymoon Suite<br />\nMarch 4, 2027 — Saga<br />\nApril 16, 2027 — Rough Trade + Lee Aaron<br />\nMay 15, 2027 — Sergio Galli (of Platinum Blonde) + The Box</h3>",
+      "excerpt": "",
+      "slug": "the-canadian-mint-series-holiday-special",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post.jpg",
+        "id": 10776,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1769484,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Canadian-Mint-Holiday-Special-Ad-Mat-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-02-06 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "06",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-02-06 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "06",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-02-07 00:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "07",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-02-07 00:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "07",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/canadian-mint-holiday-series-under-the-neon-palms-at-tickets/14439534?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10745,
+      "global_id": "elmocambo.com?id=10745",
+      "global_id_lineage": [
+        "elmocambo.com?id=10745"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-11 13:13:17",
+      "date_utc": "2026-11-11 18:13:17",
+      "modified": "2026-11-12 11:31:09",
+      "modified_utc": "2026-11-12 16:31:09",
+      "url": "https://elmocambo.com/event/honeymoon-suite/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10745",
+      "title": "HONEYMOON SUITE",
+      "description": "<h2>TICKETS ON SALE NOW!</h2>\n<p><strong>THE CANADIAN MINT SERIES &#8211; a <em>new monthly showcase celebrating Canadian music under the Legendary Neon Palms. </em><em>To mark 79 years of the El Mo, general admission for the Canadian Mint Concert Series is $79.</em></strong></p>\n<h3>DOORS 7:00 PM * SHOW 8:00 PM</h3>\n<p>Tickets and Packages<br />\n$79 — General Admission<br />\n$99 — Soundcheck + General Admission<br />\n$129 — VIP Experience includes soundcheck access, VIP balcony access with guaranteed<br />\nseating, a private bartender and dedicated washroom access.</p>",
+      "excerpt": "",
+      "slug": "honeymoon-suite",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post.jpg",
+        "id": 10772,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1710258,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Honeymoon-Suite-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-02-06 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "06",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-02-06 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "06",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-02-07 00:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "07",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-02-07 00:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "02",
+        "day": "07",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/honeymoon-suite-under-the-neon-palms-at-tickets/14431704?pl=elmocambo",
+      "show_map": false,
+      "show_map_link": false,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10781,
+      "global_id": "elmocambo.com?id=10781",
+      "global_id_lineage": [
+        "elmocambo.com?id=10781"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-11 13:11:48",
+      "date_utc": "2026-11-11 18:11:48",
+      "modified": "2026-11-12 11:30:35",
+      "modified_utc": "2026-11-12 16:30:35",
+      "url": "https://elmocambo.com/event/saga/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10781",
+      "title": "SAGA",
+      "description": "<h2>TICKETS ON SALE NOW!</h2>\n<p><strong>THE CANADIAN MINT SERIES &#8211; a <em>new monthly showcase celebrating Canadian music under the Legendary Neon Palms. </em><em>To mark 79 years of the El Mo, general admission for the Canadian Mint Concert Series is $79.</em></strong></p>\n<h3>DOORS 7:00 PM * SHOW 8:00 PM</h3>\n<p>Tickets and Packages<br />\n$79 — General Admission<br />\n$99 — Soundcheck + General Admission<br />\n$129 — VIP Experience includes soundcheck access, VIP balcony access with guaranteed<br />\nseating, a private bartender and dedicated washroom access.</p>",
+      "excerpt": "",
+      "slug": "saga",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post.jpg",
+        "id": 10770,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1674557,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Saga-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-03-04 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "04",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-03-04 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "04",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-03-05 00:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-03-05 00:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/saga-under-the-neon-palms-at-tickets/14431724?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10821,
+      "global_id": "elmocambo.com?id=10821",
+      "global_id_lineage": [
+        "elmocambo.com?id=10821"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-17 17:43:16",
+      "date_utc": "2026-11-17 22:43:16",
+      "modified": "2026-11-18 16:32:34",
+      "modified_utc": "2026-11-18 21:32:34",
+      "url": "https://elmocambo.com/event/notes-from-the-crowd-emerging-country-artist-showcase/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10821",
+      "title": "NOTES FROM THE CROWD &#8211; Emerging Country Artist Showcase",
+      "description": "<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Six country artists. One legendary stage. Join NFTC at El Mocambo on March 5 for a night of live music and new discoveries.</p>\n</div>\n</div>\n<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Notes From The Crowd brings its Emerging Artists Showcase series to Toronto on Friday, March 5, 2027, for a full evening of country music featuring Abby Stewart, Ally Cribb, Amanda Keeles, Julia Golden, Lauren Carson and Tyler Lorette.</p>\n<p>Joining us from North Carolina, Julia Golden makes her Canadian debut as part of a lineup bringing six distinct voices to one stage.</p>\n<p>⭐ Abby Stewart<br />\n⭐ Ally Cribb<br />\n⭐ Amanda Keeles<br />\n⭐ Julia Golden<br />\n⭐ Lauren Carson<br />\n⭐ Tyler Lorette</p>\n<p>Artists listed alphabetically. Performance order to be announced.</p>\n<p>Come support independent music, reconnect with a favourite and discover someone new on one of Toronto’s most storied stages.</p>\n<p><strong>Doors:</strong> 6:30 PM<br />\n<strong>Show:</strong> 7:00 PM</p>\n<p>🎟️ <strong>Early bird: $20</strong> • First 25 tickets<br />\n🎟️ <strong>Regular advance: $25</strong><br />\n🎟️ <strong>Door: $30</strong></p>\n</div>\n</div>",
+      "excerpt": "",
+      "slug": "notes-from-the-crowd-emerging-country-artist-showcase",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post.jpg",
+        "id": 10822,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1383653,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-Mar-5-Country-Showcase-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-03-05 18:30:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2027-03-05 18:30:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-03-05 23:30:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-03-05 23:30:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.eventbrite.ca/e/nftc-country-artists-showcase-tickets-2004266563244?aff=erelpanelorg",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10748,
+      "global_id": "elmocambo.com?id=10748",
+      "global_id_lineage": [
+        "elmocambo.com?id=10748"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-02 16:00:34",
+      "date_utc": "2026-11-02 21:00:34",
+      "modified": "2026-11-02 16:00:34",
+      "modified_utc": "2026-11-02 21:00:34",
+      "url": "https://elmocambo.com/event/the-blushing-brides/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10748",
+      "title": "The Blushing Brides",
+      "description": "<h3>Celebrate the 50th Anniversary of the Rolling Stones performance at the El Mocambo with the ultimate tribute by the Blushing Brides!</h3>\n<p>&nbsp;</p>\n<p>Doors 7pm</p>\n<p>Opener 8pm</p>\n<p>Show 9pm</p>",
+      "excerpt": "",
+      "slug": "the-blushing-brides",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1.jpg",
+        "id": 10749,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1528836,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Blushing-Brides-Post-v1-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-03-05 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-03-05 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "05",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-03-06 00:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "06",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-03-06 00:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "06",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/the-blushing-brides-under-the-neon-palms-at-tickets/14413654?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10801,
+      "global_id": "elmocambo.com?id=10801",
+      "global_id_lineage": [
+        "elmocambo.com?id=10801"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-10 21:41:33",
+      "date_utc": "2026-11-11 02:41:33",
+      "modified": "2026-11-10 21:41:33",
+      "modified_utc": "2026-11-11 02:41:33",
+      "url": "https://elmocambo.com/event/signal-hill/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10801",
+      "title": "SIGNAL HILL",
+      "description": "<h3>Signal Hill is a four man acoustic rock band from St. John’s, NL, currently based out of Halifax, NS, Canada. Since 1991 they have toured Canada and beyond, to places such as the Mali (with the CAF), Cuba, the Dominican Republic and Moscow, Russia.</h3>\n<h3>Signal Hill has been a mainstay in the east coast music scene for years. Their shows are a blend of traditional Newfoundland, Irish and Cape Breton music, along with random pop and rock hits. Everything’s rearranged for acoustic guitars, piano, bass and drums, and super big four part harmony. They’re wild and fun, you’re gonna have a great time!</h3>\n<h2 class=\"hp-buttons\">DOOR 7:30 PM * SHOW 9:00 PM</h2>\n<h4>PREVIEW THEIR INCREDIBLE ENERGY HERE:</h4>\n<h4><a href=\"https://drive.google.com/file/d/1fiPQ_AFN38TCpQkrKhW3u-igLWTfD1CV/view\">REEL 1</a></h4>\n<h4><a href=\"https://drive.google.com/file/d/1EEwZOrp7XM_dfmrOCBKPWY8pbIaTJL_4/view\">REEL 2</a></h4>",
+      "excerpt": "",
+      "slug": "signal-hill",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post.jpg",
+        "id": 10803,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1444428,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Signal-Hill-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-03-18 19:30:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "18",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2027-03-18 19:30:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "18",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-03-18 23:30:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "18",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-03-18 23:30:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "18",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/signal-hill-under-the-neon-palms-at-tickets/14439474?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10825,
+      "global_id": "elmocambo.com?id=10825",
+      "global_id_lineage": [
+        "elmocambo.com?id=10825"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-18 16:34:25",
+      "date_utc": "2026-11-18 21:34:25",
+      "modified": "2026-11-18 16:34:25",
+      "modified_utc": "2026-11-18 21:34:25",
+      "url": "https://elmocambo.com/event/notes-from-the-crowd-emerging-artists-showcase/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10825",
+      "title": "NOTES FROM THE CROWD &#8211; Emerging Artists Showcase",
+      "description": "<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Six acts, one stage. Hear everything from folk and Americana to country and rock at Toronto’s El Mocambo.</p>\n</div>\n</div>\n<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Discover your next favourite artist at El Mocambo.</p>\n<p>Notes From The Crowd continues its Emerging Artists Showcase series at Toronto’s El Mocambo on Friday, March 19, 2027, with six independent acts spanning Americana, rock, folk and country.</p>\n<p>Singer-songwriter Rachel Dara joins us from Montreal, and Los Angeles duo Dauzat St. Marie make their Canadian debut. Also on the bill are Angelica Appelman, Natalie Reis, Riley Wheater and Skull Shakers.</p>\n<p>⭐ Angelica Appelman<br />\n⭐ Dauzat St. Marie<br />\n⭐ Natalie Reis<br />\n⭐ Rachel Dara<br />\n⭐ Riley Wheater<br />\n⭐ Skull Shakers</p>\n<p>Artists listed alphabetically. Performance order to be announced.</p>\n<p>Come support independent music, catch an artist you already love and discover someone new on one of Toronto’s most storied stages.</p>\n<p><strong>Doors:</strong> 6:30 PM<br />\n<strong>Show:</strong> 7:00 PM</p>\n<p>🎟️ <strong>Early bird $20</strong> • First 25 tickets<br />\n🎟️ <strong>Regular advance $25</strong><br />\n🎟️ <strong>Door $30</strong></p>\n</div>\n</div>",
+      "excerpt": "",
+      "slug": "notes-from-the-crowd-emerging-artists-showcase",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post.jpg",
+        "id": 10826,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1169140,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/NFTC-March-19-Emerging-Artists-Showcase-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-03-19 18:30:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "19",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2027-03-19 18:30:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "19",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-03-19 22:30:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "19",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-03-19 22:30:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "03",
+        "day": "19",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.eventbrite.ca/e/nftc-emerging-artists-showcase-tickets-2004536691204?aff=erelpanelorg",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10797,
+      "global_id": "elmocambo.com?id=10797",
+      "global_id_lineage": [
+        "elmocambo.com?id=10797"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-18 17:22:12",
+      "date_utc": "2026-11-18 22:22:12",
+      "modified": "2026-11-18 17:22:47",
+      "modified_utc": "2026-11-18 22:22:47",
+      "url": "https://elmocambo.com/event/notes-from-the-crowd-aternative-indie-rock-showcase/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10797",
+      "title": "NOTES FROM THE CROWD &#8211; Alternative/Indie Rock Showcase",
+      "description": "<div dir=\"ltr\">\n<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p>Six acts. One stage. NFTC’s alternative &amp; indie rock showcase hits El Mocambo April 9, with talent from Atlanta, Ottawa and Toronto.</p>\n</div>\n</div>\n<div class=\"StructuredModuleRenderer-module-scss-module__TCY_4G__structuredContent StructuredModuleRenderer-module-scss-module__TCY_4G__text\" data-testid=\"text-content\">\n<div>\n<p><strong>Discover your next favourite artist at El Mocambo.</strong></p>\n<p>Notes From The Crowd continues its Emerging Artists Showcase series at Toronto’s El Mocambo on Friday, April 9, 2027, with six independent acts bringing their own distinct sounds to a night of alternative and indie rock.</p>\n<p>Andy Browne joins from Atlanta, and Eau the Music travels from Ottawa. Also on the bill are Arlene &amp; The People, Sarah Church, Shaylynn Anderson and Siobhan Bodrug. NFTC is proud to bring this talented group together on the El Mocambo stage.</p>\n<p>⭐ Andy Browne<br />\n⭐ Arlene &amp; The People<br />\n⭐ Eau the Music<br />\n⭐ Sarah Church<br />\n⭐ Shaylynn Anderson<br />\n⭐ Siobhan Bodrug</p>\n<p>Artists listed alphabetically. Performance order to be announced.</p>\n<p>Come support independent music, catch an artist you already love and discover someone new on one of Toronto’s most storied stages.</p>\n<p><strong>Doors:</strong> 6:30 PM<br />\n<strong>Show:</strong> 7:00 PM</p>\n<p>🎟️ <strong>Early bird $20</strong> • First 25 tickets<br />\n🎟️ <strong>Regular advance $25</strong><br />\n🎟️ <strong>Door $30</strong></p>\n</div>\n</div>\n</div>",
+      "excerpt": "",
+      "slug": "notes-from-the-crowd-aternative-indie-rock-showcase",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848.jpg",
+        "id": 10798,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 962501,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_7848-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-04-09 18:30:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2027-04-09 18:30:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "18",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-04-09 22:30:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-04-09 22:30:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.eventbrite.ca/e/nftc-alternative-indie-rock-showcase-tickets-2004692387897",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10445,
+      "global_id": "elmocambo.com?id=10445",
+      "global_id_lineage": [
+        "elmocambo.com?id=10445"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-07-13 09:50:57",
+      "date_utc": "2026-07-13 13:50:57",
+      "modified": "2026-07-13 09:52:50",
+      "modified_utc": "2026-07-13 13:52:50",
+      "url": "https://elmocambo.com/event/morgan-wallen-tribute-uk/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10445",
+      "title": "MORGAN WALLEN Tribute UK",
+      "description": "<h3>Doors 7pm</h3>\n<h3>SHOW 8pm</h3>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "morgan-wallen-tribute-uk",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05.png",
+        "id": 10446,
+        "extension": "png",
+        "width": 1080,
+        "height": 1080,
+        "filesize": 1609487,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05-300x300.png?crop=1"
+          },
+          "large": {
+            "width": 1024,
+            "height": 1024,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05-1024x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05-150x150.png?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 768,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05-768x768.png"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05-300x300.png?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 600,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05-600x600.png?crop=1"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/07/image05-100x100.png?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-04-09 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-04-09 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-04-09 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-04-09 23:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "09",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/morgan-wallen-tribute-uk-under-the-neon-palms-at-tickets/14255944?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10766,
+      "global_id": "elmocambo.com?id=10766",
+      "global_id_lineage": [
+        "elmocambo.com?id=10766"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-11 13:11:18",
+      "date_utc": "2026-11-11 18:11:18",
+      "modified": "2026-11-12 11:29:55",
+      "modified_utc": "2026-11-12 16:29:55",
+      "url": "https://elmocambo.com/event/lee-aaron-rough-trade/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10766",
+      "title": "LEE AARON &#038; ROUGH TRADE",
+      "description": "<h2>TICKETS ON SALE NOW!</h2>\n<p><strong>THE CANADIAN MINT SERIES &#8211; a <em>new monthly showcase celebrating Canadian music under the Legendary Neon Palms. </em><em>To mark 79 years of the El Mo, general admission for the Canadian Mint Concert Series is $79.</em></strong></p>\n<h3>DOORS 7:00 PM * SHOW 8:00 PM</h3>\n<p>Tickets and Packages<br />\n$79 — General Admission<br />\n$99 — Soundcheck + General Admission<br />\n$129 — VIP Experience includes soundcheck access, VIP balcony access with guaranteed<br />\nseating, a private bartender and dedicated washroom access.</p>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "lee-aaron-rough-trade",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post.jpg",
+        "id": 10774,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1722118,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Lee-Aaron-x-Rough-Trade-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-04-16 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "16",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-04-16 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "16",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-04-16 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "16",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-04-16 23:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "16",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/lee-aaron-rough-trade-under-the-neon-palms-at-tickets/14433204?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10816,
+      "global_id": "elmocambo.com?id=10816",
+      "global_id_lineage": [
+        "elmocambo.com?id=10816"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-16 16:56:25",
+      "date_utc": "2026-11-16 21:56:25",
+      "modified": "2026-11-16 16:56:25",
+      "modified_utc": "2026-11-16 21:56:25",
+      "url": "https://elmocambo.com/event/supersonic/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10816",
+      "title": "supersonic",
+      "description": "<div>\n<h2>TICKETS ON SALE NOVEMBER 20th!</h2>\n<h3>SUPERSONIC is North America’s stadium-grade <span class=\"il\">Oasis</span> tribute band, bringing pure 90s Brit-pop swagger across Canada and the United States. Delivering roaring walls of sound, unmistakable Manchester attitude, and immersive big-screen video production, Supersonic recreates the scale and electricity of <span class=\"il\">Oasis</span> at their 1990s peak—serving up an authentic, high-impact show packed with era-defining anthems from &#8220;Wonderwall&#8221; and &#8220;Live Forever&#8221; to &#8220;Don’t Look Back in Anger&#8221; and &#8220;Champagne Supernova.&#8221;</h3>\n<h3>Following massive demand across the continent, the band launches SUPERSONIC: LIVE &#8217;27—a full-year North American celebration uniting die-hard <span class=\"il\">Oasis</span> fans under one roof. Complete with full-scale visual storytelling and wall-to-wall singalong classics, Supersonic turns every room into a full-throated, arms-in-the-air stadium experience built for the faithful.</h3>\n</div>\n<h2>Doors: 7PM<br />\nSCOTIA ROSE: 8PM<br />\nsupersonic: 9PM</h2>",
+      "excerpt": "",
+      "slug": "supersonic",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156.jpg",
+        "id": 10819,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1083618,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/IMG_8156-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-04-17 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "17",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-04-17 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "17",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-04-17 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "17",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-04-17 23:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "17",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/supersonic-under-the-neon-palms-at-tickets/14451354?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10729,
+      "global_id": "elmocambo.com?id=10729",
+      "global_id_lineage": [
+        "elmocambo.com?id=10729"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-10-26 10:16:28",
+      "date_utc": "2026-10-26 14:16:28",
+      "modified": "2026-10-26 10:16:28",
+      "modified_utc": "2026-10-26 14:16:28",
+      "url": "https://elmocambo.com/event/anthony-gomes-praise-the-loud/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10729",
+      "title": "ANTHONY GOMES &#8211; PRAISE THE LOUD",
+      "description": "<div>\n<h2><strong>Anthony Gomes brings the <span class=\"gmail-xt0psk2 gmail-x1ghz6dp gmail-x1717udv gmail-x1wty727 gmail-x4gjf66 gmail-x15eiy0f gmail-x1lziwak gmail-x15472z4 gmail-x1qlqyl8 gmail-x15bjb6t gmail-x1s688f gmail-x14rh7hd gmail-xdj266r\">‘Praise The Loud’ World Tour</span> to Toronto on Sunday, April 25th, at the El Mocambo Under the Neon Palms.</strong></h2>\n<h2>DOORS 7PM * SHOW 8PM</h2>\n<p><strong>Ticket and seating details</strong></p>\n<div class=\"gmail-x78zum5 gmail-xdt5ytf gmail-x12lumcd gmail-xeuugli\">\n<div>\n<p class=\"gmail-x1ghz6dp gmail-x1717udv gmail-x1wty727 gmail-x1pd3egz gmail-x4gjf66 gmail-x15eiy0f gmail-x1lziwak gmail-x15472z4 gmail-x1qlqyl8 gmail-x15bjb6t gmail-x1lliihq gmail-x14rh7hd gmail-xg07evd\"><span class=\"gmail-xt0psk2 gmail-x1ghz6dp gmail-x1717udv gmail-x1wty727 gmail-x4gjf66 gmail-x15eiy0f gmail-x1lziwak gmail-x15472z4 gmail-x1qlqyl8 gmail-x15bjb6t gmail-x1s688f gmail-x14rh7hd gmail-xdj266r\">VIP Mezzanine (Premier):</span> Only 50 tickets; seating is guaranteed but not reserved.</p>\n</div>\n</div>\n<div class=\"gmail-x78zum5 gmail-xdt5ytf gmail-x12lumcd gmail-xeuugli\">\n<div>\n<p class=\"gmail-x1ghz6dp gmail-x1717udv gmail-x1wty727 gmail-x1pd3egz gmail-x4gjf66 gmail-x15eiy0f gmail-x1lziwak gmail-x15472z4 gmail-x1qlqyl8 gmail-x15bjb6t gmail-x1lliihq gmail-x14rh7hd gmail-xg07evd\"><span class=\"gmail-xt0psk2 gmail-x1ghz6dp gmail-x1717udv gmail-x1wty727 gmail-x4gjf66 gmail-x15eiy0f gmail-x1lziwak gmail-x15472z4 gmail-x1qlqyl8 gmail-x15bjb6t gmail-x1s688f gmail-x14rh7hd gmail-xdj266r\">General Admission:</span> Seating is first come, first served.</p>\n</div>\n</div>\n<p><em>Tickets price includes service fees.</em></p>\n<p>This show will sell out.</p>\n<p><strong>Age: 19+</strong></p>\n<div class=\"gmail-x14z9mp gmail-xat24cr gmail-x1lziwak gmail-x1vvkbs gmail-xtlvy1s\"></div>\n</div>\n<div class=\"gmail-x14z9mp gmail-xat24cr gmail-x1lziwak gmail-x1vvkbs gmail-xtlvy1s\"><em>Gomes is a power player who is at his best when his gear is in the scorched earth between blues and rock. After all, it’s the electric guitar; sometimes tickling it is not enough.&#8221;</em> &#8211; Guitar World</div>\n<div class=\"gmail-x14z9mp gmail-xat24cr gmail-x1lziwak gmail-x1vvkbs gmail-xtlvy1s\"></div>\n<div class=\"gmail-x14z9mp gmail-xat24cr gmail-x1lziwak gmail-x1vvkbs gmail-xtlvy1s\">With a guitar slung over his shoulder and the amps turned up full tilt, Anthony Gomes electrifies blues and rock at a 21st century crossroads of his own. The Canadian vocalist, guitarist, songwriter and producer wails with all the force of a hurricane in the Mississippi Delta and enough fret-burning fireworks to leave his strings in flames.</div>\n<div></div>\n<div class=\"gmail-x14z9mp gmail-xat24cr gmail-x1lziwak gmail-x1vvkbs gmail-xtlvy1s\">Over the years, he’s toppled the Billboard Blues Chart at #1, earned the endorsement of legends such as B.B. King, tallied tens of millions of streams, and packed shows on multiple continents. Anthony Gomes is back in Montreal on tour to support his chart busting 14th studio album, Praise the Loud.</div>",
+      "excerpt": "",
+      "slug": "anthony-gomes-praise-the-loud",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440.png",
+        "id": 10730,
+        "extension": "png",
+        "width": 1080,
+        "height": 1440,
+        "filesize": 2965969,
+        "sizes": {
+          "medium": {
+            "width": 225,
+            "height": 300,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440-225x300.png"
+          },
+          "large": {
+            "width": 768,
+            "height": 1024,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440-768x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440-150x150.png?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1024,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440-768x1024.png"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440-300x300.png?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 800,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440-600x800.png?crop=1"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/png",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/10/ElMo-1080-x-1440-100x100.png?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-04-25 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "25",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-04-25 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "25",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-04-25 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "25",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-04-25 23:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "04",
+        "day": "25",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://shop.anthonygomes.com/products/anthony-gomes-live-in-toronto-april-25-2027-el-mocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 10784,
+      "global_id": "elmocambo.com?id=10784",
+      "global_id_lineage": [
+        "elmocambo.com?id=10784"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-11 13:10:48",
+      "date_utc": "2026-11-11 18:10:48",
+      "modified": "2026-11-12 11:28:48",
+      "modified_utc": "2026-11-12 16:28:48",
+      "url": "https://elmocambo.com/event/sergio-galli-of-platinum-blonde-the-box/",
+      "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/10784",
+      "title": "SERGIO GALLI (of PLATINUM BLONDE) &#038; THE BOX",
+      "description": "<h2>TICKETS ON SALE NOW!</h2>\n<p><strong>THE CANADIAN MINT SERIES &#8211; a <em>new monthly showcase celebrating Canadian music under the Legendary Neon Palms. </em><em>To mark 79 years of the El Mo, general admission for the Canadian Mint Concert Series is $79.</em></strong></p>\n<h3>DOORS 7:00 PM * SHOW 8:00 PM</h3>\n<p>Tickets and Packages<br />\n$79 — General Admission<br />\n$99 — Soundcheck + General Admission<br />\n$129 — VIP Experience includes soundcheck access, VIP balcony access with guaranteed<br />\nseating, a private bartender and dedicated washroom access.</p>",
+      "excerpt": "",
+      "slug": "sergio-galli-of-platinum-blonde-the-box",
+      "image": {
+        "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post.jpg",
+        "id": 10768,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1782278,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post-150x150.jpg?crop=1"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post-768x960.jpg"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "uncropped": false,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post-300x300.jpg?crop=1"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post-600x750.jpg"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/jpeg",
+            "virtual": true,
+            "url": "https://elmocambo.com/wp-content/uploads/2026/11/Sergio-Galli-x-The-Box-Post-100x100.jpg?crop=1"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-05-15 19:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "05",
+        "day": "15",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-05-15 19:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "05",
+        "day": "15",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-05-15 23:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "05",
+        "day": "15",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-05-15 23:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "05",
+        "day": "15",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EDT",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketweb.ca/event/sergio-galli-of-platinum-blonde-under-the-neon-palms-at-tickets/14433214?pl=elmocambo",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    }
+  ],
+  "rest_url": "https://elmocambo.com/wp-json/tribe/events/v1/events/?page=1&per_page=50&start_date=2026-12-03 00:00:00&end_date=2028-12-04 23:59:59&status=publish",
+  "total": 17,
+  "total_pages": 1
+}

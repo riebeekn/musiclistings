@@ -144,15 +144,28 @@ To add support for a new venue:
 0. **Check the base parsers before writing a new parser.** Work out what platform the venue's site
    runs on (WordPress + The Events Calendar, Squarespace, Wix, Tockify, Elfsight, Live Nation, DICE,
    Showpass, Resident Advisor, ...) and look in `base_parsers/` for one that already handles it -
-   note base parser names don't always say which plugin they cover (e.g. `WordpressParser` parses
-   The Events Calendar's ld+json). Also grep existing venue parsers and `test/data/` for the
-   platform's fingerprint (e.g. `tribe-events`, `squarespace`, `wix`). Then:
+   note base parser names don't always say which plugin they cover (e.g. `EventsCalendarApiParser`
+   reads The Events Calendar's REST API at `/wp-json/tribe/events/v1/events`). A site on that plugin
+   with the API turned off can be parsed from the listing page's ld+json instead: the removed
+   `WordpressParser` did that and is in git history. Also grep existing venue parsers and
+   `test/data/` for the platform's fingerprint (e.g. `tribe-events`, `squarespace`, `wix`). Then:
    - If a base parser fits, delegate to it and override only what differs.
    - If none fits but another venue parser already handles the same platform, extract the shared
      logic into a new base parser and move that venue onto it too, rather than writing a second copy.
    - If the new parser is the first for its platform, say so in the summary so a base parser can be
      extracted when a second venue on that platform comes along.
-1. If events are recurring and have a duplicate ID, use a combination of the venue name and event date as the event_id so that recurring events are inserted for all the appropriate dates. The ParseHelpers module contains `build_id_from_venue_and_date` and `build_id_from_venue_and_datetime` functions for this purpose.
+1. **Prefer the source's own id for `event_id`** (a WordPress post id, a ticketing platform's event
+   id, a slug, ...), prefixed with the venue name, e.g. `"grossmans_#{event["id"]}"`. Stored events
+   are matched only on `external_id` + venue, and a match updates the date and time. So an id that
+   stays the same when a show is rescheduled updates the stored event, while an id built from the
+   date and time inserts a new copy and leaves the old one behind. Date and time ids also collide
+   when two shows start at the same time (e.g. one in each room).
+   - Fall back to `ParseHelpers.build_id_from_venue_and_date`/`build_id_from_venue_and_datetime`
+     only when the source has no usable id, or when its id is shared by every date of a recurring
+     event (combine it with the date then, so each date is inserted).
+   - Changing an existing venue's id scheme orphans its stored events: the next crawl inserts
+     them all again. Say so in the summary so the venue's events can be cleared and recrawled on
+     deploy.
 2. When adding the migration for the new venue populate the `google_map_url` value with the URL for the google map venue, the URL should include a pin marker for the venue.
 3. When browsing a venue's site be mindful of rate limits and do not hammer the site with requests!
 4. `MusicListings.Crawler.crawl` can be called passing in a list just containing the new venue to check that the crawler executes correctly.

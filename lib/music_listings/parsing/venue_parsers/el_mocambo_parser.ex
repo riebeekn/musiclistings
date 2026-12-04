@@ -1,56 +1,39 @@
 defmodule MusicListings.Parsing.VenueParsers.ElMocamboParser do
   @moduledoc """
-  Parser for extracing events from https://elmocambo.com/
+  Parser for extracting events from https://elmocambo.com/
+
+  The site runs The Events Calendar, read through its REST API - see
+  `EventsCalendarApiParser`.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
   import Meeseeks.CSS
 
-  alias MusicListings.HttpClient
   alias MusicListings.Parsing.ParseHelpers
-  alias MusicListings.Parsing.Performers
-  alias MusicListings.Parsing.Price
   alias MusicListings.Parsing.Selectors
+  alias MusicListings.Parsing.VenueParsers.BaseParsers.EventsCalendarApiParser
 
-  # An event's ticket link is in one of two places, never both: the calendar
-  # renders The Events Calendar's Website field as a bare icon carrying no text,
-  # and events that leave that field empty instead label a link "GET TICKETS
-  # HERE!" in the description on their own page.  Roughly two thirds use the
-  # first, which costs nothing to read, so the page is only fetched for the rest.
-  @website_icon_selector ".bdt-address-website-icon a"
-  @description_selector ".tribe-events-single-event-description"
-
-  # The description also carries unrelated links (a trailer, a charity the show
-  # supports), so the ticket link is found by its label rather than by position.
-  # Scoping to the description matters on its own: the page's "add to Google
-  # Calendar" href embeds the url encoded ticket link, and would otherwise match.
+  # Events that leave the plugin's Website field empty instead label a link
+  # "GET TICKETS HERE!" in their description.  The description also carries
+  # unrelated links (a trailer, a charity the show supports), so the ticket link
+  # is found by its label rather than by position.
   @ticket_link_text_regex ~r/\btickets?\b/i
 
   @impl true
-  def source_url, do: "https://elmocambo.com/events-new/"
+  def source_url, do: EventsCalendarApiParser.source_url("https://elmocambo.com")
 
   @impl true
-  def retrieve_events_fun do
-    fn url -> HttpClient.get(url) end
-  end
+  defdelegate retrieve_events_fun, to: EventsCalendarApiParser
 
   @impl true
-  def events(body) do
-    body
-    |> Selectors.all_matches(css(".bdt-event-item"))
-  end
+  defdelegate events(body), to: EventsCalendarApiParser
 
   @impl true
-  def next_page_url(_body, _current_url) do
-    nil
-  end
+  defdelegate next_page_url(body, current_url), to: EventsCalendarApiParser
 
   @impl true
   def event_id(event) do
-    date = event_date(event)
-    time = event_time(event)
-
-    ParseHelpers.build_id_from_venue_and_datetime("el_mocambo", date, time)
+    EventsCalendarApiParser.event_id(event, "el_mocambo")
   end
 
   @impl true
@@ -59,112 +42,47 @@ defmodule MusicListings.Parsing.VenueParsers.ElMocamboParser do
   end
 
   @impl true
-  def event_title(event) do
-    Selectors.text(event, css(".bdt-event-title-wrap a"))
-  end
+  defdelegate event_title(event), to: EventsCalendarApiParser
 
   @impl true
-  def performers(event) do
-    [event_title(event)]
-    |> Performers.new()
-  end
+  defdelegate performers(event), to: EventsCalendarApiParser
 
   @impl true
-  def event_date(event) do
-    %{"year" => year_string, "month" => month_string, "day" => day_string, "time" => _time_string} =
-      parse_out_full_date_time_string(event)
-
-    {:ok, date} =
-      if year_string == "" do
-        ParseHelpers.build_date_from_month_day_strings(month_string, day_string)
-      else
-        ParseHelpers.build_date_from_year_month_day_strings(year_string, month_string, day_string)
-      end
-
-    date
-  end
-
-  defp parse_out_full_date_time_string(event) do
-    full_date_and_time_string =
-      event
-      |> Selectors.match_one(css(".bdt-event-date a"))
-      |> Selectors.attr("title")
-
-    regex =
-      ~r/Start Date:(?<month>\w+)\s(?<day>\d{1,2})(,?\s(?<year>\d{4}))?\s@\s(?<time>[\d:]+\s[ap]m)/
-
-    Regex.named_captures(regex, full_date_and_time_string)
-  end
+  defdelegate event_date(event), to: EventsCalendarApiParser
 
   @impl true
-  def additional_dates(_event) do
-    []
-  end
+  defdelegate additional_dates(event), to: EventsCalendarApiParser
 
   @impl true
-  def event_time(event) do
-    %{
-      "year" => _year_string,
-      "month" => _month_string,
-      "day" => _day_string,
-      "time" => time_string
-    } =
-      parse_out_full_date_time_string(event)
-
-    case ParseHelpers.build_time_from_time_string(time_string) do
-      {:ok, time} -> time
-      {:error, _reason} -> nil
-    end
-  end
+  defdelegate event_time(event), to: EventsCalendarApiParser
 
   @impl true
-  def price(_event) do
-    Price.unknown()
-  end
+  defdelegate price(event), to: EventsCalendarApiParser
 
   @impl true
-  def age_restriction(_event) do
-    :unknown
-  end
+  defdelegate age_restriction(event), to: EventsCalendarApiParser
 
   @impl true
   def ticket_url(event) do
-    event
-    |> Selectors.url(css(@website_icon_selector))
-    |> case do
-      website when is_binary(website) and website != "" -> website
-      _no_website -> ticket_url_from_details_page(event)
-    end
-    |> ParseHelpers.sanitize_ticket_url()
-  end
-
-  defp ticket_url_from_details_page(event) do
-    with details_url when is_binary(details_url) and details_url != "" <-
-           details_url(event),
-         {:ok, %HttpClient.Response{status: 200, body: body}} <-
-           HttpClient.get(details_url, [], max_retries: 1) do
-      body
-      |> Selectors.match_one(css(@description_selector))
-      |> extract_ticket_link()
-    else
-      _no_ticket_url -> nil
+    case EventsCalendarApiParser.ticket_url(event) do
+      nil -> ticket_url_from_description(event["description"])
+      ticket_url -> ticket_url
     end
   end
 
-  defp extract_ticket_link(nil), do: nil
+  @impl true
+  defdelegate details_url(event), to: EventsCalendarApiParser
 
-  defp extract_ticket_link(description) do
+  defp ticket_url_from_description(description)
+       when is_binary(description) and description != "" do
     description
     |> Selectors.all_matches(css("a[href]"))
     |> Enum.find(&Regex.match?(@ticket_link_text_regex, Selectors.text(&1)))
     |> case do
       nil -> nil
-      link -> Selectors.attr(link, "href")
+      link -> link |> Selectors.attr("href") |> ParseHelpers.sanitize_ticket_url()
     end
   end
 
-  @impl true
-  def details_url(event) do
-    Selectors.url(event, css(".bdt-event-title-wrap a"))
-  end
+  defp ticket_url_from_description(_no_description), do: nil
 end

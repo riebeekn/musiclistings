@@ -1,41 +1,29 @@
 defmodule MusicListings.Parsing.VenueParsers.EmmetRayParser do
   @moduledoc """
-  Parser for extracing events from https://www.theemmetray.com
+  Parser for extracting events from https://www.theemmetray.com/
+
+  The site runs The Events Calendar, read through its REST API - see
+  `EventsCalendarApiParser`.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
-  import Meeseeks.CSS
-
-  alias MusicListings.HttpClient
-  alias MusicListings.Parsing.ParseHelpers
-  alias MusicListings.Parsing.Performers
-  alias MusicListings.Parsing.Price
-  alias MusicListings.Parsing.Selectors
+  alias MusicListings.Parsing.VenueParsers.BaseParsers.EventsCalendarApiParser
 
   @impl true
-  def source_url, do: "https://www.theemmetray.com/entertainment/events-2023/"
+  def source_url, do: EventsCalendarApiParser.source_url("https://www.theemmetray.com")
 
   @impl true
-  def retrieve_events_fun do
-    fn url -> HttpClient.get(url) end
-  end
+  defdelegate retrieve_events_fun, to: EventsCalendarApiParser
 
   @impl true
-  def events(body) do
-    Selectors.all_matches(body, css(".fusion-events-post"))
-  end
+  defdelegate events(body), to: EventsCalendarApiParser
 
   @impl true
-  def next_page_url(_body, _current_url) do
-    nil
-  end
+  defdelegate next_page_url(body, current_url), to: EventsCalendarApiParser
 
   @impl true
   def event_id(event) do
-    date = event_date(event)
-    time = event_time(event)
-
-    ParseHelpers.build_id_from_venue_and_datetime("emmet_ray", date, time)
+    EventsCalendarApiParser.event_id(event, "emmet_ray")
   end
 
   @impl true
@@ -44,73 +32,29 @@ defmodule MusicListings.Parsing.VenueParsers.EmmetRayParser do
   end
 
   @impl true
-  def event_title(event) do
-    Selectors.text(event, css(".fusion-events-meta h2"))
-  end
+  defdelegate event_title(event), to: EventsCalendarApiParser
 
   @impl true
-  def performers(event) do
-    [event_title(event)]
-    |> Performers.new()
-  end
+  defdelegate performers(event), to: EventsCalendarApiParser
 
   @impl true
-  def event_date(event) do
-    {:ok, date} =
-      event
-      |> Selectors.text(css(".tribe-event-date-start"))
-      |> String.split("/")
-      |> Enum.at(0)
-      |> String.split()
-      |> case do
-        [month_string, day_string] ->
-          ParseHelpers.build_date_from_month_day_strings(month_string, day_string)
-
-        [month_string, day_string, year_string] ->
-          ParseHelpers.build_date_from_year_month_day_strings(
-            year_string,
-            month_string,
-            day_string
-          )
-      end
-
-    date
-  end
+  defdelegate event_date(event), to: EventsCalendarApiParser
 
   @impl true
-  def additional_dates(_event) do
-    []
-  end
+  defdelegate additional_dates(event), to: EventsCalendarApiParser
 
   @impl true
-  def event_time(event) do
-    case event
-         |> Selectors.text(css(".tribe-event-date-start"))
-         |> String.split("/")
-         |> Enum.at(1)
-         |> ParseHelpers.build_time_from_time_string() do
-      {:ok, time} -> time
-      {:error, _reason} -> nil
-    end
-  end
+  defdelegate event_time(event), to: EventsCalendarApiParser
 
   @impl true
-  def price(_event) do
-    Price.unknown()
-  end
+  defdelegate price(event), to: EventsCalendarApiParser
 
   @impl true
-  def age_restriction(_event) do
-    :unknown
-  end
+  defdelegate age_restriction(event), to: EventsCalendarApiParser
 
   @impl true
-  def ticket_url(_event) do
-    nil
-  end
+  defdelegate ticket_url(event), to: EventsCalendarApiParser
 
   @impl true
-  def details_url(event) do
-    Selectors.url(event, css(".fusion-events-meta h2 a"))
-  end
+  defdelegate details_url(event), to: EventsCalendarApiParser
 end

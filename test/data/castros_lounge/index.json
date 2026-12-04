@@ -1,0 +1,4468 @@
+{
+  "events": [
+    {
+      "id": 4266,
+      "global_id": "castroslounge.com?id=4266",
+      "global_id_lineage": [
+        "castroslounge.com?id=4266"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-28 13:33:24",
+      "date_utc": "2026-11-28 18:33:24",
+      "modified": "2026-11-28 13:33:24",
+      "modified_utc": "2026-11-28 18:33:24",
+      "url": "https://castroslounge.com/event/mike-daley-david-celia-7/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4266",
+      "title": "Mike Daley &#038; David Celia",
+      "description": "<p>Mike Daley is a guitarist and singer based in Toronto. A professional musician for over 30 years, Mike has toured Canada, the United States and England and has recorded extensively in a variety of musical styles. He is a longtime member of Fraser/Daley with bassist Alec Fraser and is also proud to work with a variety of bands around Toronto including the Tom Waits Appreciation Congregation, the Travellers and others.</p>\n<p>David is an innovative singer/songwriter and astonishing guitar player, known for his spontaneously driven live performances. His songs have an open alt/folk style that’s also been described as “Beatlesque”.<br />\nHe tours frequently across Canada and to Europe where he has played festivals such as Glastonbury (UK), Blue Balls (CH), Le Rock (FRA) and more. Also a Producer who has worked with More Please!, Mike Celia, Plants and Animals and more recently, German/Spanish songwriter Marla.</p>\n<p>David has played with Canadian folk legends Ian &amp; Sylvia and Gordon Lightfoot is a fan. As a result of playing sideman to Emiliana Torrini, he was invited to be one of the headliners at Braedslan Festival 2016 in Iceland.<br />\n“One of Toronto’s best guitar players” ~ CBC Radio 2</p>",
+      "excerpt": "",
+      "slug": "mike-daley-david-celia-7",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205.jpg",
+        "id": 1964,
+        "extension": "jpg",
+        "width": 1200,
+        "height": 803,
+        "filesize": 213066,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 16570,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-300x300.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 685,
+            "mime-type": "image/jpeg",
+            "filesize": 92489,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-1024x685.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 5527,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 514,
+            "mime-type": "image/jpeg",
+            "filesize": 55881,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-768x514.jpg"
+          },
+          "trp-custom-language-flag": {
+            "width": 18,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 834,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-18x12.jpg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 5527,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-150x150.jpg"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/jpeg",
+            "filesize": 36770,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-475x475.jpg"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/jpeg",
+            "filesize": 58483,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-955x478.jpg"
+          },
+          "anno-bloglarge": {
+            "width": 1200,
+            "height": 640,
+            "mime-type": "image/jpeg",
+            "filesize": 107740,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-1200x640.jpg"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/jpeg",
+            "filesize": 18099,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-400x265.jpg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 6167,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-75x300.jpg"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 16570,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-300x300.jpg"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/jpeg",
+            "filesize": 33590,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-450x450.jpg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 926,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-20x20.jpg"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 803,
+            "mime-type": "image/jpeg",
+            "filesize": 41352,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-237x803.jpg"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 803,
+            "mime-type": "image/jpeg",
+            "filesize": 118125,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-950x803.jpg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 926,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-20x20.jpg"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 803,
+            "mime-type": "image/jpeg",
+            "filesize": 77100,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-477x803.jpg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 822,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-20x10.jpg"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 803,
+            "mime-type": "image/jpeg",
+            "filesize": 109442,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-640x803.jpg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 822,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-20x10.jpg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 21456,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-200x530.jpg"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 60149,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-800x530.jpg"
+          },
+          "anno-rectangle-3x": {
+            "width": 1200,
+            "height": 795,
+            "mime-type": "image/jpeg",
+            "filesize": 138935,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-1200x795.jpg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 850,
+            "url": "https://castroslounge.com/wp-content/uploads/2023/04/david_celia_headshot-e1456247287205-20x13.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-03 18:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "03",
+        "hour": "18",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-03 20:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "03",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-03 23:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "03",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-04 01:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4227,
+      "global_id": "castroslounge.com?id=4227",
+      "global_id_lineage": [
+        "castroslounge.com?id=4227"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-10 13:48:51",
+      "date_utc": "2026-11-10 18:48:51",
+      "modified": "2026-11-10 13:48:51",
+      "modified_utc": "2026-11-10 18:48:51",
+      "url": "https://castroslounge.com/event/jerry-leger-the-situation/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4227",
+      "title": "Jerry Leger &#038; The Situation",
+      "description": "<p>Celebrating the 20th anniversary of the sophomore album &#8211; Farewell Ghost Town</p>",
+      "excerpt": "",
+      "slug": "jerry-leger-the-situation",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL.png",
+        "id": 4228,
+        "extension": "png",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 1926712,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 135695,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-300x300.png"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 1147908,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-819x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 36772,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/png",
+            "filesize": 1018497,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-768x960.png"
+          },
+          "trp-custom-language-flag": {
+            "width": 10,
+            "height": 12,
+            "mime-type": "image/png",
+            "filesize": 434,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-10x12.png"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 36772,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-150x150.png"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/png",
+            "filesize": 328787,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-475x475.png"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/png",
+            "filesize": 618877,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-955x478.png"
+          },
+          "anno-bloglarge": {
+            "width": 1080,
+            "height": 640,
+            "mime-type": "image/png",
+            "filesize": 1021022,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-1080x640.png"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/png",
+            "filesize": 154212,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-400x265.png"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 42923,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-75x300.png"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 135695,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-300x300.png"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/png",
+            "filesize": 296696,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-450x450.png"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1096,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-20x20.png"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 385447,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-237x950.png"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 1225520,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-950x950.png"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1096,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-20x20.png"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 775861,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-477x956.png"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1080,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 1512938,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-1080x956.png"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 647,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-20x10.png"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 1332480,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-640x1280.png"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1080,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 2016743,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-1080x1280.png"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 647,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-20x10.png"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 191250,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-200x530.png"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 585279,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-800x530.png"
+          },
+          "anno-rectangle-3x": {
+            "width": 1080,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 1258483,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-1080x795.png"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/png",
+            "filesize": 813,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/JLS-Castros-Dec-3-2026-SOCIAL-20x13.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-03 20:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "03",
+        "hour": "20",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-03 22:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "03",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-04 01:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "01",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-04 03:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "03",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4240,
+      "global_id": "castroslounge.com?id=4240",
+      "global_id_lineage": [
+        "castroslounge.com?id=4240"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-16 19:59:02",
+      "date_utc": "2026-11-17 00:59:02",
+      "modified": "2026-11-16 19:59:02",
+      "modified_utc": "2026-11-17 00:59:02",
+      "url": "https://castroslounge.com/event/sugar-rush-89/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4240",
+      "title": "Sugar Rush",
+      "description": "<p>Sugar Rush is the ultimate party band, playing really fun, upbeat covers spanning different genres from classic rock, funk, soul, blues, country, jazz, disco, 80s, motown, hard rock, reggae, oldies, R&amp;B, and folk! Get ready for a full evening of dancing, singalongs and just really good music!</p>\n<p>Sugar Rush has been a GTA staple since 2007, returning to the circuit after a brief hiatus, familiar to many a musician and music fan for their jam nights at the Curzon, their Friday night residency at the Loaded Dog, beach parties and corporate events. Anchored by Frankie Dee and Tony Carpino with a rotation of top notch players with special surprise guests and currently featuring Gary Lee Hill. This dynamic crew brings all the best classic rock, funk, soul, blues and much more to keep the floor filled. Always guaranteed sweet sounds with Sugar Rush.</p>",
+      "excerpt": "",
+      "slug": "sugar-rush-89",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush.jpeg",
+        "id": 1644,
+        "extension": "jpeg",
+        "width": 230,
+        "height": 219,
+        "filesize": 9882,
+        "sizes": {
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 7338,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-150x150.jpeg"
+          },
+          "trp-custom-language-flag": {
+            "width": 13,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 416,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-13x12.jpeg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 7338,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-150x150.jpeg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 219,
+            "mime-type": "image/jpeg",
+            "filesize": 5689,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-75x219.jpeg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 569,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-20x20.jpeg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 569,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-20x20.jpeg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 456,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-20x10.jpeg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 456,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-20x10.jpeg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 219,
+            "mime-type": "image/jpeg",
+            "filesize": 13278,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-200x219.jpeg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 483,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/09/SugarRush-20x13.jpeg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-04 17:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "17",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-04 19:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-04 22:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-05 00:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "00",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4238,
+      "global_id": "castroslounge.com?id=4238",
+      "global_id_lineage": [
+        "castroslounge.com?id=4238"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-16 19:58:25",
+      "date_utc": "2026-11-17 00:58:25",
+      "modified": "2026-11-16 19:58:25",
+      "modified_utc": "2026-11-17 00:58:25",
+      "url": "https://castroslounge.com/event/dj-rob-45/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4238",
+      "title": "DJ Rob",
+      "description": "",
+      "excerpt": "",
+      "slug": "dj-rob-45",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2.png",
+        "id": 1511,
+        "extension": "png",
+        "width": 1094,
+        "height": 1132,
+        "filesize": 2660175,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 173030,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-300x300.png"
+          },
+          "large": {
+            "width": 990,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 1742578,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-990x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 48175,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 1080074,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-768x795.png"
+          },
+          "trp-custom-language-flag": {
+            "width": 12,
+            "height": 12,
+            "mime-type": "image/png",
+            "filesize": 665,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-12x12.png"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 48175,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-150x150.png"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/png",
+            "filesize": 414119,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-475x475.png"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/png",
+            "filesize": 796611,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-955x478.png"
+          },
+          "anno-bloglarge": {
+            "width": 1094,
+            "height": 640,
+            "mime-type": "image/png",
+            "filesize": 1336647,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-1094x640.png"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/png",
+            "filesize": 199741,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-400x265.png"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 42645,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-75x300.png"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 173030,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-300x300.png"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/png",
+            "filesize": 373219,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-450x450.png"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1214,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-20x20.png"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 372190,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-237x950.png"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 1562728,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-950x950.png"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1214,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-20x20.png"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 769716,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-477x956.png"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1094,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 1987812,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-1094x956.png"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 890,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-20x10.png"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1132,
+            "mime-type": "image/png",
+            "filesize": 1347424,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-640x1132.png"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 890,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-20x10.png"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 183720,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-200x530.png"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 760804,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-800x530.png"
+          },
+          "anno-rectangle-3x": {
+            "width": 1094,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 1661812,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-1094x795.png"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/png",
+            "filesize": 827,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/DJRob2-20x13.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-04 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-05 02:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-05 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-05 07:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "07",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4242,
+      "global_id": "castroslounge.com?id=4242",
+      "global_id_lineage": [
+        "castroslounge.com?id=4242"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-16 20:00:31",
+      "date_utc": "2026-11-17 01:00:31",
+      "modified": "2026-11-16 20:00:31",
+      "modified_utc": "2026-11-17 01:00:31",
+      "url": "https://castroslounge.com/event/lotus-wight-3/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4242",
+      "title": "Lotus Wight",
+      "description": "<p><em>Folk Musician</em></p>\n<p><em>In the decades which book-ended the turn of our century, Lotus Wight embraced the music over which he had obsessed since his childhood. He dwelled in the cradles of their conception and birth. The Carolinas, the Mississippi Valley, West Virginia, Kentucky, and New England fed him the sounds of tradition and helped to form his musical life.</em></p>\n<p>Known for his soulful singing and inimitable playing of guitar and banjo, Lotus’ remarkable live performances always include something unusual. If it is jaw-harp, an old forgotten chant or a bass harmonica on a chest-rack, Wight will always find a unique way to present the work that he clearly loves so much. Wight will always surprise his audience with his ability to move through the American musical cannon with remarkable originality in his delivery and instrumentation.</p>\n<p>He is a singer of pre-war blues and banjo songs. Between these seemingly distant cousins, Lotus Wight travels these analogous roads and delivers his music in a seamless and well-curated mix.</p>\n<p>Lotus is also a member of the international touring act Shesesham, Lotus and Son and has produced recordings for children’s television, animation projects, and JUNO award winner Jenny Whiteley.</p>",
+      "excerpt": "",
+      "slug": "lotus-wight-3",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight.jpg",
+        "id": 2641,
+        "extension": "jpg",
+        "width": 1000,
+        "height": 1499,
+        "filesize": 131158,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 14604,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-300x300.jpg"
+          },
+          "large": {
+            "width": 683,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 61485,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-683x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 5364,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1151,
+            "mime-type": "image/jpeg",
+            "filesize": 73818,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-768x1151.jpg"
+          },
+          "trp-custom-language-flag": {
+            "width": 8,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 738,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-8x12.jpg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 5364,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-150x150.jpg"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/jpeg",
+            "filesize": 29619,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-475x475.jpg"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/jpeg",
+            "filesize": 57346,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-955x478.jpg"
+          },
+          "anno-bloglarge": {
+            "width": 1000,
+            "height": 640,
+            "mime-type": "image/jpeg",
+            "filesize": 80645,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-1000x640.jpg"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/jpeg",
+            "filesize": 18099,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-400x265.jpg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 4659,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-75x300.jpg"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 14604,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-300x300.jpg"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/jpeg",
+            "filesize": 27417,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-450x450.jpg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 862,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-20x20.jpg"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 24457,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-237x950.jpg"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 87107,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-950x950.jpg"
+          },
+          "anno-square-large-3x": {
+            "width": 1000,
+            "height": 1425,
+            "mime-type": "image/jpeg",
+            "filesize": 121355,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-1000x1425.jpg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 862,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-20x20.jpg"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 47582,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-477x956.jpg"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1000,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 100539,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-1000x956.jpg"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 1000,
+            "height": 1434,
+            "mime-type": "image/jpeg",
+            "filesize": 113573,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-1000x1434.jpg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 806,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-20x10.jpg"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 74451,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-640x1280.jpg"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1000,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 117123,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-1000x1280.jpg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 806,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-20x10.jpg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 14983,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-200x530.jpg"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 52960,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-800x530.jpg"
+          },
+          "anno-rectangle-3x": {
+            "width": 1000,
+            "height": 795,
+            "mime-type": "image/jpeg",
+            "filesize": 85996,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-1000x795.jpg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 827,
+            "url": "https://castroslounge.com/wp-content/uploads/2024/05/LotusWight-20x13.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-05 17:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "17",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-05 19:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-05 22:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-06 00:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4244,
+      "global_id": "castroslounge.com?id=4244",
+      "global_id_lineage": [
+        "castroslounge.com?id=4244"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-16 20:01:49",
+      "date_utc": "2026-11-17 01:01:49",
+      "modified": "2026-11-22 13:11:23",
+      "modified_utc": "2026-11-22 18:11:23",
+      "url": "https://castroslounge.com/event/gary-lee-hill-featuring-stacie-tabb-16/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4244",
+      "title": "Gary Lee Hill with Jillian Mendez",
+      "description": "<p>Join Gary Lee Hill, Stacie Tabb and killer rhythm section for an evening of rocking tunes.</p>\n<p>Jillian Mendez &#8211; Vocals &amp; Percussion</p>\n<p>Gary Lee Hill &#8211; Guitar &amp; Vocals</p>\n<p>Joe Palawan &#8211; Keyboards</p>\n<p>Paul Antonio &#8211; Drums</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "gary-lee-hill-featuring-stacie-tabb-16",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase.png",
+        "id": 4261,
+        "extension": "png",
+        "width": 1024,
+        "height": 1536,
+        "filesize": 2420398,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 172817,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-300x300.png"
+          },
+          "large": {
+            "width": 683,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 1102801,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-683x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 48650,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1152,
+            "mime-type": "image/png",
+            "filesize": 1364578,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-768x1152.png"
+          },
+          "trp-custom-language-flag": {
+            "width": 8,
+            "height": 12,
+            "mime-type": "image/png",
+            "filesize": 395,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-8x12.png"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 48650,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-150x150.png"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/png",
+            "filesize": 394035,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-475x475.png"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/png",
+            "filesize": 678196,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-955x478.png"
+          },
+          "anno-bloglarge": {
+            "width": 1024,
+            "height": 640,
+            "mime-type": "image/png",
+            "filesize": 996036,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-1024x640.png"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/png",
+            "filesize": 187921,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-400x265.png"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 45832,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-75x300.png"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 172817,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-300x300.png"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/png",
+            "filesize": 358061,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-450x450.png"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1258,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-20x20.png"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 352851,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-237x950.png"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 1347421,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-950x950.png"
+          },
+          "anno-square-large-3x": {
+            "width": 1024,
+            "height": 1425,
+            "mime-type": "image/png",
+            "filesize": 2276408,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-1024x1425.png"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1258,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-20x20.png"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 728119,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-477x956.png"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1024,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 1526432,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-1024x956.png"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 1024,
+            "height": 1434,
+            "mime-type": "image/png",
+            "filesize": 2290489,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-1024x1434.png"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 724,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-20x10.png"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 1229328,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-640x1280.png"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1024,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 2064445,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-1024x1280.png"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 724,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-20x10.png"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 189832,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-200x530.png"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 641579,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-800x530.png"
+          },
+          "anno-rectangle-3x": {
+            "width": 1024,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 1238217,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-1024x795.png"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/png",
+            "filesize": 866,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Dec-6-Castros-Lounge-Live_-Sunday-Showcase-20x13.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-06 15:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "15",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-06 18:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "18",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-06 20:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-06 23:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4246,
+      "global_id": "castroslounge.com?id=4246",
+      "global_id_lineage": [
+        "castroslounge.com?id=4246"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-16 20:02:41",
+      "date_utc": "2026-11-17 01:02:41",
+      "modified": "2026-11-16 20:02:41",
+      "modified_utc": "2026-11-17 01:02:41",
+      "url": "https://castroslounge.com/event/tom-waits-appreciation-congregation-49/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4246",
+      "title": "Tom Waits Appreciation Congregation",
+      "description": "<p>The Tom Waits Appreciation Congregation (TWAC) comprise of some of the best musicians in all of Toronto coming together for their love of Tom Waits and paying Tribute to him and his music!</p>",
+      "excerpt": "",
+      "slug": "tom-waits-appreciation-congregation-49",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2022/04/TWAC-1.jpeg",
+        "id": 1397,
+        "extension": "jpeg",
+        "width": 266,
+        "height": 190,
+        "filesize": 12446,
+        "sizes": {
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 7403,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/04/TWAC-1-150x150.jpeg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-07 19:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "07",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-07 22:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "07",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-08 00:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "08",
+        "hour": "00",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-08 03:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "08",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4289,
+      "global_id": "castroslounge.com?id=4289",
+      "global_id_lineage": [
+        "castroslounge.com?id=4289"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-12-03 10:04:38",
+      "date_utc": "2026-12-03 15:04:38",
+      "modified": "2026-12-03 10:04:38",
+      "modified_utc": "2026-12-03 15:04:38",
+      "url": "https://castroslounge.com/event/trivia-night-castros-47/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4289",
+      "title": "Trivia Night @ Castros",
+      "description": "<p>Join us for a fun and friendly trivia night on the 1st Tuesday of every month at Castros.  Free to play and prizes for the winners.</p>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "trivia-night-castros-47",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2.jpg",
+        "id": 3805,
+        "extension": "jpg",
+        "width": 1536,
+        "height": 2048,
+        "filesize": 234828,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 21987,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-300x300.jpg"
+          },
+          "large": {
+            "width": 768,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 103525,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-768x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 7714,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 103525,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-768x1024.jpg"
+          },
+          "1536x1536": {
+            "width": 1152,
+            "height": 1536,
+            "mime-type": "image/jpeg",
+            "filesize": 175531,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1152x1536.jpg"
+          },
+          "trp-custom-language-flag": {
+            "width": 9,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 786,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-9x12.jpg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 7714,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-150x150.jpg"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/jpeg",
+            "filesize": 42582,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-475x475.jpg"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/jpeg",
+            "filesize": 67217,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-955x478.jpg"
+          },
+          "anno-bloglarge": {
+            "width": 1280,
+            "height": 640,
+            "mime-type": "image/jpeg",
+            "filesize": 98778,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1280x640.jpg"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/jpeg",
+            "filesize": 24447,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-400x265.jpg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 8493,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-75x300.jpg"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 21987,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-300x300.jpg"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/jpeg",
+            "filesize": 40176,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-450x450.jpg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 970,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-20x20.jpg"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 44847,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-237x950.jpg"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 109015,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-950x950.jpg"
+          },
+          "anno-square-large-3x": {
+            "width": 1425,
+            "height": 1425,
+            "mime-type": "image/jpeg",
+            "filesize": 187893,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1425x1425.jpg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 970,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-20x20.jpg"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 76426,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-477x956.jpg"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1536,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 147661,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1536x956.jpg"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 1536,
+            "height": 1434,
+            "mime-type": "image/jpeg",
+            "filesize": 200297,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1536x1434.jpg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 857,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-20x10.jpg"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 112050,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-640x1280.jpg"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1536,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 163280,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1536x1280.jpg"
+          },
+          "anno-bloglarge-3x": {
+            "width": 1536,
+            "height": 1920,
+            "mime-type": "image/jpeg",
+            "filesize": 219972,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1536x1920.jpg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 857,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-20x10.jpg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 27550,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-200x530.jpg"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 63549,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-800x530.jpg"
+          },
+          "anno-rectangle-3x": {
+            "width": 1200,
+            "height": 795,
+            "mime-type": "image/jpeg",
+            "filesize": 107483,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-1200x795.jpg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 857,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/03/TriviaNight2-20x13.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-08 19:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "08",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-08 21:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "08",
+        "hour": "21",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-09 00:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "09",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-09 02:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "09",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4268,
+      "global_id": "castroslounge.com?id=4268",
+      "global_id_lineage": [
+        "castroslounge.com?id=4268"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-28 13:35:07",
+      "date_utc": "2026-11-28 18:35:07",
+      "modified": "2026-11-28 13:35:07",
+      "modified_utc": "2026-11-28 18:35:07",
+      "url": "https://castroslounge.com/event/mike-daley-joel-guenther/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4268",
+      "title": "Mike Daley &#038; Joel Guenther",
+      "description": "<p>Mike Daley is a guitarist and singer based in Toronto. A professional musician for over 30 years, Mike has toured Canada, the United States and England and has recorded extensively in a variety of musical styles. He is a longtime member of Fraser/Daley with bassist Alec Fraser and is also proud to work with a variety of bands around Toronto including the Tom Waits Appreciation Congregation, the Travellers and others.</p>\n<p><b>Joel Guenther </b>is a Burlington-based musician with over two decades of live performance experience. He grew up in a musical family with a singer mother and a father and stepfather who were members of the 1960s band Last Words. He started singing at age 3, playing piano at 4, picked up guitar in his teens, and joined his first bands at 14. He has performed with the Celtic band Poor Angus, and leads Joel Guenther &amp; the Strummers Union/ He has also collaborated and performed alongside Juno Award winner Tomi Swick.</p>",
+      "excerpt": "",
+      "slug": "mike-daley-joel-guenther",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther.jpeg",
+        "id": 4270,
+        "extension": "jpeg",
+        "width": 716,
+        "height": 1272,
+        "filesize": 82569,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 10851,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-300x300.jpeg"
+          },
+          "large": {
+            "width": 576,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 51840,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-576x1024.jpeg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 4143,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-150x150.jpeg"
+          },
+          "trp-custom-language-flag": {
+            "width": 7,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 748,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-7x12.jpeg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 4143,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-150x150.jpeg"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/jpeg",
+            "filesize": 21486,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-475x475.jpeg"
+          },
+          "anno-square-portfolio": {
+            "width": 716,
+            "height": 478,
+            "mime-type": "image/jpeg",
+            "filesize": 29454,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-716x478.jpeg"
+          },
+          "anno-bloglarge": {
+            "width": 716,
+            "height": 640,
+            "mime-type": "image/jpeg",
+            "filesize": 39491,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-716x640.jpeg"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/jpeg",
+            "filesize": 11289,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-400x265.jpeg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 5130,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-75x300.jpeg"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 10851,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-300x300.jpeg"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/jpeg",
+            "filesize": 19868,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-450x450.jpeg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 861,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-20x20.jpeg"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 27102,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-237x950.jpeg"
+          },
+          "anno-square-large-2x": {
+            "width": 716,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 57787,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-716x950.jpeg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 861,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-20x20.jpeg"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 41706,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-477x956.jpeg"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 716,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 59463,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-716x956.jpeg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 790,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-20x10.jpeg"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1272,
+            "mime-type": "image/jpeg",
+            "filesize": 70636,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-640x1272.jpeg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 790,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-20x10.jpeg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 14917,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-200x530.jpeg"
+          },
+          "anno-rectangle-2x": {
+            "width": 716,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 32852,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-716x530.jpeg"
+          },
+          "anno-rectangle-3x": {
+            "width": 716,
+            "height": 795,
+            "mime-type": "image/jpeg",
+            "filesize": 47830,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-716x795.jpeg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 798,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Guenther-20x13.jpeg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-10 18:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "10",
+        "hour": "18",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-10 20:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "10",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-10 23:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "10",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-11 01:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "11",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4276,
+      "global_id": "castroslounge.com?id=4276",
+      "global_id_lineage": [
+        "castroslounge.com?id=4276"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-28 13:39:06",
+      "date_utc": "2026-11-28 18:39:06",
+      "modified": "2026-11-28 13:39:06",
+      "modified_utc": "2026-11-28 18:39:06",
+      "url": "https://castroslounge.com/event/fraser-daley-85/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4276",
+      "title": "Fraser / Daley",
+      "description": "<p>A popular concert and recording act for over 14 years, Toronto-based Fraser/Daley has released three CDs of original music and performed widely, consistently entertaining audiences with their large and varied repertoire, big sound and spontaneous sense of fun. Alec Fraser hails from Glasgow, Scotland and is a respected bassist and Juno and Maple Blues Award winner. Mike Daley was dubbed by Jeff Healey ‘one of Canada’s finest guitarists’ and has a long list of live and studio credits. Alec and Mike met while working in Healey’s touring band in the mid-2000s and found that they enjoyed singing together after the gig. In 2008 they began playing together regularly in Toronto as Alec perfected a unique bass-drums combination instrument that gives this duo the unmistakable sound of a trio. Their three albums, <em>Fraser/Daley</em>, <em>The Whole Fam Damily</em> and <em>Fifty Miles of Elbow Room</em> have garnered steady sales and strong airplay on blues and folk radio, and Alec and Mike have become sought after for their versatile performances, playing everything from intimate house concerts to street dances. Learn more at fraserdaley.com.</p>",
+      "excerpt": "",
+      "slug": "fraser-daley-85",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2022/02/FraserDaley-1.jpg",
+        "id": 1324,
+        "extension": "jpg",
+        "width": 522,
+        "height": 477,
+        "filesize": 61070,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 274,
+            "mime-type": "image/jpeg",
+            "filesize": 26233,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/02/FraserDaley-1-300x274.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 8375,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/02/FraserDaley-1-150x150.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-11 17:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "11",
+        "hour": "17",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-11 19:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "11",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-11 22:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "11",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-12 00:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "00",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4253,
+      "global_id": "castroslounge.com?id=4253",
+      "global_id_lineage": [
+        "castroslounge.com?id=4253"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-17 09:13:57",
+      "date_utc": "2026-11-17 14:13:57",
+      "modified": "2026-11-17 09:13:57",
+      "modified_utc": "2026-11-17 14:13:57",
+      "url": "https://castroslounge.com/event/the-del-fis-38/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4253",
+      "title": "The Del-Fis",
+      "description": "<p>I don’t know what The Del Fi’s are; the more I think about it, the more I don’t know what to say. But I know it’s right, and I know it’s good. I know it works. I mean, it’s Jerry Leger’s thing, but when I asked him what he would say The Del Fi’s are, all he would tell me is that I (meaning me) am The Del Fi’s, just as you (meaning you) are The Del Fi’s. And because you are you, you understand. Don’t you?</p>\n<p>Okay, maybe we should try this again. Jerry Leger is a Toronto singer/songwriter, and one of the best in the world, as far as I’m concerned. If you haven’t heard him, you have no right to be one of these people constantly moaning about how music was so much better when people actually played instruments, blah, blah, blah.</p>\n<p>Jerry loves Bob Dylan, Neil Young and John Lennon. Sometimes it sounds as though all three are fighting for space in his songs. But those songs are his own, the product of a natural born storyteller with a sense of rhythm that would make Little Richard’s big toe shoot up in his boot.</p>\n<p>Jerry’s songs hit deep in your soul, but he also often loves just making music with folks just to flex some of his old time rock and roll muscles, and explore some of the paths his songwriting normally doesn’t take. That’s kinda where The Del Fi’s come in.</p>\n<p>It’s rock and roll that we all care about right? I’m sure you wouldn’t still be reading this if you didn’t agree. So I guess that does make you a Del Fi. Welcome aboard and grab an instrument, we’ve got a show to do.</p>",
+      "excerpt": "",
+      "slug": "the-del-fis-38",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis.jpeg",
+        "id": 1529,
+        "extension": "jpeg",
+        "width": 225,
+        "height": 225,
+        "filesize": 7607,
+        "sizes": {
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 5256,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-150x150.jpeg"
+          },
+          "trp-custom-language-flag": {
+            "width": 12,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 407,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-12x12.jpeg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 5256,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-150x150.jpeg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 225,
+            "mime-type": "image/jpeg",
+            "filesize": 7151,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-75x225.jpeg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 508,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-20x20.jpeg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 508,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-20x20.jpeg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 435,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-20x10.jpeg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 435,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-20x10.jpeg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 225,
+            "mime-type": "image/jpeg",
+            "filesize": 10653,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-200x225.jpeg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 441,
+            "url": "https://castroslounge.com/wp-content/uploads/2022/06/TheDelFis-20x13.jpeg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-13 15:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "15",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-13 18:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "18",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-13 20:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-13 23:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4291,
+      "global_id": "castroslounge.com?id=4291",
+      "global_id_lineage": [
+        "castroslounge.com?id=4291"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-12-03 10:05:11",
+      "date_utc": "2026-12-03 15:05:11",
+      "modified": "2026-12-03 10:05:11",
+      "modified_utc": "2026-12-03 15:05:11",
+      "url": "https://castroslounge.com/event/bring-your-own-vinyl-night-11/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4291",
+      "title": "Bring Your Own Vinyl Night",
+      "description": "",
+      "excerpt": "",
+      "slug": "bring-your-own-vinyl-night-11",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight.png",
+        "id": 3646,
+        "extension": "png",
+        "width": 1728,
+        "height": 2304,
+        "filesize": 2056740,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 103915,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-300x300.png"
+          },
+          "large": {
+            "width": 768,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 583944,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-768x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 31386,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 583944,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-768x1024.png"
+          },
+          "1536x1536": {
+            "width": 1152,
+            "height": 1536,
+            "mime-type": "image/png",
+            "filesize": 1166867,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1152x1536.png"
+          },
+          "2048x2048": {
+            "width": 1536,
+            "height": 2048,
+            "mime-type": "image/png",
+            "filesize": 1902623,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1536x2048.png"
+          },
+          "trp-custom-language-flag": {
+            "width": 9,
+            "height": 12,
+            "mime-type": "image/png",
+            "filesize": 434,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-9x12.png"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 31386,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-150x150.png"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/png",
+            "filesize": 234066,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-475x475.png"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/png",
+            "filesize": 568912,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-955x478.png"
+          },
+          "anno-bloglarge": {
+            "width": 1280,
+            "height": 640,
+            "mime-type": "image/png",
+            "filesize": 950368,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1280x640.png"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/png",
+            "filesize": 141501,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-400x265.png"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 34323,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-75x300.png"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 103915,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-300x300.png"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/png",
+            "filesize": 212620,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-450x450.png"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1032,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-20x20.png"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 246869,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-237x950.png"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 797119,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-950x950.png"
+          },
+          "anno-square-large-3x": {
+            "width": 1425,
+            "height": 1425,
+            "mime-type": "image/png",
+            "filesize": 1599893,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1425x1425.png"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1032,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-20x20.png"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 441926,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-477x956.png"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1728,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 1786084,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1728x956.png"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 1728,
+            "height": 1434,
+            "mime-type": "image/png",
+            "filesize": 2169878,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1728x1434.png"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 649,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-20x10.png"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 733052,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-640x1280.png"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1728,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 2116157,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1728x1280.png"
+          },
+          "anno-bloglarge-3x": {
+            "width": 1728,
+            "height": 1920,
+            "mime-type": "image/png",
+            "filesize": 2292498,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1728x1920.png"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 649,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-20x10.png"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 128224,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-200x530.png"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 502608,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-800x530.png"
+          },
+          "anno-rectangle-3x": {
+            "width": 1200,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 1033650,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-1200x795.png"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/png",
+            "filesize": 791,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/12/VinylNight-20x13.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-15 19:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "15",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-15 21:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "15",
+        "hour": "21",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-16 00:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "16",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-16 02:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "16",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4272,
+      "global_id": "castroslounge.com?id=4272",
+      "global_id_lineage": [
+        "castroslounge.com?id=4272"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-28 13:36:40",
+      "date_utc": "2026-11-28 18:36:40",
+      "modified": "2026-11-28 13:36:40",
+      "modified_utc": "2026-11-28 18:36:40",
+      "url": "https://castroslounge.com/event/mike-daley-steve-sinnicks/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4272",
+      "title": "Mike Daley &#038; Steve Sinnicks",
+      "description": "<p>Mike Daley is a guitarist and singer based in Toronto. A professional musician for over 30 years, Mike has toured Canada, the United States and England and has recorded extensively in a variety of musical styles. He is a longtime member of Fraser/Daley with bassist Alec Fraser and is also proud to work with a variety of bands around Toronto including the Tom Waits Appreciation Congregation, the Travellers and others.</p>\n<p><b>Steve Sinnicks</b> began playing drums at 11 and, at 15 began to play the pubs with everyone, from local artists to Canadian legend Stompin’ Tom Connors. Since transitioning to original songwriting in the late 90’s, he is now known across Canada and the US as a singer/songwriter in the vein of Nick Lowe or Billy Bragg, with a history of dissent and telling the story with words, music and solidarity.</p>",
+      "excerpt": "",
+      "slug": "mike-daley-steve-sinnicks",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks.webp",
+        "id": 4274,
+        "extension": "webp",
+        "width": 700,
+        "height": 500,
+        "filesize": 48506,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 17642,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-300x300.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 6652,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-150x150.webp"
+          },
+          "trp-custom-language-flag": {
+            "width": 18,
+            "height": 12,
+            "mime-type": "image/webp",
+            "filesize": 204,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-18x12.webp"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 6652,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-150x150.webp"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/webp",
+            "filesize": 31916,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-475x475.webp"
+          },
+          "anno-square-portfolio": {
+            "width": 700,
+            "height": 478,
+            "mime-type": "image/webp",
+            "filesize": 48920,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-700x478.webp"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/webp",
+            "filesize": 19840,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-400x265.webp"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 5014,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-75x300.webp"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 17642,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-300x300.webp"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/webp",
+            "filesize": 29986,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-450x450.webp"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/webp",
+            "filesize": 306,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-20x20.webp"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 500,
+            "mime-type": "image/webp",
+            "filesize": 19378,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-237x500.webp"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/webp",
+            "filesize": 306,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-20x20.webp"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 500,
+            "mime-type": "image/webp",
+            "filesize": 37420,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-477x500.webp"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/webp",
+            "filesize": 186,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-20x10.webp"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 500,
+            "mime-type": "image/webp",
+            "filesize": 48372,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-640x500.webp"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/webp",
+            "filesize": 186,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-20x10.webp"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 500,
+            "mime-type": "image/webp",
+            "filesize": 16808,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-200x500.webp"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/webp",
+            "filesize": 216,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/Sinnicks-20x13.webp"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-17 18:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "17",
+        "hour": "18",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-17 20:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "17",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-17 23:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "17",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-18 01:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "18",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4278,
+      "global_id": "castroslounge.com?id=4278",
+      "global_id_lineage": [
+        "castroslounge.com?id=4278"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-28 13:40:09",
+      "date_utc": "2026-11-28 18:40:09",
+      "modified": "2026-11-28 13:40:09",
+      "modified_utc": "2026-11-28 18:40:09",
+      "url": "https://castroslounge.com/event/the-shivs-10/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4278",
+      "title": "The Shivs",
+      "description": "<p>The SHiVS are a band based in Toronto, Canada.</p>\n<p>Vocals &#8211; Sleahy</p>\n<p>Guitar &#8211; Eric Walker</p>\n<p>Bass &#8211; Gary Boudreau</p>\n<p>Drums &#8211; Mat Pataki</p>",
+      "excerpt": "",
+      "slug": "the-shivs-10",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050.jpg",
+        "id": 4041,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 331523,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 30392,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-300x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 176083,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 10245,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "filesize": 159111,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-768x960.jpg"
+          },
+          "trp-custom-language-flag": {
+            "width": 10,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 795,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-10x12.jpg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 10245,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-150x150.jpg"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/jpeg",
+            "filesize": 61781,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-475x475.jpg"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/jpeg",
+            "filesize": 75044,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-955x478.jpg"
+          },
+          "anno-bloglarge": {
+            "width": 1080,
+            "height": 640,
+            "mime-type": "image/jpeg",
+            "filesize": 124151,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-1080x640.jpg"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/jpeg",
+            "filesize": 27847,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-400x265.jpg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 10183,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-75x300.jpg"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 30392,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-300x300.jpg"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/jpeg",
+            "filesize": 56743,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-450x450.jpg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 997,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-20x20.jpg"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 57055,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-237x950.jpg"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 175541,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-950x950.jpg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 997,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-20x20.jpg"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 105130,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-477x956.jpg"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1080,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 207500,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-1080x956.jpg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 866,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-20x10.jpg"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 161467,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-640x1280.jpg"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1080,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 280402,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-1080x1280.jpg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 866,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-20x10.jpg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 33905,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-200x530.jpg"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 81773,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-800x530.jpg"
+          },
+          "anno-rectangle-3x": {
+            "width": 1080,
+            "height": 795,
+            "mime-type": "image/jpeg",
+            "filesize": 164524,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-1080x795.jpg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 890,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/08/3428632692336038050-20x13.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-18 17:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "18",
+        "hour": "17",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-18 19:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "18",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-18 22:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "18",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-19 00:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "00",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4280,
+      "global_id": "castroslounge.com?id=4280",
+      "global_id_lineage": [
+        "castroslounge.com?id=4280"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-11-28 13:41:20",
+      "date_utc": "2026-11-28 18:41:20",
+      "modified": "2026-11-28 13:42:59",
+      "modified_utc": "2026-11-28 18:42:59",
+      "url": "https://castroslounge.com/event/bucko-3/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4280",
+      "title": "BUCKO",
+      "description": "<p><strong class=\"rQesXe MPyX\" data-sfc-cp=\"\" data-sfc-root=\"ep\" data-copy-service-computed-style=\"font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 700; margin: 0px; text-decoration: none; border-bottom: 0px rgb(10, 10, 10);\"><span data-subtree=\"aimfl,mfl\" data-copy-service-computed-style=\"font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 700; margin: 0px; text-decoration: none; border-bottom: 0px rgb(10, 10, 10);\">BUCKO</span><!--TgQPHd|||[]--></strong> is a local Toronto musical act and live band that frequently performs at neighborhood venues and pubs across the city, such as <span class=\"\" data-sfc-cp=\"\" data-sfc-root=\"ep\" data-copy-service-computed-style=\"font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(10, 10, 10);\"><a class=\"H23r4e\" href=\"https://musiccrawler.live/events/97-041820261900/\" target=\"_blank\" rel=\"noopener\" data-ved=\"2ahUKEwjw_Zy1q6qWAxWmBYYAHavQB6cQy_kOegoIAggACAAIChAC\" data-hveid=\"CAIIAAgACAoQAg\" data-copy-service-computed-style=\"font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 500; margin: 0px; text-decoration: underline 1px rgb(26, 13, 171); border-bottom: 0px rgb(26, 13, 171);\">The Only Cafe</a><!--TgQPHd|||[[&quot;https://musiccrawler.live/events/97-041820261900/&quot;,null,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{&quot;1218&quot;:[16]}]],16,null,&quot;Bucko - Music Crawler&quot;,&quot;MUSIC CRAWLER ... Bucko. DJ. Favourite. Saturday, April 18, 2026, 7:00 pm. Artist Info. The Only Cafe. 962 Danforth Ave, Toronto, ON M4J 1L9.&quot;,&quot;https://encrypted-tbn2.gstatic.com/images?qu003dtbn:ANd9GcRO72Rp618tudb3MFENpdpAJDbK7DNvxVzI3gKtEuRbAi9GbSUBje0edURyK2DVvRmHSq_EAf6GWGil-2k&quot;,&quot;Music Crawler&quot;,&quot;https://encrypted-tbn3.gstatic.com/faviconV2?urlu003dhttps://musiccrawler.liveu0026clientu003dAIMu0026sizeu003d128u0026typeu003dFAVICONu0026fallback_optsu003dTYPE,SIZE,URL&quot;,[[1787061646868208,8783270,2802307243],null,null,null,null,[[2,0,0,8]]],null,&quot;3084b763-5aba-45eb-9aaf-f796868f4256&quot;]]--></span> on the Danforth and <span class=\"\" data-sfc-cp=\"\" data-sfc-root=\"ep\" data-copy-service-computed-style=\"font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(10, 10, 10);\"><a class=\"H23r4e\" href=\"https://www.instagram.com/worldofbucko/\" target=\"_blank\" rel=\"noopener\" data-ved=\"2ahUKEwjw_Zy1q6qWAxWmBYYAHavQB6cQy_kOegoIAggACAAIChAD\" data-hveid=\"CAIIAAgACAoQAw\" data-copy-service-computed-style=\"font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 500; margin: 0px; text-decoration: underline 1px rgb(26, 13, 171); border-bottom: 0px rgb(26, 13, 171);\">The Gull and Firkin</a><!--TgQPHd|||[[&quot;https://www.instagram.com/worldofbucko/&quot;,null,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,[{&quot;1218&quot;:[16]}]],16,null,&quot;BUCKO (@worldofbucko) • Instagram photos and videos&quot;,&quot;* That&#39;s right! BUCKO will be at The Gull and Firkin (1943 Queen St. East) Saturday Feb 22 from 8-11 AND It&#39;s Rib Night! AND BUCKO is the official Toronto Maple Leaf&#39;s soundtrack band. AND The tens of thousands of dollars that we normally take home from passing the jug will be going to @centre55toronto and sending a kid to camp! Charitable vibes baby! see you there!! #livemusictoronto #thebeachestoronto. * Early Valentines! ❤️🔥🍑🍆🥨 Drop by this Friday and find love with BUCKO at The Only. Guaranteed! * This Saturday&#39;s show has been canceled. See you back at The Only on February 8th!!!!&quot;,null,&quot;Instagram&quot;,&quot;https://encrypted-tbn1.gstatic.com/faviconV2?urlu003dhttps://www.instagram.comu0026clientu003dAIMu0026sizeu003d128u0026typeu003dFAVICONu0026fallback_optsu003dTYPE,SIZE,URL&quot;,[[1787061646868208,8783270,2802307243],null,null,null,null,[[2,0,0,7]]],null,&quot;6edfdc00-30fb-4a8c-ae0f-9de11ab8103d&quot;]]--></span> in the Beaches.</p>",
+      "excerpt": "",
+      "slug": "bucko-3",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615.png",
+        "id": 4282,
+        "extension": "png",
+        "width": 1024,
+        "height": 1536,
+        "filesize": 2726158,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 187738,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-300x300.png"
+          },
+          "large": {
+            "width": 683,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 1248030,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-683x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 53312,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1152,
+            "mime-type": "image/png",
+            "filesize": 1548783,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-768x1152.png"
+          },
+          "trp-custom-language-flag": {
+            "width": 8,
+            "height": 12,
+            "mime-type": "image/png",
+            "filesize": 423,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-8x12.png"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 53312,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-150x150.png"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/png",
+            "filesize": 436282,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-475x475.png"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/png",
+            "filesize": 816356,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-955x478.png"
+          },
+          "anno-bloglarge": {
+            "width": 1024,
+            "height": 640,
+            "mime-type": "image/png",
+            "filesize": 1231992,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-1024x640.png"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/png",
+            "filesize": 215675,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-400x265.png"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 48736,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-75x300.png"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 187738,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-300x300.png"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/png",
+            "filesize": 394862,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-450x450.png"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1357,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-20x20.png"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 401782,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-237x950.png"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 1539142,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-950x950.png"
+          },
+          "anno-square-large-3x": {
+            "width": 1024,
+            "height": 1425,
+            "mime-type": "image/png",
+            "filesize": 2683537,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-1024x1425.png"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1357,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-20x20.png"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 833063,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-477x956.png"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1024,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 1794569,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-1024x956.png"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 1024,
+            "height": 1434,
+            "mime-type": "image/png",
+            "filesize": 2697717,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-1024x1434.png"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 748,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-20x10.png"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 1427321,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-640x1280.png"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1024,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 2411305,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-1024x1280.png"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 748,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-20x10.png"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 211072,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-200x530.png"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 763336,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-800x530.png"
+          },
+          "anno-rectangle-3x": {
+            "width": 1024,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 1493369,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-1024x795.png"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/png",
+            "filesize": 929,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/11/IMG_2615-20x13.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-20 15:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "15",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-20 18:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "18",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-20 20:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-20 23:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4293,
+      "global_id": "castroslounge.com?id=4293",
+      "global_id_lineage": [
+        "castroslounge.com?id=4293"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-12-03 10:05:48",
+      "date_utc": "2026-12-03 15:05:48",
+      "modified": "2026-12-03 10:05:48",
+      "modified_utc": "2026-12-03 15:05:48",
+      "url": "https://castroslounge.com/event/music-bingo-castros-22/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4293",
+      "title": "Music Bingo @ Castros",
+      "description": "<p>Join us for a fun and friendly trivia night on the 1st Tuesday of every month at Castros.  Free to play and prizes for the winners.</p>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "music-bingo-castros-22",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo.png",
+        "id": 3222,
+        "extension": "png",
+        "width": 1545,
+        "height": 2000,
+        "filesize": 2346040,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 106261,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-300x300.png"
+          },
+          "large": {
+            "width": 791,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 646312,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-791x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 33103,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 994,
+            "mime-type": "image/png",
+            "filesize": 613825,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-768x994.png"
+          },
+          "1536x1536": {
+            "width": 1187,
+            "height": 1536,
+            "mime-type": "image/png",
+            "filesize": 1278121,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1187x1536.png"
+          },
+          "trp-custom-language-flag": {
+            "width": 9,
+            "height": 12,
+            "mime-type": "image/png",
+            "filesize": 451,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-9x12.png"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 33103,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-150x150.png"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/png",
+            "filesize": 240373,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-475x475.png"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/png",
+            "filesize": 497293,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-955x478.png"
+          },
+          "anno-bloglarge": {
+            "width": 1280,
+            "height": 640,
+            "mime-type": "image/png",
+            "filesize": 824342,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1280x640.png"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/png",
+            "filesize": 125103,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-400x265.png"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 33868,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-75x300.png"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 106261,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-300x300.png"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/png",
+            "filesize": 218226,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-450x450.png"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1282,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-20x20.png"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 275682,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-237x950.png"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 818615,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-950x950.png"
+          },
+          "anno-square-large-3x": {
+            "width": 1425,
+            "height": 1425,
+            "mime-type": "image/png",
+            "filesize": 1617779,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1425x1425.png"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1282,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-20x20.png"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 510234,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-477x956.png"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1545,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 1363657,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1545x956.png"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 1545,
+            "height": 1434,
+            "mime-type": "image/png",
+            "filesize": 1810254,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1545x1434.png"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 727,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-20x10.png"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 847427,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-640x1280.png"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1545,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 1662319,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1545x1280.png"
+          },
+          "anno-bloglarge-3x": {
+            "width": 1545,
+            "height": 1920,
+            "mime-type": "image/png",
+            "filesize": 1988009,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1545x1920.png"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 727,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-20x10.png"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 142784,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-200x530.png"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 443592,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-800x530.png"
+          },
+          "anno-rectangle-3x": {
+            "width": 1200,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 897329,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-1200x795.png"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/png",
+            "filesize": 919,
+            "url": "https://castroslounge.com/wp-content/uploads/2025/05/MusicBingo-20x13.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-22 19:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "22",
+        "hour": "19",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-22 21:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "22",
+        "hour": "21",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-23 00:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "23",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-23 02:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "23",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD\t\t\t\t\t\t\tclass=",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4283,
+      "global_id": "castroslounge.com?id=4283",
+      "global_id_lineage": [
+        "castroslounge.com?id=4283"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-12-01 12:12:45",
+      "date_utc": "2026-12-01 17:12:45",
+      "modified": "2026-12-01 12:12:45",
+      "modified_utc": "2026-12-01 17:12:45",
+      "url": "https://castroslounge.com/event/the-ghost-of-hank-williams-tribute-2/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4283",
+      "title": "The Ghost of Hank Williams Tribute",
+      "description": "<p>Celebrate New Years Eve in Honky Tonkin&#8217; style.  Yes, friends Hank Williams A Ghost from the Past is bringing unfiltered honky tonk to Castros Lounge!</p>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "the-ghost-of-hank-williams-tribute-2",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-scaled.jpg",
+        "id": 4285,
+        "extension": "jpg",
+        "width": 2048,
+        "height": 2560,
+        "filesize": 591659,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 30630,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-300x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 166651,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 10469,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "filesize": 151269,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-768x960.jpg"
+          },
+          "1536x1536": {
+            "width": 1229,
+            "height": 1536,
+            "mime-type": "image/jpeg",
+            "filesize": 293917,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-1229x1536.jpg"
+          },
+          "2048x2048": {
+            "width": 1638,
+            "height": 2048,
+            "mime-type": "image/jpeg",
+            "filesize": 434415,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-1638x2048.jpg"
+          },
+          "trp-custom-language-flag": {
+            "width": 10,
+            "height": 12,
+            "mime-type": "image/jpeg",
+            "filesize": 788,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-10x12.jpg"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 10469,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-150x150.jpg"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/jpeg",
+            "filesize": 60641,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-475x475.jpg"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/jpeg",
+            "filesize": 84119,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-955x478.jpg"
+          },
+          "anno-bloglarge": {
+            "width": 1280,
+            "height": 640,
+            "mime-type": "image/jpeg",
+            "filesize": 128049,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-1280x640.jpg"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/jpeg",
+            "filesize": 32332,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-400x265.jpg"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 10483,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-75x300.jpg"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 30630,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-300x300.jpg"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/jpeg",
+            "filesize": 56599,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-450x450.jpg"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 993,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-20x20.jpg"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 55771,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-237x950.jpg"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/jpeg",
+            "filesize": 164849,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-950x950.jpg"
+          },
+          "anno-square-large-3x": {
+            "width": 1425,
+            "height": 1425,
+            "mime-type": "image/jpeg",
+            "filesize": 294551,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-1425x1425.jpg"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/jpeg",
+            "filesize": 993,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-20x20.jpg"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 107393,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-477x956.jpg"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1910,
+            "height": 956,
+            "mime-type": "image/jpeg",
+            "filesize": 229671,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-1910x956.jpg"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 2865,
+            "height": 1434,
+            "mime-type": "image/jpeg",
+            "filesize": 410163,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-2865x1434.jpg"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 848,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-20x10.jpg"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 160252,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-640x1280.jpg"
+          },
+          "anno-bloglarge-2x": {
+            "width": 2560,
+            "height": 1280,
+            "mime-type": "image/jpeg",
+            "filesize": 347612,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-2560x1280.jpg"
+          },
+          "anno-bloglarge-3x": {
+            "width": 3300,
+            "height": 1920,
+            "mime-type": "image/jpeg",
+            "filesize": 632674,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-3300x1920.jpg"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/jpeg",
+            "filesize": 848,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-20x10.jpg"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 35636,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-200x530.jpg"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/jpeg",
+            "filesize": 88144,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-800x530.jpg"
+          },
+          "anno-rectangle-3x": {
+            "width": 1200,
+            "height": 795,
+            "mime-type": "image/jpeg",
+            "filesize": 156469,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-1200x795.jpg"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/jpeg",
+            "filesize": 873,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/HWilliams-20x13.jpg"
+          }
+        },
+        "original_image": "HWilliams.jpg"
+      },
+      "all_day": false,
+      "start_date": "2026-12-31 15:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "15",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-31 17:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "17",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-31 20:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "20",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-31 22:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "22",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    },
+    {
+      "id": 4286,
+      "global_id": "castroslounge.com?id=4286",
+      "global_id_lineage": [
+        "castroslounge.com?id=4286"
+      ],
+      "author": "1",
+      "status": "publish",
+      "date": "2026-12-01 12:14:46",
+      "date_utc": "2026-12-01 17:14:46",
+      "modified": "2026-12-01 12:14:46",
+      "modified_utc": "2026-12-01 17:14:46",
+      "url": "https://castroslounge.com/event/new-years-eve-dj-dance-party/",
+      "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/4286",
+      "title": "New Years Eve DJ Dance Party",
+      "description": "",
+      "excerpt": "",
+      "slug": "new-years-eve-dj-dance-party",
+      "image": {
+        "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer.png",
+        "id": 4287,
+        "extension": "png",
+        "width": 1545,
+        "height": 2000,
+        "filesize": 3349614,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 126475,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-300x300.png"
+          },
+          "large": {
+            "width": 791,
+            "height": 1024,
+            "mime-type": "image/png",
+            "filesize": 964220,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-791x1024.png"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 35607,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-150x150.png"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 994,
+            "mime-type": "image/png",
+            "filesize": 912246,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-768x994.png"
+          },
+          "1536x1536": {
+            "width": 1187,
+            "height": 1536,
+            "mime-type": "image/png",
+            "filesize": 2066387,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1187x1536.png"
+          },
+          "trp-custom-language-flag": {
+            "width": 9,
+            "height": 12,
+            "mime-type": "image/png",
+            "filesize": 394,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-9x12.png"
+          },
+          "anno-square": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/png",
+            "filesize": 35607,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-150x150.png"
+          },
+          "anno-square-large": {
+            "width": 475,
+            "height": 475,
+            "mime-type": "image/png",
+            "filesize": 296754,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-475x475.png"
+          },
+          "anno-square-portfolio": {
+            "width": 955,
+            "height": 478,
+            "mime-type": "image/png",
+            "filesize": 567139,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-955x478.png"
+          },
+          "anno-bloglarge": {
+            "width": 1280,
+            "height": 640,
+            "mime-type": "image/png",
+            "filesize": 977435,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1280x640.png"
+          },
+          "anno-rectangle": {
+            "width": 400,
+            "height": 265,
+            "mime-type": "image/png",
+            "filesize": 141997,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-400x265.png"
+          },
+          "anno-square-small": {
+            "width": 75,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 33107,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-75x300.png"
+          },
+          "anno-square-2x": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/png",
+            "filesize": 126475,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-300x300.png"
+          },
+          "anno-square-3x": {
+            "width": 450,
+            "height": 450,
+            "mime-type": "image/png",
+            "filesize": 268136,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-450x450.png"
+          },
+          "anno-square-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1064,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-20x20.png"
+          },
+          "anno-square-large-small": {
+            "width": 237,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 255196,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-237x950.png"
+          },
+          "anno-square-large-2x": {
+            "width": 950,
+            "height": 950,
+            "mime-type": "image/png",
+            "filesize": 1095347,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-950x950.png"
+          },
+          "anno-square-large-3x": {
+            "width": 1425,
+            "height": 1425,
+            "mime-type": "image/png",
+            "filesize": 2316708,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1425x1425.png"
+          },
+          "anno-square-large-mini": {
+            "width": 20,
+            "height": 20,
+            "mime-type": "image/png",
+            "filesize": 1064,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-20x20.png"
+          },
+          "anno-square-portfolio-small": {
+            "width": 477,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 534152,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-477x956.png"
+          },
+          "anno-square-portfolio-2x": {
+            "width": 1545,
+            "height": 956,
+            "mime-type": "image/png",
+            "filesize": 1825074,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1545x956.png"
+          },
+          "anno-square-portfolio-3x": {
+            "width": 1545,
+            "height": 1434,
+            "mime-type": "image/png",
+            "filesize": 2721801,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1545x1434.png"
+          },
+          "anno-square-portfolio-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 595,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-20x10.png"
+          },
+          "anno-bloglarge-small": {
+            "width": 640,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 916632,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-640x1280.png"
+          },
+          "anno-bloglarge-2x": {
+            "width": 1545,
+            "height": 1280,
+            "mime-type": "image/png",
+            "filesize": 2441264,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1545x1280.png"
+          },
+          "anno-bloglarge-3x": {
+            "width": 1545,
+            "height": 1920,
+            "mime-type": "image/png",
+            "filesize": 3514780,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1545x1920.png"
+          },
+          "anno-bloglarge-mini": {
+            "width": 20,
+            "height": 10,
+            "mime-type": "image/png",
+            "filesize": 595,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-20x10.png"
+          },
+          "anno-rectangle-small": {
+            "width": 200,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 135841,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-200x530.png"
+          },
+          "anno-rectangle-2x": {
+            "width": 800,
+            "height": 530,
+            "mime-type": "image/png",
+            "filesize": 527076,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-800x530.png"
+          },
+          "anno-rectangle-3x": {
+            "width": 1200,
+            "height": 795,
+            "mime-type": "image/png",
+            "filesize": 1131307,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-1200x795.png"
+          },
+          "anno-rectangle-mini": {
+            "width": 20,
+            "height": 13,
+            "mime-type": "image/png",
+            "filesize": 714,
+            "url": "https://castroslounge.com/wp-content/uploads/2026/12/Black-and-White-Minimalist-Abstract-Flyer-20x13.png"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-31 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-01 02:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-01 03:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-01 07:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "07",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "USD",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": [],
+      "organizer": [],
+      "custom_fields": []
+    }
+  ],
+  "rest_url": "https://castroslounge.com/wp-json/tribe/events/v1/events/?page=1&per_page=50&start_date=2026-12-03 00:00:00&end_date=2028-12-04 23:59:59&status=publish",
+  "total": 18,
+  "total_pages": 1
+}

@@ -1,0 +1,1689 @@
+{
+  "events": [
+    {
+      "id": 15880,
+      "global_id": "junctionunderground.ca?id=15880",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15880"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-11-16 17:32:19",
+      "date_utc": "2026-11-16 22:32:19",
+      "modified": "2026-11-16 17:32:19",
+      "modified_utc": "2026-11-16 22:32:19",
+      "url": "https://junctionunderground.ca/event/junction-rock-show/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15880",
+      "title": "Junction Rock Show",
+      "description": "<p>Junction UndergroundToronto, ON<br />\nThursday, December 3  •  8 PM &#8211; 12 AM<br />\nOverview<br />\nAmy, Kyle and Cola headline a night of music at the Junction Underground with special guest opener Jason Jang.</p>\n<p><a href=\"https://www.eventbrite.com/e/junction-rock-show-tickets-2004613213083?aff=oddtdtcreator\" rel=\"nofollow noopener\" target=\"_blank\">Tickets</a></p>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "junction-rock-show",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4.webp",
+        "id": 15870,
+        "extension": "webp",
+        "width": 1070,
+        "height": 1438,
+        "filesize": 116306,
+        "sizes": {
+          "medium": {
+            "width": 223,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 15392,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-4-223x300.webp",
+                "filesize": 15392
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4-223x300.webp"
+          },
+          "large": {
+            "width": 762,
+            "height": 1024,
+            "mime-type": "image/webp",
+            "filesize": 71798,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-4-762x1024.webp",
+                "filesize": 71798
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4-762x1024.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 6118,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-4-150x150.webp",
+                "filesize": 6118
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4-150x150.webp"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1032,
+            "mime-type": "image/webp",
+            "filesize": 72354,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-4-768x1032.webp",
+                "filesize": 72354
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4-768x1032.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 16870,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 806,
+            "mime-type": "image/webp",
+            "filesize": 54554,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4-600x806.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 3236,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-4-100x100.webp"
+          }
+        },
+        "original_image": "lego-money-junction-underground-screensh-4.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "lego-money-junction-underground-screensh-4.webp",
+            "filesize": 116306
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-03 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "03",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-04 00:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-04 01:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-04 05:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15874,
+      "global_id": "junctionunderground.ca?id=15874",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15874"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-11-16 17:15:58",
+      "date_utc": "2026-11-16 22:15:58",
+      "modified": "2026-11-16 17:17:10",
+      "modified_utc": "2026-11-16 22:17:10",
+      "url": "https://junctionunderground.ca/event/harbour-nights-3/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15874",
+      "title": "HARBOUR NIGHTS",
+      "description": "<p>Friday Dec 4th FREE with RSVP and arrival before 11pm, $15 at the door.<br />\nRSVP <a href=\"http://yachtrocktoronto.eventbrite.ca/\" rel=\"nofollow noopener\" target=\"_blank\">http://yachtrocktoronto.eventbrite.ca/</a></p>\n<p>HARBOUR NIGHTS (LIVE) brings its signature blend of yacht rock, rare funk and smooth disco to the heart of The Junction. Join the crew as we set sail on a sea of feel-good grooves, forgotten gems and dancefloor classics. Expect tropical vibes, curated visuals and nautical-inspired décor to set the mood for a night of smooth sailing and serious dancing.</p>\n<p>Featuring an all-star lineup of selectors, JCHAMELEON, SCULLY FUNK and JAY NUFUNK, alongside special guest DARKER THAN BLUE. Bringing decades of combined experience, deep record collections and a reputation for uncovering the best in rare grooves, soulful classics and dancefloor gems, these DJs know how to deliver a soundtrack that keeps the party moving.</p>\n<p>From the smooth sounds of Steely Dan, Toto and Michael McDonald to soulful disco, rare funk and forgotten classics, Harbour Nights celebrates the laid-back sounds and sophisticated grooves of the yacht rock era and beyond.<br />\nTROPICAL &amp; NAUTICAL ATTIRE ENCOURAGED.</p>\n<p><a href=\"https://www.eventbrite.ca/e/harbour-nights-yacht-rock-rare-funk-smooth-disco-at-junction-underground-tickets-2003074915995\" rel=\"nofollow noopener\" target=\"_blank\">https://www.eventbrite.ca/e/harbour-nights-yacht-rock-rare-funk-smooth-disco-at-junction-underground-tickets-2003074915995</a></p>",
+      "excerpt": "",
+      "slug": "harbour-nights-3",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1.webp",
+        "id": 15867,
+        "extension": "webp",
+        "width": 1092,
+        "height": 1474,
+        "filesize": 147298,
+        "sizes": {
+          "medium": {
+            "width": 222,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 15988,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-1-222x300.webp",
+                "filesize": 15988
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1-222x300.webp"
+          },
+          "large": {
+            "width": 759,
+            "height": 1024,
+            "mime-type": "image/webp",
+            "filesize": 84088,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-1-759x1024.webp",
+                "filesize": 84088
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1-759x1024.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 5862,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-1-150x150.webp",
+                "filesize": 5862
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1-150x150.webp"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1037,
+            "mime-type": "image/webp",
+            "filesize": 86018,
+            "sources": {
+              "image/webp": {
+                "file": "lego-money-junction-underground-screensh-1-768x1037.webp",
+                "filesize": 86018
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1-768x1037.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 17644,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 810,
+            "mime-type": "image/webp",
+            "filesize": 63382,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1-600x810.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 3060,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/lego-money-junction-underground-screensh-1-100x100.webp"
+          }
+        },
+        "original_image": "lego-money-junction-underground-screensh-1.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "lego-money-junction-underground-screensh-1.webp",
+            "filesize": 147298
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-04 21:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "04",
+        "hour": "21",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-05 02:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-05 02:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-05 07:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "07",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15983,
+      "global_id": "junctionunderground.ca?id=15983",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15983"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-12-02 11:51:37",
+      "date_utc": "2026-12-02 16:51:37",
+      "modified": "2026-12-02 12:11:19",
+      "modified_utc": "2026-12-02 17:11:19",
+      "url": "https://junctionunderground.ca/event/closed-for-a-private-event/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15983",
+      "title": "Private Event",
+      "description": "<p>Closed for Private Event. Book Your Event at our 150-capacity venue!</p>",
+      "excerpt": "",
+      "slug": "closed-for-a-private-event",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/closed-for-a-private-event-junction-unde.webp",
+        "id": 15988,
+        "extension": "webp",
+        "width": 604,
+        "height": 906,
+        "filesize": 31884,
+        "sizes": {
+          "medium": {
+            "width": 200,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 5894,
+            "sources": {
+              "image/webp": {
+                "file": "closed-for-a-private-event-junction-unde-200x300.webp",
+                "filesize": 5894
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/closed-for-a-private-event-junction-unde-200x300.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 3126,
+            "sources": {
+              "image/webp": {
+                "file": "closed-for-a-private-event-junction-unde-150x150.webp",
+                "filesize": 3126
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/closed-for-a-private-event-junction-unde-150x150.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 7022,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/closed-for-a-private-event-junction-unde-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 900,
+            "mime-type": "image/webp",
+            "filesize": 26264,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/closed-for-a-private-event-junction-unde-600x900.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 1902,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/closed-for-a-private-event-junction-unde-100x100.webp"
+          }
+        },
+        "original_image": "closed-for-a-private-event-junction-unde.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "closed-for-a-private-event-junction-unde.webp",
+            "filesize": 31884
+          }
+        }
+      },
+      "all_day": true,
+      "start_date": "2026-12-05 06:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "06",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-06 05:59:59",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "05",
+        "minutes": "59",
+        "seconds": "59"
+      },
+      "utc_start_date": "2026-12-05 11:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "11",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-06 10:59:59",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "10",
+        "minutes": "59",
+        "seconds": "59"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15967,
+      "global_id": "junctionunderground.ca?id=15967",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15967"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-11-30 11:55:00",
+      "date_utc": "2026-11-30 16:55:00",
+      "modified": "2026-11-30 11:55:00",
+      "modified_utc": "2026-11-30 16:55:00",
+      "url": "https://junctionunderground.ca/event/josh-keenan-w-daniel-monte-phantaisa/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15967",
+      "title": "Josh Keenan w/ Daniel Monte &#038; Phantaisa",
+      "description": "<p>Sunday, December 6, we’ve got Josh Keenan live at The Junction Underground with Daniel Monte and Phantasia. Come early and catch all three acts.</p>\n<p>📍 The Junction Underground, 2907 Dundas St. West, Toronto<br />\n🕗 8 PM<br />\n🎟️ $15 online • $20 at the door</p>\n<p><a href=\"https://www.eventbrite.com/e/josh-keenan-w-daniel-monte-phantaisa-tickets-2004852325274\" rel=\"nofollow noopener\" target=\"_blank\">Grab your advance tickets on Eventbrite⁠</a>￼</p>",
+      "excerpt": "",
+      "slug": "josh-keenan-w-daniel-monte-phantaisa",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/josh-keenan-w-daniel-monte-phantaisa-jun.webp",
+        "id": 15968,
+        "extension": "webp",
+        "width": 690,
+        "height": 866,
+        "filesize": 122878,
+        "sizes": {
+          "medium": {
+            "width": 239,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 19566,
+            "sources": {
+              "image/webp": {
+                "file": "josh-keenan-w-daniel-monte-phantaisa-jun-239x300.webp",
+                "filesize": 19566
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/josh-keenan-w-daniel-monte-phantaisa-jun-239x300.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 7622,
+            "sources": {
+              "image/webp": {
+                "file": "josh-keenan-w-daniel-monte-phantaisa-jun-150x150.webp",
+                "filesize": 7622
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/josh-keenan-w-daniel-monte-phantaisa-jun-150x150.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 23346,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/josh-keenan-w-daniel-monte-phantaisa-jun-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 753,
+            "mime-type": "image/webp",
+            "filesize": 83974,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/josh-keenan-w-daniel-monte-phantaisa-jun-600x753.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 3926,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/josh-keenan-w-daniel-monte-phantaisa-jun-100x100.webp"
+          }
+        },
+        "original_image": "josh-keenan-w-daniel-monte-phantaisa-jun.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "josh-keenan-w-daniel-monte-phantaisa-jun.webp",
+            "filesize": 122878
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-06 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-06 23:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "23",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-07 01:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "07",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-07 04:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "07",
+        "hour": "04",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15981,
+      "global_id": "junctionunderground.ca?id=15981",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15981"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-12-02 11:45:42",
+      "date_utc": "2026-12-02 16:45:42",
+      "modified": "2026-12-02 11:45:42",
+      "modified_utc": "2026-12-02 16:45:42",
+      "url": "https://junctionunderground.ca/event/ruuted-16/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15981",
+      "title": "RUUTED",
+      "description": "<p>Saturday December 12th night plans. Meet us downstairs. 🔊</p>\n<p>RUUTED is happening at The Junction Underground on December 12 with Corey Dawkins and DCONCEPT behind the decks. Bring the friends who always say “one more track.”</p>\n<p>📅 Saturday, December 12<br />\n🕙 10 p.m.<br />\n📍 The Junction Underground · 2907 Dundas St. W.<br />\n🎟️ $20 cover</p>",
+      "excerpt": "",
+      "slug": "ruuted-16",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1.webp",
+        "id": 15979,
+        "extension": "webp",
+        "width": 798,
+        "height": 1470,
+        "filesize": 154836,
+        "sizes": {
+          "medium": {
+            "width": 163,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 19576,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-1-163x300.webp",
+                "filesize": 19576
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1-163x300.webp"
+          },
+          "large": {
+            "width": 556,
+            "height": 1024,
+            "mime-type": "image/webp",
+            "filesize": 95294,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-1-556x1024.webp",
+                "filesize": 95294
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1-556x1024.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 9546,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-1-150x150.webp",
+                "filesize": 9546
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1-150x150.webp"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1415,
+            "mime-type": "image/webp",
+            "filesize": 133310,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-1-768x1415.webp",
+                "filesize": 133310
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1-768x1415.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 26624,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 1105,
+            "mime-type": "image/webp",
+            "filesize": 102054,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1-600x1105.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 4618,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1-100x100.webp"
+          }
+        },
+        "original_image": "milk-drunk-junction-underground-screensh-1.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "milk-drunk-junction-underground-screensh-1.webp",
+            "filesize": 154836
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-12 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-13 02:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-13 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-13 07:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "07",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15893,
+      "global_id": "junctionunderground.ca?id=15893",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15893"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-11-19 12:54:20",
+      "date_utc": "2026-11-19 17:54:20",
+      "modified": "2026-11-19 12:54:20",
+      "modified_utc": "2026-11-19 17:54:20",
+      "url": "https://junctionunderground.ca/event/christmas-underground/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15893",
+      "title": "CHRISTMAS UNDERGROUND",
+      "description": "<p>🎄🎅Wed Dec 16th, Josh Randell presents &#8211; CHRISTMAS UNDERGROUND!🤶</p>\n<p>Join us at Junction Underground for a little holiday cheer, Christmas karaoke, prizes and the release of Josh Randell’s annual Christmas mixtape!</p>\n<p>Wednesday, December 16 | 8 PM<br />\nJunction Underground, 2907 Dundas St W</p>\n<p>Karaoke with prizes!<br />\n1st Place: $50 High Notes Coffee + Vinyl Gift Card<br />\n2nd &amp; 3rd: Surprise prizes!</p>\n<p>Expect an eclectic mix of holiday music from this year’s Christmas mixtape and years past, plenty of karaoke fun, and maybe even a little Yuletide dance floor session if the night allows!</p>\n<p>A holiday party supporting Copernicus Lodge on Roncesvalles, hosted by Josh Randell Real Estate.</p>",
+      "excerpt": "",
+      "slug": "christmas-underground",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou.webp",
+        "id": 15894,
+        "extension": "webp",
+        "width": 1216,
+        "height": 1524,
+        "filesize": 317946,
+        "sizes": {
+          "medium": {
+            "width": 239,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 25274,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-239x300.webp",
+                "filesize": 25274
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-239x300.webp"
+          },
+          "large": {
+            "width": 817,
+            "height": 1024,
+            "mime-type": "image/webp",
+            "filesize": 160700,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-817x1024.webp",
+                "filesize": 160700
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-817x1024.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 9932,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-150x150.webp",
+                "filesize": 9932
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-150x150.webp"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 963,
+            "mime-type": "image/webp",
+            "filesize": 148884,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-768x963.webp",
+                "filesize": 148884
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-768x963.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 30314,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 752,
+            "mime-type": "image/webp",
+            "filesize": 102582,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-600x752.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 4820,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-100x100.webp"
+          }
+        },
+        "original_image": "christmas-underground-junction-undergrou.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "christmas-underground-junction-undergrou.webp",
+            "filesize": 317946
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-16 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "16",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-16 23:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "16",
+        "hour": "23",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-17 01:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "17",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-17 04:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "17",
+        "hour": "04",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [
+        {
+          "name": "Karaoke",
+          "slug": "karaoke",
+          "term_group": 0,
+          "term_taxonomy_id": 53,
+          "taxonomy": "tribe_events_cat",
+          "description": "",
+          "parent": 0,
+          "count": 11,
+          "filter": "raw",
+          "id": 53,
+          "urls": {
+            "self": "https://junctionunderground.ca/wp-json/tribe/events/v1/categories/53",
+            "collection": "https://junctionunderground.ca/wp-json/tribe/events/v1/categories"
+          }
+        }
+      ],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15897,
+      "global_id": "junctionunderground.ca?id=15897",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15897"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-11-19 12:59:18",
+      "date_utc": "2026-11-19 17:59:18",
+      "modified": "2026-11-19 12:59:18",
+      "modified_utc": "2026-11-19 17:59:18",
+      "url": "https://junctionunderground.ca/event/junction-christmas-party-w-surf-wax-4-letter-word-english-major-jflw/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15897",
+      "title": "JUNCTION CHRISTMAS PARTY w/ SURF WAX, 4 LETTER WORD, ENGLISH MAJOR &#038; JFLW",
+      "description": "<p>JUNCTION416 continues its ongoing monthly music series in December with its annual Junction Christmas party and you are not going to want to miss it! We have been planning this event for a while and are excited to announce that the event will feature two (2) 90s tribute bands: SURF WAX performing Weezer’s greatest hits and FOUR LETTER WORD performing the very best of CAKE. There will be tons of 90s classics performed live and you will not want to miss it! Also on the bill is The Junction’s very own English Major performing 90s psych rock and electro post punk band Jerry From Last Week. The event takes place on Friday December 18 at Junction Underground and advance tickets are available through Eventbrite. Grab your friends, plan ahead, and celebrate the holidays in West Toronto’s favourite music venue &#8211; Junction Underground.</p>\n<p>The monthly music series features emerging and locally established musicians at venues within The Junction all year long. There’s always something special each month!</p>\n<p>Are you a musician or in a band and interested in performing in The Junction?</p>\n<p>Check out junction416.com or email: junction416booking@gmail.com!</p>\n<p>“It’s depressing when you’re still around and your albums are out of print.”<br />\n— Lou Reed</p>\n<p>****</p>\n<p>junction416 presents:</p>\n<p>SURF WAX<br />\nw/ Four Letter Word, English Major, &amp; Jerry From Last Week</p>\n<p>Junction Underground<br />\n2907 Dundas Street West</p>\n<p>Friday December 18</p>\n<p>$10 advance / $20 door<br />\n<a href=\"https://www.eventbrite.ca/e/junction-christmas-party-w-surf-wax-4-letter-word-english-major-jflw-tickets-2005084681257?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac7K1nI4ARHs5B1FcLbMOoM_Ye9eO5QpP2i6L504x_N3xBHa5ZI0aZfHFHxrw_aem_8YSG09wIHwUZxs3-g-_C1A&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;utm_source=ig&amp;aff=oddtdtcreator\" rel=\"nofollow noopener\" target=\"_blank\">Ticket link</a></p>\n<p>9:00pm Jerry From Last Week<br />\n9:45pm English Major<br />\n10:30pm Four Letter Word<br />\n11:30pm Surf Wax</p>\n<p>Doors 8:30pm<br />\n19+</p>",
+      "excerpt": "",
+      "slug": "junction-christmas-party-w-surf-wax-4-letter-word-english-major-jflw",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1.webp",
+        "id": 15895,
+        "extension": "webp",
+        "width": 1174,
+        "height": 1524,
+        "filesize": 79334,
+        "sizes": {
+          "medium": {
+            "width": 231,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 10266,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-1-231x300.webp",
+                "filesize": 10266
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1-231x300.webp"
+          },
+          "large": {
+            "width": 789,
+            "height": 1024,
+            "mime-type": "image/webp",
+            "filesize": 49048,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-1-789x1024.webp",
+                "filesize": 49048
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1-789x1024.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 4838,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-1-150x150.webp",
+                "filesize": 4838
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1-150x150.webp"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 997,
+            "mime-type": "image/webp",
+            "filesize": 47824,
+            "sources": {
+              "image/webp": {
+                "file": "christmas-underground-junction-undergrou-1-768x997.webp",
+                "filesize": 47824
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1-768x997.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 13272,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 779,
+            "mime-type": "image/webp",
+            "filesize": 36496,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1-600x779.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 2514,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/christmas-underground-junction-undergrou-1-100x100.webp"
+          }
+        },
+        "original_image": "christmas-underground-junction-undergrou-1.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "christmas-underground-junction-undergrou-1.webp",
+            "filesize": 79334
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-18 20:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "18",
+        "hour": "20",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-19 02:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-19 01:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "01",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-19 07:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "07",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15941,
+      "global_id": "junctionunderground.ca?id=15941",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15941"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-11-27 15:31:08",
+      "date_utc": "2026-11-27 20:31:08",
+      "modified": "2026-11-27 15:31:08",
+      "modified_utc": "2026-11-27 20:31:08",
+      "url": "https://junctionunderground.ca/event/new-years-eve/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15941",
+      "title": "New Year’s Eve",
+      "description": "<p>🍾🎈New Year’s Eve Thursday Dec 31st at The Junction Underground 🥂</p>\n<p>🎉Freeloader plays live 80’s 90’s covers from 9pm to 10:30 PM, then our retro video DJ takes over with throwback music videos to keep you dancing into the new year.💋</p>\n<p>📅 Thursday, December 31<br />\n🕗 Doors at 8 PM<br />\n🎟️ $20 tickets on sale now at www.junctionunderground.ca⁠<br />\n📍 2907 Dundas Street West, Toronto</p>\n<p>See you on the dance floor!</p>",
+      "excerpt": "",
+      "slug": "new-years-eve",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/new-years-eve-junction-underground-scree.webp",
+        "id": 15942,
+        "extension": "webp",
+        "width": 526,
+        "height": 676,
+        "filesize": 46256,
+        "sizes": {
+          "medium": {
+            "width": 233,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 15362,
+            "sources": {
+              "image/webp": {
+                "file": "new-years-eve-junction-underground-scree-233x300.webp",
+                "filesize": 15362
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/new-years-eve-junction-underground-scree-233x300.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 7398,
+            "sources": {
+              "image/webp": {
+                "file": "new-years-eve-junction-underground-scree-150x150.webp",
+                "filesize": 7398
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/new-years-eve-junction-underground-scree-150x150.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 18050,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/new-years-eve-junction-underground-scree-300x300.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 4090,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/11/new-years-eve-junction-underground-scree-100x100.webp"
+          }
+        },
+        "original_image": "new-years-eve-junction-underground-scree.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "new-years-eve-junction-underground-scree.webp",
+            "filesize": 46256
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-31 20:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "31",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-01 02:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "02",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-01 01:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-01 07:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "01",
+        "hour": "07",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "&#036;20.00",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": [
+          "20.00"
+        ]
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": [
+        "woo"
+      ],
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    },
+    {
+      "id": 15977,
+      "global_id": "junctionunderground.ca?id=15977",
+      "global_id_lineage": [
+        "junctionunderground.ca?id=15977"
+      ],
+      "author": "8",
+      "status": "publish",
+      "date": "2026-12-02 11:43:05",
+      "date_utc": "2026-12-02 16:43:05",
+      "modified": "2026-12-02 11:43:05",
+      "modified_utc": "2026-12-02 16:43:05",
+      "url": "https://junctionunderground.ca/event/milk-drunk/",
+      "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/15977",
+      "title": "MILK DRUNK",
+      "description": "<p>Sat Jan 30th is Moms’ night out. Group chat, you’re up. 🪩</p>\n<p>MILK DRUNK is happening at The Junction Underground on Saturday, January 30. It’s an early-evening dance party for moms &amp; co., with millennial throwbacks and an 8 p.m. start. Come dance to the songs you still know by heart.</p>\n<p>📅 Saturday, January 30 · 8 p.m.–midnight<br />\n📍 The Junction Underground · 2907 Dundas St. W.<br />\n🎟️ Tickets via <a href=\"https://www.bloomtickets.ca/event/3068\" rel=\"nofollow noopener\" target=\"_blank\">@milkdrunktoronto</a></p>\n<p>Send this to the friend who always says, “We need a night out.”</p>",
+      "excerpt": "",
+      "slug": "milk-drunk",
+      "image": {
+        "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh.webp",
+        "id": 15978,
+        "extension": "webp",
+        "width": 1514,
+        "height": 1510,
+        "filesize": 105092,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 14398,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-300x300.webp",
+                "filesize": 14444
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-300x300.webp"
+          },
+          "large": {
+            "width": 1024,
+            "height": 1021,
+            "mime-type": "image/webp",
+            "filesize": 59658,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-1024x1021.webp",
+                "filesize": 59658
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-1024x1021.webp"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/webp",
+            "filesize": 5372,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-150x150.webp",
+                "filesize": 5372
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-150x150.webp"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 766,
+            "mime-type": "image/webp",
+            "filesize": 42818,
+            "sources": {
+              "image/webp": {
+                "file": "milk-drunk-junction-underground-screensh-768x766.webp",
+                "filesize": 42818
+              }
+            },
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-768x766.webp"
+          },
+          "woocommerce_thumbnail": {
+            "width": 300,
+            "height": 300,
+            "mime-type": "image/webp",
+            "filesize": 14444,
+            "uncropped": false,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-300x300.webp"
+          },
+          "woocommerce_single": {
+            "width": 600,
+            "height": 598,
+            "mime-type": "image/webp",
+            "filesize": 32588,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-600x598.webp"
+          },
+          "woocommerce_gallery_thumbnail": {
+            "width": 100,
+            "height": 100,
+            "mime-type": "image/webp",
+            "filesize": 2670,
+            "url": "https://junctionunderground.ca/wp-content/uploads/2026/12/milk-drunk-junction-underground-screensh-100x100.webp"
+          }
+        },
+        "original_image": "milk-drunk-junction-underground-screensh.jpg",
+        "sources": {
+          "image/webp": {
+            "file": "milk-drunk-junction-underground-screensh.webp",
+            "filesize": 105092
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2027-01-30 20:00:00",
+      "start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "30",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2027-01-31 00:00:00",
+      "end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "31",
+        "hour": "00",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2027-01-31 01:00:00",
+      "utc_start_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "31",
+        "hour": "01",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2027-01-31 05:00:00",
+      "utc_end_date_details": {
+        "year": "2027",
+        "month": "01",
+        "day": "31",
+        "hour": "05",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "",
+        "currency_code": "",
+        "currency_position": "",
+        "values": []
+      },
+      "website": "",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [],
+      "venue": {
+        "id": 77,
+        "author": "3",
+        "status": "publish",
+        "date": "2024-08-04 15:49:34",
+        "date_utc": "2024-08-04 19:49:34",
+        "modified": "2026-07-09 10:04:31",
+        "modified_utc": "2026-07-09 14:04:31",
+        "url": "https://junctionunderground.ca/venue/junction-underground/",
+        "venue": "Junction Underground",
+        "slug": "junction-underground",
+        "address": "2907 Dundas St W",
+        "city": "Toronto",
+        "province": "ON",
+        "zip": "M6P 1Z1",
+        "website": "https://junctionunderground.ca/about/",
+        "stateprovince": "ON",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "junctionunderground.ca?id=77",
+        "global_id_lineage": [
+          "junctionunderground.ca?id=77"
+        ]
+      },
+      "organizer": [],
+      "custom_fields": [],
+      "ticketed": false,
+      "is_virtual": false,
+      "virtual_url": null,
+      "virtual_video_source": ""
+    }
+  ],
+  "rest_url": "https://junctionunderground.ca/wp-json/tribe/events/v1/events/?page=1&per_page=50&start_date=2026-12-03 06:00:00&end_date=2028-12-05 05:59:59&status=publish",
+  "total": 9,
+  "total_pages": 1
+}

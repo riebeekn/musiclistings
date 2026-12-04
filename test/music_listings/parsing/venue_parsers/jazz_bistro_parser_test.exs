@@ -6,80 +6,52 @@ defmodule MusicListings.Parsing.VenueParsers.JazzBistroParserTest do
   alias MusicListings.Parsing.VenueParsers.JazzBistroParser
 
   setup do
-    index_file_path = Path.expand("#{File.cwd!()}/test/data/jazz_bistro/index.html")
-
-    single_event_file_path =
-      Path.expand("#{File.cwd!()}/test/data/jazz_bistro/single_event.html")
-
-    index_html = File.read!(index_file_path)
-
-    event =
-      single_event_file_path
+    index_json =
+      "#{File.cwd!()}/test/data/jazz_bistro/index.json"
+      |> Path.expand()
       |> File.read!()
-      |> JazzBistroParser.events()
-      |> List.first()
 
-    %{index_html: index_html, event: event}
+    events = JazzBistroParser.events(index_json)
+
+    event = Enum.find(events, &(&1["id"] == 10_692))
+
+    %{index_json: index_json, events: events, event: event}
   end
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "https://jazzbistro.ca/event-calendar/" ==
+      assert "https://jazzbistro.ca/wp-json/tribe/events/v1/events?per_page=50" ==
                JazzBistroParser.source_url()
     end
   end
 
   describe "events/1" do
-    test "returns expected events", %{index_html: index_html} do
-      events = JazzBistroParser.events(index_html)
-
-      assert 53 = Enum.count(events)
+    test "returns expected events", %{events: events} do
+      assert 45 == Enum.count(events)
     end
   end
 
   describe "next_page_url/2" do
-    test "returns the next page url", %{index_html: index_html} do
-      assert "https://jazzbistro.ca/event-calendar/list/page/2/" ==
-               JazzBistroParser.next_page_url(
-                 index_html,
-                 "https://jazzbistro.ca/event-calendar/"
-               )
-    end
-
-    test "after grabbing page 3 it returns page 4", %{index_html: index_html} do
-      assert "https://jazzbistro.ca/event-calendar/list/page/4/" ==
-               JazzBistroParser.next_page_url(
-                 index_html,
-                 "https://jazzbistro.ca/event-calendar/list/page/3/"
-               )
-    end
-
-    test "returns the nil after grabbing page 4", %{index_html: index_html} do
-      assert nil ==
-               JazzBistroParser.next_page_url(
-                 index_html,
-                 "https://jazzbistro.ca/event-calendar/list/page/4/"
-               )
+    test "returns nil on the last page", %{index_json: index_json} do
+      assert nil == JazzBistroParser.next_page_url(index_json, nil)
     end
   end
 
   describe "event_id/1" do
     test "returns event id", %{event: event} do
-      assert "jazz_bistro_2024_07_02_17_00_00" ==
-               JazzBistroParser.event_id(event)
+      assert "jazz_bistro_10692" == JazzBistroParser.event_id(event)
     end
   end
 
   describe "ignored_event_id/1" do
     test "returns ignored event id", %{event: event} do
-      assert "jazz_bistro_2024_07_02_17_00_00" ==
-               JazzBistroParser.ignored_event_id(event)
+      assert "jazz_bistro_10692" == JazzBistroParser.ignored_event_id(event)
     end
   end
 
   describe "event_title/1" do
     test "returns event title", %{event: event} do
-      assert "JB Piano Bar: Jim Clayton's Jazz Jukebox" ==
+      assert "JAZZ BISTRO'S NEW YEAR'S EVE DANCE PARTY WITH SOUL STEW" ==
                JazzBistroParser.event_title(event)
     end
   end
@@ -87,7 +59,7 @@ defmodule MusicListings.Parsing.VenueParsers.JazzBistroParserTest do
   describe "performers/1" do
     test "returns the event performers", %{event: event} do
       assert %Performers{
-               headliner: "JB Piano Bar: Jim Clayton's Jazz Jukebox",
+               headliner: "JAZZ BISTRO'S NEW YEAR'S EVE DANCE PARTY WITH SOUL STEW",
                openers: []
              } == JazzBistroParser.performers(event)
     end
@@ -95,25 +67,25 @@ defmodule MusicListings.Parsing.VenueParsers.JazzBistroParserTest do
 
   describe "event_date/1" do
     test "returns the event date", %{event: event} do
-      assert ~D[2024-07-02] == JazzBistroParser.event_date(event)
+      assert ~D[2026-12-31] == JazzBistroParser.event_date(event)
     end
   end
 
   describe "additional_dates/1" do
-    test "returns a list of additional dates", %{event: event} do
+    test "returns no additional dates", %{event: event} do
       assert [] == JazzBistroParser.additional_dates(event)
     end
   end
 
   describe "event_time/1" do
     test "returns the event start time", %{event: event} do
-      assert ~T[17:00:00] == JazzBistroParser.event_time(event)
+      assert ~T[20:00:00] == JazzBistroParser.event_time(event)
     end
   end
 
   describe "price/1" do
     test "returns the event price", %{event: event} do
-      assert %Price{format: :unknown, lo: nil, hi: nil} ==
+      assert %Price{format: :fixed, lo: Decimal.new("199.5"), hi: Decimal.new("199.5")} ==
                JazzBistroParser.price(event)
     end
   end
@@ -126,13 +98,14 @@ defmodule MusicListings.Parsing.VenueParsers.JazzBistroParserTest do
 
   describe "ticket_url/1" do
     test "returns the event ticket url", %{event: event} do
-      assert nil == JazzBistroParser.ticket_url(event)
+      assert nil ==
+               JazzBistroParser.ticket_url(event)
     end
   end
 
   describe "details_url/1" do
     test "returns the event details url", %{event: event} do
-      assert "https://jazzbistro.ca/event/jb-piano-bar-jim-claytons-jazz-jukebox-20/" ==
+      assert "https://jazzbistro.ca/event/jazz-bistros-new-years-eve-dance-party-with-soul-stew-2/" ==
                JazzBistroParser.details_url(event)
     end
   end

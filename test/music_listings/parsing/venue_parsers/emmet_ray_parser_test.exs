@@ -6,60 +6,52 @@ defmodule MusicListings.Parsing.VenueParsers.EmmetRayParserTest do
   alias MusicListings.Parsing.VenueParsers.EmmetRayParser
 
   setup do
-    index_file_path = Path.expand("#{File.cwd!()}/test/data/emmet_ray/index.html")
-
-    single_event_file_path =
-      Path.expand("#{File.cwd!()}/test/data/emmet_ray/single_event.html")
-
-    index_html = File.read!(index_file_path)
-
-    event =
-      single_event_file_path
+    index_json =
+      "#{File.cwd!()}/test/data/emmet_ray/index.json"
+      |> Path.expand()
       |> File.read!()
-      |> EmmetRayParser.events()
-      |> List.first()
 
-    %{index_html: index_html, event: event}
+    events = EmmetRayParser.events(index_json)
+
+    event = Enum.find(events, &(&1["id"] == 333_611))
+
+    %{index_json: index_json, events: events, event: event}
   end
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "https://www.theemmetray.com/entertainment/events-2023/" ==
+      assert "https://www.theemmetray.com/wp-json/tribe/events/v1/events?per_page=50" ==
                EmmetRayParser.source_url()
     end
   end
 
   describe "events/1" do
-    test "returns expected events", %{index_html: index_html} do
-      events = EmmetRayParser.events(index_html)
-
-      assert 35 = Enum.count(events)
+    test "returns expected events", %{events: events} do
+      assert 39 == Enum.count(events)
     end
   end
 
   describe "next_page_url/2" do
-    test "returns the next page url", %{index_html: index_html} do
-      assert nil == EmmetRayParser.next_page_url(index_html, nil)
+    test "returns nil on the last page", %{index_json: index_json} do
+      assert nil == EmmetRayParser.next_page_url(index_json, nil)
     end
   end
 
   describe "event_id/1" do
     test "returns event id", %{event: event} do
-      assert "emmet_ray_2024_10_21_21_00_00" ==
-               EmmetRayParser.event_id(event)
+      assert "emmet_ray_333611" == EmmetRayParser.event_id(event)
     end
   end
 
   describe "ignored_event_id/1" do
     test "returns ignored event id", %{event: event} do
-      assert "emmet_ray_2024_10_21_21_00_00" ==
-               EmmetRayParser.ignored_event_id(event)
+      assert "emmet_ray_333611" == EmmetRayParser.ignored_event_id(event)
     end
   end
 
   describe "event_title/1" do
     test "returns event title", %{event: event} do
-      assert "whiiiiiiirrrllll, Jazz inspired by Daft Punk & French House" ==
+      assert "Phil Jimenez trio, Charlie Brown Christmas Show, 17 Year Anniversary" ==
                EmmetRayParser.event_title(event)
     end
   end
@@ -67,7 +59,7 @@ defmodule MusicListings.Parsing.VenueParsers.EmmetRayParserTest do
   describe "performers/1" do
     test "returns the event performers", %{event: event} do
       assert %Performers{
-               headliner: "whiiiiiiirrrllll, Jazz inspired by Daft Punk & French House",
+               headliner: "Phil Jimenez trio, Charlie Brown Christmas Show, 17 Year Anniversary",
                openers: []
              } == EmmetRayParser.performers(event)
     end
@@ -75,26 +67,32 @@ defmodule MusicListings.Parsing.VenueParsers.EmmetRayParserTest do
 
   describe "event_date/1" do
     test "returns the event date", %{event: event} do
-      assert ~D[2024-10-21] == EmmetRayParser.event_date(event)
+      assert ~D[2026-12-03] == EmmetRayParser.event_date(event)
     end
   end
 
   describe "additional_dates/1" do
-    test "returns a list of additional dates", %{event: event} do
+    test "returns no additional dates", %{event: event} do
       assert [] == EmmetRayParser.additional_dates(event)
     end
   end
 
   describe "event_time/1" do
     test "returns the event start time", %{event: event} do
-      assert ~T[21:00:00] == EmmetRayParser.event_time(event)
+      assert ~T[18:30:00] == EmmetRayParser.event_time(event)
     end
   end
 
   describe "price/1" do
     test "returns the event price", %{event: event} do
-      assert %Price{format: :unknown, lo: nil, hi: nil} ==
+      assert %Price{format: :fixed, lo: Decimal.new("15"), hi: Decimal.new("15")} ==
                EmmetRayParser.price(event)
+    end
+
+    test "returns pay what you can", %{events: events} do
+      event = Enum.find(events, &(&1["cost"] == "PWYC"))
+
+      assert %Price{format: :pwyc, lo: nil, hi: nil} == EmmetRayParser.price(event)
     end
   end
 
@@ -106,13 +104,14 @@ defmodule MusicListings.Parsing.VenueParsers.EmmetRayParserTest do
 
   describe "ticket_url/1" do
     test "returns the event ticket url", %{event: event} do
-      assert nil == EmmetRayParser.ticket_url(event)
+      assert nil ==
+               EmmetRayParser.ticket_url(event)
     end
   end
 
   describe "details_url/1" do
     test "returns the event details url", %{event: event} do
-      assert "https://www.theemmetray.com/event/whiiiiiiirrrllll-jazz-inspired-by-house-dance-music-specifically-the-music-of-french-house-duo-daft-punk-and-free-improvisation/" ==
+      assert "https://www.theemmetray.com/event/phil-jimenez-trio-charlie-brown-christmas-show-17-year-anniversary/" ==
                EmmetRayParser.details_url(event)
     end
   end

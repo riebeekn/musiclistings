@@ -1,50 +1,29 @@
 defmodule MusicListings.Parsing.VenueParsers.JunctionUndergroundParser do
   @moduledoc """
   Parser for extracting events from https://junctionunderground.ca/
+
+  The site runs The Events Calendar, read through its REST API - see
+  `EventsCalendarApiParser`.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
-  import Meeseeks.CSS
-
-  alias MusicListings.Parsing.Selectors
-  alias MusicListings.Parsing.VenueParsers.BaseParsers.WordpressParser
+  alias MusicListings.Parsing.VenueParsers.BaseParsers.EventsCalendarApiParser
 
   @impl true
-  def source_url, do: "https://junctionunderground.ca/events/"
+  def source_url, do: EventsCalendarApiParser.source_url("https://junctionunderground.ca")
 
   @impl true
-  defdelegate retrieve_events_fun, to: WordpressParser
+  defdelegate retrieve_events_fun, to: EventsCalendarApiParser
 
   @impl true
-
-  def events(body) do
-    body
-    |> Selectors.all_matches(css("script[type=\"application/ld+json\"]"))
-    |> Enum.map(&Selectors.data/1)
-    |> Enum.reject(&is_nil/1)
-    |> Enum.flat_map(&parse_json_ld/1)
-    |> Enum.filter(&event?/1)
-  end
-
-  defp parse_json_ld(json_string) do
-    case Jason.decode(json_string) do
-      {:ok, list} when is_list(list) -> list
-      {:ok, map} when is_map(map) -> [map]
-      _fallthru -> []
-    end
-  rescue
-    _fallthru -> []
-  end
-
-  defp event?(%{"@type" => "Event"}), do: true
-  defp event?(_type), do: false
+  defdelegate events(body), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate next_page_url(body, current_url), to: WordpressParser
+  defdelegate next_page_url(body, current_url), to: EventsCalendarApiParser
 
   @impl true
   def event_id(event) do
-    WordpressParser.event_id(event, "junction_underground")
+    EventsCalendarApiParser.event_id(event, "junction_underground")
   end
 
   @impl true
@@ -53,29 +32,29 @@ defmodule MusicListings.Parsing.VenueParsers.JunctionUndergroundParser do
   end
 
   @impl true
-  defdelegate event_title(event), to: WordpressParser
+  defdelegate event_title(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate performers(event), to: WordpressParser
+  defdelegate performers(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate event_date(event), to: WordpressParser
+  defdelegate event_date(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate additional_dates(event), to: WordpressParser
+  defdelegate additional_dates(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate event_time(event), to: WordpressParser
+  defdelegate event_time(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate price(event), to: WordpressParser
+  defdelegate price(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate age_restriction(event), to: WordpressParser
+  defdelegate age_restriction(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate ticket_url(event), to: WordpressParser
+  defdelegate ticket_url(event), to: EventsCalendarApiParser
 
   @impl true
-  defdelegate details_url(event), to: WordpressParser
+  defdelegate details_url(event), to: EventsCalendarApiParser
 end

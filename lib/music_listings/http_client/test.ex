@@ -109,11 +109,6 @@ defmodule MusicListings.HttpClient.Test do
        "great_hall/detail.html"},
       {"thegreathall.ca/event/casey-mq", "great_hall/detail_no_button.html"},
       {"thegreathall.ca/event/nada-surf", "great_hall/detail_link_protect.html"},
-      # El Mocambo - only the events that leave the calendar's website icon
-      # empty need their own page fetched, so these stand for the two shapes
-      # that page comes in.  The rest are left unmatched on purpose.
-      {"elmocambo.com/event/sousapalooza-day-1", "el_mocambo/detail.html"},
-      {"elmocambo.com/event/high-flyer-release-show", "el_mocambo/detail_no_ticket_link.html"},
       # The Phoenix - the index carries neither the vendor link nor the price,
       # so each fixture stands for a different shape of an event's own page.
       # ladytron is deliberately left unmatched to exercise the "couldn't reach
