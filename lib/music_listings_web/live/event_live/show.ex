@@ -113,7 +113,7 @@ defmodule MusicListingsWeb.EventLive.Show do
   defp assign_event_seo(socket, event) do
     canonical_path = SEO.event_path(event)
     meta_description = SEO.event_meta_description(event)
-    page_title = "#{event.title} — #{event.venue.name}"
+    page_title = SEO.event_page_title(event)
 
     socket
     |> assign(:event, event)

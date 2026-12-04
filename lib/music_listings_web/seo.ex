@@ -58,39 +58,79 @@ defmodule MusicListingsWeb.SEO do
     end
   end
 
+  @doc """
+  The event page's title, without the site name (the root layout appends it).
+
+  Leads with the act and the venue, then the city and date, e.g.
+  `"Starjunk 95 at The Opera House, Toronto · Dec 4, 2026"` - matching how people
+  search for a show ("starjunk 95 toronto"). Also used as the page's og:title.
+  """
+  @spec event_page_title(Event.t()) :: String.t()
+  def event_page_title(%Event{} = event) do
+    "#{event.title} at #{event.venue.name}, #{event.venue.city} · " <>
+      Calendar.strftime(event.date, "%b %-d, %Y")
+  end
+
+  @doc """
+  The event page's meta description, built from whatever we know about the show:
+  venue and address, date and time, price, age restriction and the rest of the
+  bill. The facts come first so they survive search engines truncating the
+  snippet at ~155 characters.
+  """
   @spec event_meta_description(Event.t()) :: String.t()
   def event_meta_description(%Event{} = event) do
-    date_part = date_phrase(event.date)
-    openers_part = openers_phrase(event.openers)
-    price_part = price_phrase(event)
-
-    "#{event.title} live at #{event.venue.name} in Toronto on #{date_part}#{openers_part}. #{price_part}Full details and tickets on Toronto Music Listings."
+    [
+      "#{event.title} live at #{venue_phrase(event.venue)}, on #{date_phrase(event.date)}#{time_phrase(event.time)}.",
+      price_phrase(event),
+      age_phrase(event.age_restriction),
+      openers_phrase(event.openers),
+      "Full details and tickets on Toronto Music Listings."
+    ]
+    |> Enum.reject(&(&1 == ""))
+    |> Enum.join(" ")
     |> String.slice(0, 300)
   end
 
+  defp venue_phrase(%Venue{} = venue), do: "#{venue.name}, #{venue.street}, #{venue.city}"
+
   defp date_phrase(%Date{} = date), do: Calendar.strftime(date, "%A, %B %-d, %Y")
 
-  defp openers_phrase([]), do: ""
-
-  defp openers_phrase(openers) when is_list(openers) do
-    " with " <> Enum.join(openers, ", ")
+  defp time_phrase(%Time{minute: minute} = time) do
+    format = if minute == 0, do: "%-I%p", else: "%-I:%M%p"
+    " at " <> (time |> Calendar.strftime(format) |> String.downcase())
   end
 
-  defp price_phrase(%Event{price_format: :free}), do: "Free show. "
-  defp price_phrase(%Event{price_format: :pwyc}), do: "Pay what you can. "
+  defp time_phrase(nil), do: ""
+
+  defp age_phrase(:all_ages), do: "All ages."
+  defp age_phrase(:eighteen_plus), do: "18+."
+  defp age_phrase(:nineteen_plus), do: "19+."
+  defp age_phrase(_unknown), do: ""
+
+  defp openers_phrase(openers) when is_list(openers) do
+    case Enum.reject(openers, &(&1 in [nil, ""])) do
+      [] -> ""
+      names -> "With " <> Enum.join(names, ", ") <> "."
+    end
+  end
+
+  defp openers_phrase(_openers), do: ""
+
+  defp price_phrase(%Event{price_format: :free}), do: "Free show."
+  defp price_phrase(%Event{price_format: :pwyc}), do: "Pay what you can."
 
   defp price_phrase(%Event{price_format: :fixed, price_lo: %Decimal{} = lo}),
-    do: "Tickets $#{lo}. "
+    do: "Tickets $#{lo}."
 
   defp price_phrase(%Event{
          price_format: :range,
          price_lo: %Decimal{} = lo,
          price_hi: %Decimal{} = hi
        }),
-       do: "Tickets $#{lo}–$#{hi}. "
+       do: "Tickets $#{lo}–$#{hi}."
 
   defp price_phrase(%Event{price_format: :variable, price_lo: %Decimal{} = lo}),
-    do: "Tickets from $#{lo}. "
+    do: "Tickets from $#{lo}."
 
   defp price_phrase(_event), do: ""
 

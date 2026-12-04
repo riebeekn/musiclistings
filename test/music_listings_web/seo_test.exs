@@ -37,6 +37,71 @@ defmodule MusicListingsWeb.SEOTest do
     end
   end
 
+  describe "event_page_title/1" do
+    test "leads with the act and venue, then the city and date" do
+      venue = insert(:venue, name: "Test Hall", city: "Toronto")
+      event = insert(:event, venue: venue, title: "Starjunk 95", date: ~D[2026-12-04])
+
+      assert SEO.event_page_title(event) == "Starjunk 95 at Test Hall, Toronto · Dec 4, 2026"
+    end
+  end
+
+  describe "event_meta_description/1" do
+    setup do
+      %{venue: insert(:venue, name: "Test Hall", street: "735 Queen St E", city: "Toronto")}
+    end
+
+    test "includes the venue address, date, time, price, age restriction and openers", %{
+      venue: venue
+    } do
+      event =
+        insert(:event,
+          venue: venue,
+          title: "Starjunk 95",
+          openers: ["Opener One", "Opener Two"],
+          date: ~D[2026-12-04],
+          time: ~T[20:00:00],
+          price_format: :fixed,
+          price_lo: Decimal.new("30.00"),
+          age_restriction: :nineteen_plus
+        )
+
+      assert SEO.event_meta_description(event) ==
+               "Starjunk 95 live at Test Hall, 735 Queen St E, Toronto, on Friday, December 4, 2026 at 8pm. " <>
+                 "Tickets $30.00. 19+. With Opener One, Opener Two. " <>
+                 "Full details and tickets on Toronto Music Listings."
+    end
+
+    test "describes free and all-ages shows", %{venue: venue} do
+      event = insert(:event, venue: venue, price_format: :free, age_restriction: :all_ages)
+      assert SEO.event_meta_description(event) =~ ". Free show. All ages."
+    end
+
+    test "shows minutes when the time isn't on the hour", %{venue: venue} do
+      event = insert(:event, venue: venue, date: ~D[2026-12-04], time: ~T[19:30:00])
+      assert SEO.event_meta_description(event) =~ "December 4, 2026 at 7:30pm."
+    end
+
+    test "leaves out what we don't know", %{venue: venue} do
+      event =
+        insert(:event,
+          venue: venue,
+          title: "Starjunk 95",
+          openers: [],
+          date: ~D[2026-12-04],
+          time: nil,
+          price_format: :unknown,
+          price_lo: nil,
+          price_hi: nil,
+          age_restriction: :unknown
+        )
+
+      assert SEO.event_meta_description(event) ==
+               "Starjunk 95 live at Test Hall, 735 Queen St E, Toronto, on Friday, December 4, 2026. " <>
+                 "Full details and tickets on Toronto Music Listings."
+    end
+  end
+
   describe "event_json_ld/1" do
     test "builds a valid MusicEvent structure" do
       venue =

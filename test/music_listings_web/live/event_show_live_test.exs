@@ -30,6 +30,17 @@ defmodule MusicListingsWeb.EventLive.ShowTest do
       _venue = venue
     end
 
+    test "titles the page with the act, venue, city and date, then the site name", %{
+      conn: conn,
+      event: event,
+      venue: venue
+    } do
+      {:ok, view, _html} = live(conn, ~p"/events/#{event.id}/dream-theater-live")
+
+      assert page_title(view) ==
+               "Dream Theater Live at #{venue.name}, Toronto · Jun 1, 2026 · Toronto Music Listings"
+    end
+
     test "injects MusicEvent JSON-LD", %{conn: conn, event: event} do
       {:ok, _view, html} = live(conn, ~p"/events/#{event.id}/dream-theater-live")
 
