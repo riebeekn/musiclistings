@@ -43,12 +43,40 @@ defmodule MusicListings.Parsing.VenueParsers.HorseshoeTavernParserTest do
   end
 
   describe "event_id/1" do
-    test "returns event id", %{event: event} do
-      assert "horseshoe_tavern_2024_09_06_" == HorseshoeTavernParser.event_id(event)
+    test "returns an id built from the show's Tixr event" do
+      event = event_from("single_event_no_price.html")
+
+      assert "horseshoe_tavern_tixr_188215" == HorseshoeTavernParser.event_id(event)
+    end
+
+    test "uses the venue's own Tixr event when a show lists two vendors" do
+      event = event_from("single_event_two_vendors.html")
+
+      assert "horseshoe_tavern_tixr_192036" == HorseshoeTavernParser.event_id(event)
+    end
+
+    # The legacy listing linked Showclix rather than Tixr
+    test "raises without a Tixr link", %{event: event} do
+      assert_raise RuntimeError, ~r/no Tixr link/, fn -> HorseshoeTavernParser.event_id(event) end
+    end
+
+    # Early and late shows share a date, so the date alone can't be the id
+    test "gives every show on the listing its own id" do
+      events =
+        "#{File.cwd!()}/test/data/horseshoe_tavern/index_tixr.html"
+        |> File.read!()
+        |> HorseshoeTavernParser.events()
+
+      ids = Enum.map(events, &HorseshoeTavernParser.event_id/1)
+
+      assert 63 == length(ids)
+      assert ids == Enum.uniq(ids)
+      assert Enum.all?(ids, &String.starts_with?(&1, "horseshoe_tavern_tixr_"))
     end
   end
 
   describe "ignored_event_id/1" do
+    # Built from date and time so an event without a Tixr link can still be ignored
     test "returns ignored event id", %{event: event} do
       assert "horseshoe_tavern_2024_09_06_" == HorseshoeTavernParser.ignored_event_id(event)
     end
