@@ -138,6 +138,7 @@ defmodule MusicListings.MixProject do
       ],
       check: [
         "format",
+        "cmd mix hex.audit",
         "compile --warnings-as-errors",
         "credo --strict",
         "xref graph --label compile-connected --fail-above 0",
