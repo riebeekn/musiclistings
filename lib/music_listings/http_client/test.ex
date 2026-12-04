@@ -139,10 +139,6 @@ defmodule MusicListings.HttpClient.Test do
       # pattern matches it too.
       {"badangelbar.com/musicnovember2026.html", "bad_angel/music.html"},
       {"badangelbar.com/", "bad_angel/index.html"},
-      # The Pilot - the listing's date carries no year, so it is read off the
-      # event's own page.  Deliberately no catch-all: an event with no fixture
-      # exercises the "couldn't reach the page" path.
-      {"thepilot.ca/events/23421/", "pilot/detail.html"},
       # Story — token endpoint is fetched first, then the events API is called
       # with the token it yields.
       {"storytoronto.ca/_api/v1/access-tokens", "story/access_tokens.json"},

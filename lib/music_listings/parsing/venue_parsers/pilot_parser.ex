@@ -1,6 +1,26 @@
 defmodule MusicListings.Parsing.VenueParsers.PilotParser do
   @moduledoc """
-  Parser for extracing events from https://thepilot.ca/
+  Parser for extracting events from https://www.thepilot.ca/events
+
+  The site's own event listing is empty: the events page embeds a OneDuck
+  events widget in an iframe, so the widget's page is crawled instead.  Each
+  event is an `article.event` card, i.e.
+
+      <article class="event" id="event-43" data-categories="12">
+        <h2 class="event__title"><a href=".../embed/events/the-pilot/43">Revolution Rock Revue</a></h2>
+        <div class="event__date">Friday, Dec 18 · 7:00 pm – 11:00 pm</div>
+        <a class="button event__tickets" href="https://www.eventbrite.ca/e/...">Get tickets</a>
+      </article>
+
+  The date only carries a year for events after the current year, so it's
+  inferred from the month and day otherwise.  The widget lists everything the
+  bar puts on, so "CLOSED" notices and events filed only under a non-music
+  category (sports, trivia) are skipped.  Music isn't always categorised (the
+  jazz matinées have no category), so events are kept unless they're known not
+  to be music, rather than only keeping the "Live Music" category.
+
+  The widget's numeric event id - each occurrence of a recurring event gets
+  its own - keys the event.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
@@ -12,23 +32,16 @@ defmodule MusicListings.Parsing.VenueParsers.PilotParser do
   alias MusicListings.Parsing.Price
   alias MusicListings.Parsing.Selectors
 
-  @base_url "https://thepilot.ca"
-  @event_card_selector ".post.post_style_2"
-  @title_selector "a.post__title"
-  @ld_json_selector "script[type=\"application/ld+json\"]"
+  @source_url "https://controlcenter.oneduck.ca/embed/events/pilot"
 
-  # The numeric CMS id in the path - each occurrence of a recurring event
-  # gets its own - keys the event, so editing a title or time on the site
-  # doesn't produce a duplicate here.
-  @event_path_regex ~r{^/events/(\d+)/}
+  @non_music_categories ~w(afl nfl nhl nba mlb mls rugby soccer ufc trivia)
+  @closed_title ~r/^closed\b/i
 
-  # The "startDate" is stamped "+0000" but is really the local wall clock time
-  # (a 7:00pm show is written "T19:00:00+0000"), so the zone is dropped rather
-  # than converted.  Erlang's ISO parser also wants a colon in the offset.
-  @start_date_offset_regex ~r/([+-])(\d{2})(\d{2})$/
+  # [weekday,] month day[, year] · start – end
+  @date_time ~r/^(?:[a-z]+day,?\s+)?(?<month>[a-z]+)\.?\s+(?<day>\d{1,2})(?:,\s*(?<year>\d{4}))?\s*·\s*(?<time>\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?)/iu
 
   @impl true
-  def source_url, do: "https://www.thepilot.ca/events"
+  def source_url, do: @source_url
 
   @impl true
   def retrieve_events_fun do
@@ -37,140 +50,111 @@ defmodule MusicListings.Parsing.VenueParsers.PilotParser do
 
   @impl true
   def events(body) do
-    Selectors.all_matches(body, css(@event_card_selector))
+    non_music_ids = non_music_category_ids(body)
+
+    body
+    |> Selectors.all_matches(css("article.event"))
+    |> Enum.reject(&(closed?(&1) or non_music?(&1, non_music_ids)))
+    |> Enum.map(&parse_event/1)
+    |> Enum.reject(&is_nil/1)
   end
 
   @impl true
-  def next_page_url(_body, _current_url) do
-    nil
-  end
+  def next_page_url(_body, _current_url), do: nil
 
   @impl true
-  def event_id(event) do
-    [_match, cms_id] = Regex.run(@event_path_regex, event_path(event))
-
-    "pilot_#{cms_id}"
-  end
+  def event_id(event), do: "pilot_oneduck_#{event.id}"
 
   @impl true
-  def ignored_event_id(event) do
-    event_id(event)
-  end
+  def ignored_event_id(event), do: event_id(event)
 
   @impl true
-  def event_title(event) do
-    event
-    |> Selectors.text(css(@title_selector))
-    |> ParseHelpers.fix_encoding()
-    |> String.trim()
-  end
+  def event_title(event), do: event.title
 
   @impl true
   def performers(event) do
-    [event_title(event)]
+    [event.title]
     |> Performers.new()
   end
 
   @impl true
-  def event_date(event) do
-    event
-    |> start_datetime()
-    |> DateTime.to_date()
-  end
+  def event_date(event), do: event.date
 
   @impl true
-  def additional_dates(_event) do
-    []
-  end
+  def additional_dates(_event), do: []
 
   @impl true
-  def event_time(event) do
-    event
-    |> start_datetime()
-    |> DateTime.to_time()
-    |> Map.put(:second, 0)
-  end
+  def event_time(event), do: event.time
 
-  # The event page is fetched once per event and memoized: every callback for a
-  # given event runs in the same task process (see Crawler.EventParser), so the
-  # date and the time cost a single request between them.
-  defp start_datetime(event) do
-    url = details_url(event)
-    cache_key = {:pilot_detail, url}
+  @impl true
+  def price(_event), do: Price.unknown()
 
-    case Process.get(cache_key) do
-      nil ->
-        datetime = fetch_start_datetime(url)
-        Process.put(cache_key, datetime)
-        datetime
+  @impl true
+  def age_restriction(_event), do: :unknown
 
-      cached ->
-        cached
-    end
-  end
+  @impl true
+  def ticket_url(event), do: event.ticket_url
 
-  defp fetch_start_datetime(url) do
-    with {:ok, %HttpClient.Response{status: 200, body: body}} <- HttpClient.get(url),
-         {:ok, datetime} <- extract_start_datetime(body) do
-      datetime
-    else
-      _error ->
-        # Deliberately fail rather than fall back to a guess: a fabricated date
-        # publishes a show that isn't happening, which is worse than missing it.
-        # The raise is recorded as a parse error and surfaced in the crawl email.
-        raise "Unable to determine event date for #{url}"
-    end
-  end
+  @impl true
+  def details_url(event), do: event.details_url
 
-  defp extract_start_datetime(body) do
+  # The filter buttons map each category id to its name
+  defp non_music_category_ids(body) do
     body
-    |> Selectors.all_matches(css(@ld_json_selector))
-    |> Enum.find_value(:error, fn script ->
-      with json when is_binary(json) <- Selectors.data(script),
-           {:ok, %{"@type" => "Event", "startDate" => start_date}} <-
-             json |> remove_trailing_commas() |> Jason.decode(),
-           {:ok, datetime, _offset} <- start_date |> fix_offset() |> DateTime.from_iso8601() do
-        {:ok, datetime}
-      else
-        _not_the_event -> nil
-      end
+    |> Selectors.all_matches(css("button.filter__btn"))
+    |> Enum.filter(fn button ->
+      button
+      |> Selectors.text()
+      |> String.trim()
+      |> String.downcase()
+      |> Kernel.in(@non_music_categories)
     end)
+    |> MapSet.new(&Selectors.attr(&1, "data-category"))
   end
 
-  defp fix_offset(start_date) do
-    Regex.replace(@start_date_offset_regex, start_date, "\\1\\2:\\3")
+  defp closed?(card), do: card |> title() |> Kernel.=~(@closed_title)
+
+  defp non_music?(card, non_music_ids) do
+    case card
+         |> Selectors.attr("data-categories")
+         |> to_string()
+         |> String.split(~r/[\s,]+/, trim: true) do
+      [] -> false
+      category_ids -> Enum.all?(category_ids, &MapSet.member?(non_music_ids, &1))
+    end
   end
 
-  # The template leaves a trailing comma behind an omitted optional field
-  defp remove_trailing_commas(json) do
-    Regex.replace(~r/,\s*([\]}])/m, json, "\\1")
+  defp parse_event(card) do
+    with "event-" <> id <- Selectors.attr(card, "id"),
+         date_time when is_binary(date_time) <- Selectors.text(card, css(".event__date")),
+         %{"month" => month, "day" => day, "year" => year, "time" => time} <-
+           Regex.named_captures(@date_time, String.trim(date_time)),
+         {:ok, date} <- build_date(year, month, day),
+         {:ok, time} <- ParseHelpers.build_time_from_time_string(time) do
+      %{
+        id: id,
+        title: title(card),
+        date: date,
+        time: time,
+        details_url: Selectors.url(card, css(".event__title a")),
+        ticket_url: Selectors.url(card, css("a.event__tickets"))
+      }
+    else
+      _unreadable -> nil
+    end
   end
 
-  @impl true
-  def price(_event) do
-    Price.unknown()
+  defp title(card) do
+    card
+    |> Selectors.text(css(".event__title"))
+    |> to_string()
+    # titles can carry non-breaking spaces
+    |> String.replace(~r/\s+/u, " ")
+    |> String.trim()
   end
 
-  @impl true
-  def age_restriction(_event) do
-    :unknown
-  end
+  defp build_date("", month, day), do: ParseHelpers.build_date_from_month_day_strings(month, day)
 
-  @impl true
-  def ticket_url(_event) do
-    nil
-  end
-
-  @impl true
-  def details_url(event) do
-    @base_url <> event_path(event)
-  end
-
-  # The title link's href ends in a stray "?" (an empty query string the
-  # template leaves behind) so it is dropped rather than published.
-  defp event_path(event) do
-    event
-    |> Selectors.url(css(@title_selector))
-    |> String.trim_trailing("?")
-  end
+  defp build_date(year, month, day),
+    do: ParseHelpers.build_date_from_year_month_day_strings(year, month, day)
 end
