@@ -1,0 +1,1653 @@
+{
+  "events": [
+    {
+      "id": 6722,
+      "global_id": "www.revivaleventvenue.ca?id=6722",
+      "global_id_lineage": [
+        "www.revivaleventvenue.ca?id=6722"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-04 20:41:29",
+      "date_utc": "2026-11-05 01:41:29",
+      "modified": "2026-11-04 20:41:29",
+      "modified_utc": "2026-11-05 01:41:29",
+      "url": "https://www.revivaleventvenue.ca/event/orhan-zeynalli-live-onstage/",
+      "rest_url": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/events/6722",
+      "title": "Orhan Zeynalli &#8211; live onstage",
+      "description": "<p>For the first time in Canada, hip hop rapper <strong>Orkhan Zeynalli</strong> is coming to Toronto!<br />\n<strong>Orxan Zeynallı Torontoda!</strong></p>\n<p>A Baku Production.</p>",
+      "excerpt": "",
+      "slug": "orhan-zeynalli-live-onstage",
+      "image": {
+        "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5.jpg",
+        "id": 6723,
+        "extension": "jpg",
+        "width": 1606,
+        "height": 746,
+        "filesize": 158577,
+        "sizes": {
+          "medium": {
+            "width": 300,
+            "height": 139,
+            "mime-type": "image/jpeg",
+            "filesize": 27964,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-300x139.jpg"
+          },
+          "large": {
+            "width": 1024,
+            "height": 476,
+            "mime-type": "image/jpeg",
+            "filesize": 110399,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-1024x476.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 22558,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 357,
+            "mime-type": "image/jpeg",
+            "filesize": 77517,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-768x357.jpg"
+          },
+          "1536x1536": {
+            "width": 1536,
+            "height": 713,
+            "mime-type": "image/jpeg",
+            "filesize": 182216,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-1536x713.jpg"
+          },
+          "blog-large": {
+            "width": 669,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 61833,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-669x272.jpg"
+          },
+          "blog-medium": {
+            "width": 320,
+            "height": 202,
+            "mime-type": "image/jpeg",
+            "filesize": 35793,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-320x202.jpg"
+          },
+          "recent-posts": {
+            "width": 700,
+            "height": 441,
+            "mime-type": "image/jpeg",
+            "filesize": 87738,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-700x441.jpg"
+          },
+          "recent-works-thumbnail": {
+            "width": 66,
+            "height": 66,
+            "mime-type": "image/jpeg",
+            "filesize": 14603,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-66x66.jpg"
+          },
+          "fusion-200": {
+            "width": 200,
+            "height": 93,
+            "mime-type": "image/jpeg",
+            "filesize": 19790,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-200x93.jpg"
+          },
+          "fusion-400": {
+            "width": 400,
+            "height": 186,
+            "mime-type": "image/jpeg",
+            "filesize": 35404,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-400x186.jpg"
+          },
+          "fusion-600": {
+            "width": 600,
+            "height": 279,
+            "mime-type": "image/jpeg",
+            "filesize": 57727,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-600x279.jpg"
+          },
+          "fusion-800": {
+            "width": 800,
+            "height": 372,
+            "mime-type": "image/jpeg",
+            "filesize": 81996,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-800x372.jpg"
+          },
+          "fusion-1200": {
+            "width": 1200,
+            "height": 557,
+            "mime-type": "image/jpeg",
+            "filesize": 134757,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-1200x557.jpg"
+          },
+          "portfolio-full": {
+            "width": 940,
+            "height": 400,
+            "mime-type": "image/jpeg",
+            "filesize": 95464,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-940x400.jpg"
+          },
+          "portfolio-one": {
+            "width": 540,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 54408,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-540x272.jpg"
+          },
+          "portfolio-two": {
+            "width": 460,
+            "height": 295,
+            "mime-type": "image/jpeg",
+            "filesize": 54354,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-460x295.jpg"
+          },
+          "portfolio-three": {
+            "width": 300,
+            "height": 214,
+            "mime-type": "image/jpeg",
+            "filesize": 36467,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-300x214.jpg"
+          },
+          "portfolio-five": {
+            "width": 177,
+            "height": 142,
+            "mime-type": "image/jpeg",
+            "filesize": 23670,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/OrkhanZeynalli-Dec5-177x142.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-05 19:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "19",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-05 22:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "05",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-06 00:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "00",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-06 03:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "06",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "$88.75",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CDN",
+        "currency_position": "prefix",
+        "values": [
+          "88.75"
+        ]
+      },
+      "website": "https://www.tickettailor.com/events/bakuproduction/2435389",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [
+        {
+          "name": "Azerbaijan",
+          "slug": "azerbaijan",
+          "term_group": 0,
+          "term_taxonomy_id": 368,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 1,
+          "filter": "raw",
+          "id": 368,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/368",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "hip hop",
+          "slug": "hip-hop",
+          "term_group": 0,
+          "term_taxonomy_id": 142,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 29,
+          "filter": "raw",
+          "id": 142,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/142",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "live music",
+          "slug": "live-music",
+          "term_group": 0,
+          "term_taxonomy_id": 66,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 66,
+          "filter": "raw",
+          "id": 66,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/66",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "rap music",
+          "slug": "rap-music",
+          "term_group": 0,
+          "term_taxonomy_id": 369,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 1,
+          "filter": "raw",
+          "id": 369,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/369",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        }
+      ],
+      "venue": {
+        "id": 3769,
+        "author": "1",
+        "status": "publish",
+        "date": "2021-07-21 11:43:10",
+        "date_utc": "2021-07-21 15:43:10",
+        "modified": "2023-03-17 18:47:05",
+        "modified_utc": "2023-03-17 22:47:05",
+        "url": "https://www.revivaleventvenue.ca/venue/revival-event-venue/",
+        "venue": "Revival Event Venue",
+        "slug": "revival-event-venue",
+        "address": "783 College Street",
+        "city": "Toronto",
+        "country": "Canada",
+        "province": "Ontario",
+        "zip": "M6G 1C5",
+        "phone": "416-294-6409",
+        "website": "https://www.revivaleventvenue.ca",
+        "stateprovince": "Ontario",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "www.revivaleventvenue.ca?id=3769",
+        "global_id_lineage": [
+          "www.revivaleventvenue.ca?id=3769"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 6725,
+          "author": "3",
+          "status": "publish",
+          "date": "2026-11-04 20:41:30",
+          "date_utc": "2026-11-05 01:41:30",
+          "modified": "2026-11-04 20:41:30",
+          "modified_utc": "2026-11-05 01:41:30",
+          "url": "https://www.revivaleventvenue.ca/organizer/baku-production/",
+          "organizer": "Baku Production",
+          "slug": "baku-production",
+          "phone": "647-996-2121",
+          "global_id": "www.revivaleventvenue.ca?id=6725",
+          "global_id_lineage": [
+            "www.revivaleventvenue.ca?id=6725"
+          ]
+        }
+      ],
+      "custom_fields": []
+    },
+    {
+      "id": 6753,
+      "global_id": "www.revivaleventvenue.ca?id=6753",
+      "global_id_lineage": [
+        "www.revivaleventvenue.ca?id=6753"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-20 13:46:33",
+      "date_utc": "2026-11-20 18:46:33",
+      "modified": "2026-11-20 13:46:33",
+      "modified_utc": "2026-11-20 18:46:33",
+      "url": "https://www.revivaleventvenue.ca/event/mark-farina-at-groovin-in-the-park-holiday-family-reunion/",
+      "rest_url": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/events/6753",
+      "title": "Mark Farina at Groovin&#8217; in the Park Holiday Family Reunion",
+      "description": "<p>The Groovin’ in the Park family is getting back together for a special holiday celebration! Join us for a festive night of music, dancing and reconnecting with old friends as we bring the spirit of Groovin’ in the Park indoors for one unforgettable holiday reunion.</p>\n<p>For over a decade, Groovin’ in the Park has celebrated the music, culture and community that have made Toronto one of the world’s most diverse and influential music cities. Held annually at Woodbine Park on the last weekend of July, this free outdoor festival brings together generations of music lovers for a celebration of Soul, Funk, Disco, World Music and House Music.</p>\n<p>Now, we&#8217;re bringing that spirit back together for a special night celebrating the DJs, artists, friends and music lovers who have helped make Groovin’ in the Park such a special part of Toronto&#8217;s music community.</p>\n<h2>Headlining: MARK FARINA</h2>\n<p>An internationally acclaimed house music pioneer, MARK FARINA is a true legend of the global dance music scene. For decades, Farina has captivated dance floors with his unmistakable blend of deep house, funky grooves and signature Mushroom Jazz sound.</p>\n<p>His non-stop international touring, celebrated record collections and commitment to showcasing both emerging and established producers have earned him a devoted worldwide following. Performing more than 100 shows a year, Farina continues to push musical boundaries while staying true to the sounds that made him a household name among house music lovers.</p>",
+      "excerpt": "",
+      "slug": "mark-farina-at-groovin-in-the-park-holiday-family-reunion",
+      "image": {
+        "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait.jpg",
+        "id": 6755,
+        "extension": "jpg",
+        "width": 1080,
+        "height": 1350,
+        "filesize": 287723,
+        "sizes": {
+          "medium": {
+            "width": 240,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 49116,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-240x300.jpg"
+          },
+          "large": {
+            "width": 819,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 262560,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-819x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 27810,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 960,
+            "mime-type": "image/jpeg",
+            "filesize": 241040,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-768x960.jpg"
+          },
+          "blog-large": {
+            "width": 669,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 83088,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-669x272.jpg"
+          },
+          "blog-medium": {
+            "width": 320,
+            "height": 202,
+            "mime-type": "image/jpeg",
+            "filesize": 46712,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-320x202.jpg"
+          },
+          "recent-posts": {
+            "width": 700,
+            "height": 441,
+            "mime-type": "image/jpeg",
+            "filesize": 130927,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-700x441.jpg"
+          },
+          "recent-works-thumbnail": {
+            "width": 66,
+            "height": 66,
+            "mime-type": "image/jpeg",
+            "filesize": 17861,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-66x66.jpg"
+          },
+          "fusion-200": {
+            "width": 200,
+            "height": 250,
+            "mime-type": "image/jpeg",
+            "filesize": 40785,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-200x250.jpg"
+          },
+          "fusion-400": {
+            "width": 400,
+            "height": 500,
+            "mime-type": "image/jpeg",
+            "filesize": 96198,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-400x500.jpg"
+          },
+          "fusion-600": {
+            "width": 600,
+            "height": 750,
+            "mime-type": "image/jpeg",
+            "filesize": 169790,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-600x750.jpg"
+          },
+          "fusion-800": {
+            "width": 800,
+            "height": 1000,
+            "mime-type": "image/jpeg",
+            "filesize": 256607,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-800x1000.jpg"
+          },
+          "portfolio-full": {
+            "width": 940,
+            "height": 400,
+            "mime-type": "image/jpeg",
+            "filesize": 139394,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-940x400.jpg"
+          },
+          "portfolio-one": {
+            "width": 540,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 74576,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-540x272.jpg"
+          },
+          "portfolio-two": {
+            "width": 460,
+            "height": 295,
+            "mime-type": "image/jpeg",
+            "filesize": 73975,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-460x295.jpg"
+          },
+          "portfolio-three": {
+            "width": 300,
+            "height": 214,
+            "mime-type": "image/jpeg",
+            "filesize": 46767,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-300x214.jpg"
+          },
+          "portfolio-five": {
+            "width": 177,
+            "height": 142,
+            "mime-type": "image/jpeg",
+            "filesize": 29098,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/MArkFarina-Dec12_portrait-177x142.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-12 21:30:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "21",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-12 21:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "21",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-13 02:30:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "13",
+        "hour": "02",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-12 07:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "12",
+        "hour": "07",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "$43.85",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CDN",
+        "currency_position": "prefix",
+        "values": [
+          "43.85"
+        ]
+      },
+      "website": "https://tickets.aftrdark.ca/e/groovin-in-the-park/mark-farina-at-groovin-in-the-park-holiday-family-reunion",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [
+        {
+          "name": "dance",
+          "slug": "dance",
+          "term_group": 0,
+          "term_taxonomy_id": 89,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 58,
+          "filter": "raw",
+          "id": 89,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/89",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "house",
+          "slug": "house",
+          "term_group": 0,
+          "term_taxonomy_id": 56,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 11,
+          "filter": "raw",
+          "id": 56,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/56",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        }
+      ],
+      "venue": {
+        "id": 3769,
+        "author": "1",
+        "status": "publish",
+        "date": "2021-07-21 11:43:10",
+        "date_utc": "2021-07-21 15:43:10",
+        "modified": "2023-03-17 18:47:05",
+        "modified_utc": "2023-03-17 22:47:05",
+        "url": "https://www.revivaleventvenue.ca/venue/revival-event-venue/",
+        "venue": "Revival Event Venue",
+        "slug": "revival-event-venue",
+        "address": "783 College Street",
+        "city": "Toronto",
+        "country": "Canada",
+        "province": "Ontario",
+        "zip": "M6G 1C5",
+        "phone": "416-294-6409",
+        "website": "https://www.revivaleventvenue.ca",
+        "stateprovince": "Ontario",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "www.revivaleventvenue.ca?id=3769",
+        "global_id_lineage": [
+          "www.revivaleventvenue.ca?id=3769"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 3830,
+          "author": "1",
+          "status": "publish",
+          "date": "2021-09-02 11:59:51",
+          "date_utc": "2021-09-02 15:59:51",
+          "modified": "2021-09-02 11:59:51",
+          "modified_utc": "2021-09-02 15:59:51",
+          "url": "https://www.revivaleventvenue.ca/organizer/united-soul/",
+          "organizer": "United Soul",
+          "slug": "united-soul",
+          "global_id": "www.revivaleventvenue.ca?id=3830",
+          "global_id_lineage": [
+            "www.revivaleventvenue.ca?id=3830"
+          ]
+        }
+      ],
+      "custom_fields": []
+    },
+    {
+      "id": 6763,
+      "global_id": "www.revivaleventvenue.ca?id=6763",
+      "global_id_lineage": [
+        "www.revivaleventvenue.ca?id=6763"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-12-02 19:45:31",
+      "date_utc": "2026-12-03 00:45:31",
+      "modified": "2026-12-02 19:45:31",
+      "modified_utc": "2026-12-03 00:45:31",
+      "url": "https://www.revivaleventvenue.ca/event/detty-december-3/",
+      "rest_url": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/events/6763",
+      "title": "Detty December 3",
+      "description": "<p>Afrikaans Afrobeats Experience presents: Detty December 3</p>\n<p>Don&#8217;t miss this chance to celebrate African culture at <strong>Afrikanah&#8217;s Afrobeats Experience !</strong></p>\n<p><strong>📸 Photo Disclaimer: </strong>By attending Afrikanah, you consent to being photographed or filmed. Images may be used for promotional purposes across Afrikanah&#8217;s platforms.</p>\n<p><strong>📧 Email Opt-In Disclaimer: </strong>By purchasing a ticket and providing your email, you agree to receive updates from Afrikanah. You can unsubscribe at any time.</p>\n<p>&nbsp;</p>",
+      "excerpt": "",
+      "slug": "detty-december-3",
+      "image": {
+        "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19.jpg",
+        "id": 6764,
+        "extension": "jpg",
+        "width": 1000,
+        "height": 1328,
+        "filesize": 376628,
+        "sizes": {
+          "medium": {
+            "width": 226,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 50509,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-226x300.jpg"
+          },
+          "large": {
+            "width": 771,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 247597,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-771x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 29431,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 1020,
+            "mime-type": "image/jpeg",
+            "filesize": 246016,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-768x1020.jpg"
+          },
+          "blog-large": {
+            "width": 669,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 57527,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-669x272.jpg"
+          },
+          "blog-medium": {
+            "width": 320,
+            "height": 202,
+            "mime-type": "image/jpeg",
+            "filesize": 39022,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-320x202.jpg"
+          },
+          "recent-posts": {
+            "width": 700,
+            "height": 441,
+            "mime-type": "image/jpeg",
+            "filesize": 91285,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-700x441.jpg"
+          },
+          "recent-works-thumbnail": {
+            "width": 66,
+            "height": 66,
+            "mime-type": "image/jpeg",
+            "filesize": 20318,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-66x66.jpg"
+          },
+          "fusion-200": {
+            "width": 200,
+            "height": 266,
+            "mime-type": "image/jpeg",
+            "filesize": 45166,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-200x266.jpg"
+          },
+          "fusion-400": {
+            "width": 400,
+            "height": 531,
+            "mime-type": "image/jpeg",
+            "filesize": 102448,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-400x531.jpg"
+          },
+          "fusion-600": {
+            "width": 600,
+            "height": 797,
+            "mime-type": "image/jpeg",
+            "filesize": 177546,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-600x797.jpg"
+          },
+          "fusion-800": {
+            "width": 800,
+            "height": 1062,
+            "mime-type": "image/jpeg",
+            "filesize": 259659,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-800x1062.jpg"
+          },
+          "portfolio-full": {
+            "width": 940,
+            "height": 400,
+            "mime-type": "image/jpeg",
+            "filesize": 86285,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-940x400.jpg"
+          },
+          "portfolio-one": {
+            "width": 540,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 53001,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-540x272.jpg"
+          },
+          "portfolio-two": {
+            "width": 460,
+            "height": 295,
+            "mime-type": "image/jpeg",
+            "filesize": 56409,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-460x295.jpg"
+          },
+          "portfolio-three": {
+            "width": 300,
+            "height": 214,
+            "mime-type": "image/jpeg",
+            "filesize": 40454,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-300x214.jpg"
+          },
+          "portfolio-five": {
+            "width": 177,
+            "height": 142,
+            "mime-type": "image/jpeg",
+            "filesize": 28951,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/DettyDecember3-Dec19-177x142.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-19 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "19",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-20 02:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "02",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-20 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-20 07:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "20",
+        "hour": "07",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "$12",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CDN",
+        "currency_position": "prefix",
+        "values": [
+          "12"
+        ]
+      },
+      "website": "https://www.eventbrite.ca/e/afrikanah-afrobeats-experience-detty-december-3-w-la-french-tickets-2004250408926?aff=ebdssbdestsearch&amp;dsrp_sid=ba3cb82f-26f6-4b2c-89f8-42fb305d8a26&amp;dsrp_item_id=2004250408926",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [
+        {
+          "name": "afrobeats",
+          "slug": "afrobeats",
+          "term_group": 0,
+          "term_taxonomy_id": 87,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 38,
+          "filter": "raw",
+          "id": 87,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/87",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "caribbean",
+          "slug": "caribbean",
+          "term_group": 0,
+          "term_taxonomy_id": 96,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 32,
+          "filter": "raw",
+          "id": 96,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/96",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "francophone",
+          "slug": "francophone",
+          "term_group": 0,
+          "term_taxonomy_id": 379,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 1,
+          "filter": "raw",
+          "id": 379,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/379",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "world music",
+          "slug": "world-music",
+          "term_group": 0,
+          "term_taxonomy_id": 259,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 9,
+          "filter": "raw",
+          "id": 259,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/259",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        }
+      ],
+      "venue": {
+        "id": 3769,
+        "author": "1",
+        "status": "publish",
+        "date": "2021-07-21 11:43:10",
+        "date_utc": "2021-07-21 15:43:10",
+        "modified": "2023-03-17 18:47:05",
+        "modified_utc": "2023-03-17 22:47:05",
+        "url": "https://www.revivaleventvenue.ca/venue/revival-event-venue/",
+        "venue": "Revival Event Venue",
+        "slug": "revival-event-venue",
+        "address": "783 College Street",
+        "city": "Toronto",
+        "country": "Canada",
+        "province": "Ontario",
+        "zip": "M6G 1C5",
+        "phone": "416-294-6409",
+        "website": "https://www.revivaleventvenue.ca",
+        "stateprovince": "Ontario",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "www.revivaleventvenue.ca?id=3769",
+        "global_id_lineage": [
+          "www.revivaleventvenue.ca?id=3769"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 5533,
+          "author": "3",
+          "status": "publish",
+          "date": "2024-05-10 23:45:32",
+          "date_utc": "2024-05-11 03:45:32",
+          "modified": "2024-05-10 23:45:32",
+          "modified_utc": "2024-05-11 03:45:32",
+          "url": "https://www.revivaleventvenue.ca/organizer/afrikanah-toronto/",
+          "organizer": "Afrikanah Toronto",
+          "slug": "afrikanah-toronto",
+          "global_id": "www.revivaleventvenue.ca?id=5533",
+          "global_id_lineage": [
+            "www.revivaleventvenue.ca?id=5533"
+          ]
+        }
+      ],
+      "custom_fields": []
+    },
+    {
+      "id": 6726,
+      "global_id": "www.revivaleventvenue.ca?id=6726",
+      "global_id_lineage": [
+        "www.revivaleventvenue.ca?id=6726"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-11-04 20:52:57",
+      "date_utc": "2026-11-05 01:52:57",
+      "modified": "2026-11-04 20:52:57",
+      "modified_utc": "2026-11-05 01:52:57",
+      "url": "https://www.revivaleventvenue.ca/event/that-slow-jam-party/",
+      "rest_url": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/events/6726",
+      "title": "That Slow Jam Party",
+      "description": "<p>On Saturday<strong>, December 26</strong>, we’re putting one more thing under the tree with the gift that keeps on giving, with a special edition of That Slow Jam Party.</p>\n<h3><strong>WHAT TO EXPECT</strong></h3>\n<p>• A carefully curated R&amp;B soundtrack spanning 80s, 90s, 2000s, and today<br />\n• Slow jams, grown &amp; sexy energy<br />\n• A dancefloor built for nostalgia, romance, and real connection<br />\n• A room full of people who <em>get it<br />\n</em>• Lineup: DJ Jester. MC.: Marlon Palmer</p>\n<p>Whether you’ve been with us since the beginning or this is your first time stepping into the world of That Slow Jam Party, this night is for you.</p>\n<h3><strong>DRESS CODE</strong></h3>\n<p>Cozy. Grown. Intentional. Effort made.</p>\n<h3><strong>IMPORTANT NOTES</strong></h3>\n<p>• Early arrival strongly encouraged<br />\n• Capacity is limited<br />\n• This event will sell out<br />\n• This is a +21 event</p>\n<p>You need an access code to buy tickets.</p>",
+      "excerpt": "",
+      "slug": "that-slow-jam-party",
+      "image": {
+        "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26.jpg",
+        "id": 6727,
+        "extension": "jpg",
+        "width": 1148,
+        "height": 1371,
+        "filesize": 384201,
+        "sizes": {
+          "medium": {
+            "width": 251,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 60448,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-251x300.jpg"
+          },
+          "large": {
+            "width": 857,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 307536,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-857x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 33669,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 917,
+            "mime-type": "image/jpeg",
+            "filesize": 261872,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-768x917.jpg"
+          },
+          "blog-large": {
+            "width": 669,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 86849,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-669x272.jpg"
+          },
+          "blog-medium": {
+            "width": 320,
+            "height": 202,
+            "mime-type": "image/jpeg",
+            "filesize": 51808,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-320x202.jpg"
+          },
+          "recent-posts": {
+            "width": 700,
+            "height": 441,
+            "mime-type": "image/jpeg",
+            "filesize": 137921,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-700x441.jpg"
+          },
+          "recent-works-thumbnail": {
+            "width": 66,
+            "height": 66,
+            "mime-type": "image/jpeg",
+            "filesize": 22351,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-66x66.jpg"
+          },
+          "fusion-200": {
+            "width": 200,
+            "height": 239,
+            "mime-type": "image/jpeg",
+            "filesize": 47322,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-200x239.jpg"
+          },
+          "fusion-400": {
+            "width": 400,
+            "height": 478,
+            "mime-type": "image/jpeg",
+            "filesize": 108113,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-400x478.jpg"
+          },
+          "fusion-600": {
+            "width": 600,
+            "height": 717,
+            "mime-type": "image/jpeg",
+            "filesize": 182628,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-600x717.jpg"
+          },
+          "fusion-800": {
+            "width": 800,
+            "height": 955,
+            "mime-type": "image/jpeg",
+            "filesize": 279506,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-800x955.jpg"
+          },
+          "portfolio-full": {
+            "width": 940,
+            "height": 400,
+            "mime-type": "image/jpeg",
+            "filesize": 140571,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-940x400.jpg"
+          },
+          "portfolio-one": {
+            "width": 540,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 78242,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-540x272.jpg"
+          },
+          "portfolio-two": {
+            "width": 460,
+            "height": 295,
+            "mime-type": "image/jpeg",
+            "filesize": 79788,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-460x295.jpg"
+          },
+          "portfolio-three": {
+            "width": 300,
+            "height": 214,
+            "mime-type": "image/jpeg",
+            "filesize": 52179,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-300x214.jpg"
+          },
+          "portfolio-five": {
+            "width": 177,
+            "height": 142,
+            "mime-type": "image/jpeg",
+            "filesize": 34638,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/11/SlowJam-Dec26-177x142.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-26 22:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "26",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-27 02:30:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "02",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-27 03:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-27 07:30:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "07",
+        "minutes": "30",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CDN",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.eventbrite.com/e/that-slow-jam-party-the-gift-dec-26th-tickets-2004405320270",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [
+        {
+          "name": "1980's",
+          "slug": "1980s",
+          "term_group": 0,
+          "term_taxonomy_id": 266,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 3,
+          "filter": "raw",
+          "id": 266,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/266",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "1990s music",
+          "slug": "1990s-music",
+          "term_group": 0,
+          "term_taxonomy_id": 316,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 8,
+          "filter": "raw",
+          "id": 316,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/316",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "2000s",
+          "slug": "2000s",
+          "term_group": 0,
+          "term_taxonomy_id": 269,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 8,
+          "filter": "raw",
+          "id": 269,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/269",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "Christmas Party",
+          "slug": "christmas-party",
+          "term_group": 0,
+          "term_taxonomy_id": 70,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 2,
+          "filter": "raw",
+          "id": 70,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/70",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "RnB",
+          "slug": "rnb",
+          "term_group": 0,
+          "term_taxonomy_id": 161,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 36,
+          "filter": "raw",
+          "id": 161,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/161",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "soul",
+          "slug": "soul",
+          "term_group": 0,
+          "term_taxonomy_id": 93,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 19,
+          "filter": "raw",
+          "id": 93,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/93",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        }
+      ],
+      "venue": {
+        "id": 3769,
+        "author": "1",
+        "status": "publish",
+        "date": "2021-07-21 11:43:10",
+        "date_utc": "2021-07-21 15:43:10",
+        "modified": "2023-03-17 18:47:05",
+        "modified_utc": "2023-03-17 22:47:05",
+        "url": "https://www.revivaleventvenue.ca/venue/revival-event-venue/",
+        "venue": "Revival Event Venue",
+        "slug": "revival-event-venue",
+        "address": "783 College Street",
+        "city": "Toronto",
+        "country": "Canada",
+        "province": "Ontario",
+        "zip": "M6G 1C5",
+        "phone": "416-294-6409",
+        "website": "https://www.revivaleventvenue.ca",
+        "stateprovince": "Ontario",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "www.revivaleventvenue.ca?id=3769",
+        "global_id_lineage": [
+          "www.revivaleventvenue.ca?id=3769"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 4937,
+          "author": "3",
+          "status": "publish",
+          "date": "2023-08-09 14:51:37",
+          "date_utc": "2023-08-09 18:51:37",
+          "modified": "2023-08-09 14:51:37",
+          "modified_utc": "2023-08-09 18:51:37",
+          "url": "https://www.revivaleventvenue.ca/organizer/make-monet-media/",
+          "organizer": "Make Monet Media",
+          "slug": "make-monet-media",
+          "global_id": "www.revivaleventvenue.ca?id=4937",
+          "global_id_lineage": [
+            "www.revivaleventvenue.ca?id=4937"
+          ]
+        }
+      ],
+      "custom_fields": []
+    },
+    {
+      "id": 6766,
+      "global_id": "www.revivaleventvenue.ca?id=6766",
+      "global_id_lineage": [
+        "www.revivaleventvenue.ca?id=6766"
+      ],
+      "author": "3",
+      "status": "publish",
+      "date": "2026-12-02 19:49:27",
+      "date_utc": "2026-12-03 00:49:27",
+      "modified": "2026-12-02 20:40:26",
+      "modified_utc": "2026-12-03 01:40:26",
+      "url": "https://www.revivaleventvenue.ca/event/madhaus-day-pass/",
+      "rest_url": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/events/6766",
+      "title": "Madhaus Day Pass",
+      "description": "<h2>The Winter Day Experience ❄️</h2>\n<p>After a year of SOLD OUT MADHAUS events,<br />\nwe wanted to end the season by giving back to the people who made it happen. Our FIRST EVER DAY PARTY, a little appreciation, and one last fete before the year wraps. This one’s for the real supporters. ❤️‍🔥</p>\n<p>🔊 Soca • Bouyon • Reggae • Dancehall • Pop • R&amp;B &amp; more!</p>\n<p>EVERYONE FREE before 6:00pm with a DAY PASS available</p>",
+      "excerpt": "",
+      "slug": "madhaus-day-pass",
+      "image": {
+        "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27.jpg",
+        "id": 6767,
+        "extension": "jpg",
+        "width": 1000,
+        "height": 1260,
+        "filesize": 804424,
+        "sizes": {
+          "medium": {
+            "width": 238,
+            "height": 300,
+            "mime-type": "image/jpeg",
+            "filesize": 62074,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-238x300.jpg"
+          },
+          "large": {
+            "width": 813,
+            "height": 1024,
+            "mime-type": "image/jpeg",
+            "filesize": 439282,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-813x1024.jpg"
+          },
+          "thumbnail": {
+            "width": 150,
+            "height": 150,
+            "mime-type": "image/jpeg",
+            "filesize": 34213,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-150x150.jpg"
+          },
+          "medium_large": {
+            "width": 768,
+            "height": 968,
+            "mime-type": "image/jpeg",
+            "filesize": 402616,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-768x968.jpg"
+          },
+          "blog-large": {
+            "width": 669,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 121663,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-669x272.jpg"
+          },
+          "blog-medium": {
+            "width": 320,
+            "height": 202,
+            "mime-type": "image/jpeg",
+            "filesize": 57157,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-320x202.jpg"
+          },
+          "recent-posts": {
+            "width": 700,
+            "height": 441,
+            "mime-type": "image/jpeg",
+            "filesize": 187141,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-700x441.jpg"
+          },
+          "recent-works-thumbnail": {
+            "width": 66,
+            "height": 66,
+            "mime-type": "image/jpeg",
+            "filesize": 22843,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-66x66.jpg"
+          },
+          "fusion-200": {
+            "width": 200,
+            "height": 252,
+            "mime-type": "image/jpeg",
+            "filesize": 50322,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-200x252.jpg"
+          },
+          "fusion-400": {
+            "width": 400,
+            "height": 504,
+            "mime-type": "image/jpeg",
+            "filesize": 134057,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-400x504.jpg"
+          },
+          "fusion-600": {
+            "width": 600,
+            "height": 756,
+            "mime-type": "image/jpeg",
+            "filesize": 269197,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-600x756.jpg"
+          },
+          "fusion-800": {
+            "width": 800,
+            "height": 1008,
+            "mime-type": "image/jpeg",
+            "filesize": 424348,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-800x1008.jpg"
+          },
+          "portfolio-full": {
+            "width": 940,
+            "height": 400,
+            "mime-type": "image/jpeg",
+            "filesize": 207400,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-940x400.jpg"
+          },
+          "portfolio-one": {
+            "width": 540,
+            "height": 272,
+            "mime-type": "image/jpeg",
+            "filesize": 103709,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-540x272.jpg"
+          },
+          "portfolio-two": {
+            "width": 460,
+            "height": 295,
+            "mime-type": "image/jpeg",
+            "filesize": 98541,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-460x295.jpg"
+          },
+          "portfolio-three": {
+            "width": 300,
+            "height": 214,
+            "mime-type": "image/jpeg",
+            "filesize": 57435,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-300x214.jpg"
+          },
+          "portfolio-five": {
+            "width": 177,
+            "height": 142,
+            "mime-type": "image/jpeg",
+            "filesize": 35585,
+            "url": "https://www.revivaleventvenue.ca/wp-content/uploads/2026/12/MadHausDayPass-Dec27-177x142.jpg"
+          }
+        }
+      },
+      "all_day": false,
+      "start_date": "2026-12-27 15:00:00",
+      "start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "15",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "end_date": "2026-12-27 22:00:00",
+      "end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "22",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_start_date": "2026-12-27 20:00:00",
+      "utc_start_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "27",
+        "hour": "20",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "utc_end_date": "2026-12-28 03:00:00",
+      "utc_end_date_details": {
+        "year": "2026",
+        "month": "12",
+        "day": "28",
+        "hour": "03",
+        "minutes": "00",
+        "seconds": "00"
+      },
+      "timezone": "America/Toronto",
+      "timezone_abbr": "EST",
+      "cost": "",
+      "cost_details": {
+        "currency_symbol": "$",
+        "currency_code": "CDN",
+        "currency_position": "prefix",
+        "values": []
+      },
+      "website": "https://www.ticketgateway.com/event/view/madhaus",
+      "show_map": true,
+      "show_map_link": true,
+      "hide_from_listings": false,
+      "sticky": false,
+      "featured": false,
+      "categories": [],
+      "tags": [
+        {
+          "name": "bouyon",
+          "slug": "bouyon",
+          "term_group": 0,
+          "term_taxonomy_id": 380,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 1,
+          "filter": "raw",
+          "id": 380,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/380",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "caribbean",
+          "slug": "caribbean",
+          "term_group": 0,
+          "term_taxonomy_id": 96,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 32,
+          "filter": "raw",
+          "id": 96,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/96",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "dancehall",
+          "slug": "dancehall",
+          "term_group": 0,
+          "term_taxonomy_id": 160,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 43,
+          "filter": "raw",
+          "id": 160,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/160",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "R&amp;B",
+          "slug": "rb",
+          "term_group": 0,
+          "term_taxonomy_id": 97,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 15,
+          "filter": "raw",
+          "id": 97,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/97",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "reggae",
+          "slug": "reggae",
+          "term_group": 0,
+          "term_taxonomy_id": 67,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 28,
+          "filter": "raw",
+          "id": 67,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/67",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "RnB",
+          "slug": "rnb",
+          "term_group": 0,
+          "term_taxonomy_id": 161,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 36,
+          "filter": "raw",
+          "id": 161,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/161",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "Soca",
+          "slug": "soca",
+          "term_group": 0,
+          "term_taxonomy_id": 149,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 42,
+          "filter": "raw",
+          "id": 149,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/149",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        },
+        {
+          "name": "world music",
+          "slug": "world-music",
+          "term_group": 0,
+          "term_taxonomy_id": 259,
+          "taxonomy": "post_tag",
+          "description": "",
+          "parent": 0,
+          "count": 9,
+          "filter": "raw",
+          "id": 259,
+          "urls": {
+            "self": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags/259",
+            "collection": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/tags"
+          }
+        }
+      ],
+      "venue": {
+        "id": 3769,
+        "author": "1",
+        "status": "publish",
+        "date": "2021-07-21 11:43:10",
+        "date_utc": "2021-07-21 15:43:10",
+        "modified": "2023-03-17 18:47:05",
+        "modified_utc": "2023-03-17 22:47:05",
+        "url": "https://www.revivaleventvenue.ca/venue/revival-event-venue/",
+        "venue": "Revival Event Venue",
+        "slug": "revival-event-venue",
+        "address": "783 College Street",
+        "city": "Toronto",
+        "country": "Canada",
+        "province": "Ontario",
+        "zip": "M6G 1C5",
+        "phone": "416-294-6409",
+        "website": "https://www.revivaleventvenue.ca",
+        "stateprovince": "Ontario",
+        "show_map": true,
+        "show_map_link": true,
+        "global_id": "www.revivaleventvenue.ca?id=3769",
+        "global_id_lineage": [
+          "www.revivaleventvenue.ca?id=3769"
+        ]
+      },
+      "organizer": [
+        {
+          "id": 5519,
+          "author": "3",
+          "status": "publish",
+          "date": "2024-05-10 21:49:07",
+          "date_utc": "2024-05-11 01:49:07",
+          "modified": "2024-05-10 21:49:07",
+          "modified_utc": "2024-05-11 01:49:07",
+          "url": "https://www.revivaleventvenue.ca/organizer/the-incredible-dj-shy/",
+          "organizer": "The Incredible DJ Shy",
+          "slug": "the-incredible-dj-shy",
+          "email": "nutopiaevent@gmail.com",
+          "global_id": "www.revivaleventvenue.ca?id=5519",
+          "global_id_lineage": [
+            "www.revivaleventvenue.ca?id=5519"
+          ]
+        }
+      ],
+      "custom_fields": []
+    }
+  ],
+  "rest_url": "https://www.revivaleventvenue.ca/wp-json/tribe/events/v1/events/?page=1&per_page=50&start_date=2026-12-03 00:00:00&end_date=2028-12-04 23:59:59&status=publish",
+  "total": 5,
+  "total_pages": 1
+}

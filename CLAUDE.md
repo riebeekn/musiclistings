@@ -141,6 +141,17 @@ To add support for a new venue:
 5. Create test file at `test/music_listings/parsing/venue_parsers/[venue_name]_parser_test.exs`
 
 ### Important information regarding adding a new venue
+0. **Check the base parsers before writing a new parser.** Work out what platform the venue's site
+   runs on (WordPress + The Events Calendar, Squarespace, Wix, Tockify, Elfsight, Live Nation, DICE,
+   Showpass, Resident Advisor, ...) and look in `base_parsers/` for one that already handles it -
+   note base parser names don't always say which plugin they cover (e.g. `WordpressParser` parses
+   The Events Calendar's ld+json). Also grep existing venue parsers and `test/data/` for the
+   platform's fingerprint (e.g. `tribe-events`, `squarespace`, `wix`). Then:
+   - If a base parser fits, delegate to it and override only what differs.
+   - If none fits but another venue parser already handles the same platform, extract the shared
+     logic into a new base parser and move that venue onto it too, rather than writing a second copy.
+   - If the new parser is the first for its platform, say so in the summary so a base parser can be
+     extracted when a second venue on that platform comes along.
 1. If events are recurring and have a duplicate ID, use a combination of the venue name and event date as the event_id so that recurring events are inserted for all the appropriate dates. The ParseHelpers module contains `build_id_from_venue_and_date` and `build_id_from_venue_and_datetime` functions for this purpose.
 2. When adding the migration for the new venue populate the `google_map_url` value with the URL for the google map venue, the URL should include a pin marker for the venue.
 3. When browsing a venue's site be mindful of rate limits and do not hammer the site with requests!
