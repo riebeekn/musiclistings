@@ -1,25 +1,24 @@
 defmodule MusicListings.Parsing.VenueParsers.DrumsNFlatsParser do
   @moduledoc """
-  Parser for extracting events from https://www.drumsnflats.com/events/live-music/
+  Parser for extracting events from https://www.drumsnflats.com/live-music/
 
-  The site is on TouchBistro and has no structured listings: the schedule is
-  typed by hand into a single "event" description, one show per `<br>` separated
-  line, i.e.
+  The site is on WordPress, but the shows aren't in any events plugin or
+  structured data: the live music page lists each one as a `.dnf-show` card,
+  i.e.
 
-      Friday November 13, 9pm - ONLY DADS $10 cover
-      Saturday November 14, 9pm - RUDE E BONES $10 advance / $15 door
+      <div class="dnf-show">
+        <p><a class="button" href=".../product/zepology-live-at-...-sat-dec-5-2026/">Get Tickets</a></p>
+        <h3>Saturday, December 5 – Zepology</h3>
+        <p>9pm · $20 advance required</p>
+      </div>
 
-  so `events/1` turns each line that looks like a show into a map, and the other
-  callbacks read from it.  Because it's typed by hand:
+  The heading only carries a year for shows after the current year, so it's
+  inferred from the month and day otherwise, and the weekday is ignored. Cards
+  whose heading or time can't be read are skipped rather than failing the
+  crawl. Tickets are sold as WooCommerce products, so each show's product page
+  is used as both its ticket and details url.
 
-  - Lines that don't look like a show (headings, blurbs, typos) are skipped
-    rather than failing the crawl, as are open "TBD" dates.
-  - The weekday is ignored as it's sometimes wrong, the month and day are used.
-  - October is written as "Rocktober".
-  - There's no year, so it's inferred from the month and day.
-
-  Shows have no id or page of their own, so the id is built from the date and
-  time and every show links to the live music page, where tickets are sold.
+  Shows have no id, so it's built from the date and time.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
@@ -31,12 +30,11 @@ defmodule MusicListings.Parsing.VenueParsers.DrumsNFlatsParser do
   alias MusicListings.Parsing.Price
   alias MusicListings.Parsing.Selectors
 
-  @source_url "https://www.drumsnflats.com/events/live-music/"
+  @source_url "https://www.drumsnflats.com/live-music/"
 
-  # [weekday] month day, time - title [price]
-  @show_line ~r/^(?:[a-z]+day\s+)?(?<month>[a-z]+)\.?\s+(?<day>\d{1,2})(?:st|nd|rd|th)?,?\s+(?<time>\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?)\s*[-–—]\s*(?<rest>.+)$/iu
-  @price ~r/\s+(?<price>\$\d.*)$/u
-  @open_date ~r/^(tbd|tba)\W*$/i
+  # [weekday,] month day[, year] – title
+  @heading ~r/^(?:[a-z]+day,?\s+)?(?<month>[a-z]+)\.?\s+(?<day>\d{1,2})(?:st|nd|rd|th)?(?:,\s*(?<year>\d{4}))?\s*[-–—]\s*(?<title>.+)$/iu
+  @time ~r/\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?/i
 
   @impl true
   def source_url, do: @source_url
@@ -49,9 +47,8 @@ defmodule MusicListings.Parsing.VenueParsers.DrumsNFlatsParser do
   @impl true
   def events(body) do
     body
-    |> Selectors.all_matches(css(".list_events .item_description"))
-    |> Enum.flat_map(&Selectors.text_lines/1)
-    |> Enum.map(&parse_show_line/1)
+    |> Selectors.all_matches(css(".dnf-show"))
+    |> Enum.map(&parse_show/1)
     |> Enum.reject(&is_nil/1)
   end
 
@@ -84,13 +81,13 @@ defmodule MusicListings.Parsing.VenueParsers.DrumsNFlatsParser do
   @impl true
   def event_time(event), do: event.time
 
-  # i.e. "$15 tickets", "$10 cover" or "$10 advance / $15 door"
+  # i.e. "$15", "$10 cover", "$15 tickets" or "$20 advance required"
   @impl true
   def price(%{price: nil}), do: Price.unknown()
 
   def price(event) do
     event.price
-    |> String.replace(~r/tickets?|cover/i, "")
+    |> String.replace(~r/tickets?|cover|required/i, "")
     |> String.replace("/", "-")
     |> Price.new()
   end
@@ -99,36 +96,62 @@ defmodule MusicListings.Parsing.VenueParsers.DrumsNFlatsParser do
   def age_restriction(_event), do: :unknown
 
   @impl true
-  def ticket_url(_event), do: nil
+  def ticket_url(event), do: event.url
 
   @impl true
-  def details_url(_event), do: @source_url
+  def details_url(event), do: event.url || @source_url
 
-  defp parse_show_line(line) do
-    with %{"month" => month, "day" => day, "time" => time, "rest" => rest} <-
-           Regex.named_captures(@show_line, line),
-         {:ok, date} <-
-           month |> month_name() |> ParseHelpers.build_date_from_month_day_strings(day),
-         {:ok, time} <- ParseHelpers.build_time_from_time_string(time),
-         {title, price} <- split_price(rest),
-         false <- title == "" or title =~ @open_date do
-      %{date: date, time: time, title: title, price: price}
+  defp parse_show(show) do
+    with heading when is_binary(heading) <- show |> Selectors.text(css("h3")) |> trim(),
+         %{"month" => month, "day" => day, "year" => year, "title" => title} <-
+           Regex.named_captures(@heading, heading),
+         {:ok, date} <- build_date(year, month, day),
+         {time_string, price} <- show |> details_line() |> split_details(),
+         {:ok, time} <- ParseHelpers.build_time_from_time_string(time_string) do
+      %{
+        date: date,
+        time: time,
+        title: String.trim(title),
+        price: price,
+        url: Selectors.url(show, css("a.button"))
+      }
     else
       _not_a_show -> nil
     end
   end
 
-  defp month_name(month) do
-    case String.downcase(month) do
-      "rocktober" -> "october"
-      month -> month
+  defp build_date("", month, day), do: ParseHelpers.build_date_from_month_day_strings(month, day)
+
+  defp build_date(year, month, day),
+    do: ParseHelpers.build_date_from_year_month_day_strings(year, month, day)
+
+  # The "9pm · $15" line: the paragraph after the heading
+  defp details_line(show) do
+    show
+    |> Selectors.all_matches(css("h3 + p"))
+    |> List.first()
+    |> case do
+      nil -> ""
+      paragraph -> paragraph |> Selectors.text() |> trim()
     end
   end
 
-  defp split_price(rest) do
-    case Regex.split(@price, rest, parts: 2, include_captures: true, trim: true) do
-      [title, price] -> {String.trim(title), String.trim(price)}
-      [title] -> {String.trim(title), nil}
+  defp split_details(details) do
+    {time_part, price} =
+      case String.split(details, "·", parts: 2) do
+        [time_part, price] -> {time_part, nilify(String.trim(price))}
+        [time_part] -> {time_part, nil}
+      end
+
+    case Regex.run(@time, time_part) do
+      [time_string] -> {time_string, price}
+      nil -> nil
     end
   end
+
+  defp trim(nil), do: nil
+  defp trim(text), do: String.trim(text)
+
+  defp nilify(""), do: nil
+  defp nilify(text), do: text
 end
