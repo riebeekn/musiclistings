@@ -24,7 +24,7 @@ defmodule MusicListings.Parsing.VenueParsers.GarrisonParserTest do
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "http://www.garrisontoronto.com/listings.html" == GarrisonParser.source_url()
+      assert "https://www.garrisontoronto.com/listings.html" == GarrisonParser.source_url()
     end
   end
 

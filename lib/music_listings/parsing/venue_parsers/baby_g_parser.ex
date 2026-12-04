@@ -1,13 +1,13 @@
 defmodule MusicListings.Parsing.VenueParsers.BabyGParser do
   @moduledoc """
-  Parser for extracing events from http://thebabyg.com/
+  Parser for extracing events from https://thebabyg.com/
   """
   @behaviour MusicListings.Parsing.VenueParser
 
   alias MusicListings.Parsing.VenueParsers.BaseParsers.BgGarrisonParser
 
   @impl true
-  def source_url, do: "http://thebabyg.com"
+  def source_url, do: "https://thebabyg.com"
 
   @impl true
   defdelegate retrieve_events_fun, to: BgGarrisonParser

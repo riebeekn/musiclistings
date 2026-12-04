@@ -1,13 +1,13 @@
 defmodule MusicListings.Parsing.VenueParsers.GarrisonParser do
   @moduledoc """
-  Parser for extracing events from http://www.garrisontoronto.com
+  Parser for extracing events from https://www.garrisontoronto.com
   """
   @behaviour MusicListings.Parsing.VenueParser
 
   alias MusicListings.Parsing.VenueParsers.BaseParsers.BgGarrisonParser
 
   @impl true
-  def source_url, do: "http://www.garrisontoronto.com/listings.html"
+  def source_url, do: "https://www.garrisontoronto.com/listings.html"
 
   @impl true
   defdelegate retrieve_events_fun, to: BgGarrisonParser
