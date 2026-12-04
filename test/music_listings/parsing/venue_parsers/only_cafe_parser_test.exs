@@ -5,17 +5,20 @@ defmodule MusicListings.Parsing.VenueParsers.OnlyCafeParserTest do
   alias MusicListings.Parsing.Price
   alias MusicListings.Parsing.VenueParsers.OnlyCafeParser
 
+  # index.html is the current layout (<h2> date, <h3> performer, no time line);
+  # paragraph_layout.html is the earlier one (three <p> lines including a time).
+  # Most tests use the earlier layout because it exercises the time parsing.
   setup do
-    index_file_path = Path.expand("#{File.cwd!()}/test/data/only_cafe/index.html")
+    index_html = "#{File.cwd!()}/test/data/only_cafe/index.html" |> File.read!()
 
-    index_html = File.read!(index_file_path)
+    paragraph_html = "#{File.cwd!()}/test/data/only_cafe/paragraph_layout.html" |> File.read!()
 
     event =
-      index_html
+      paragraph_html
       |> OnlyCafeParser.events()
       |> List.first()
 
-    %{index_html: index_html, event: event}
+    %{index_html: index_html, paragraph_html: paragraph_html, event: event}
   end
 
   describe "source_url/0" do
@@ -25,16 +28,37 @@ defmodule MusicListings.Parsing.VenueParsers.OnlyCafeParserTest do
   end
 
   describe "events/1" do
-    test "returns expected events", %{index_html: index_html} do
-      events = OnlyCafeParser.events(index_html)
+    test "returns expected events", %{paragraph_html: paragraph_html} do
+      events = OnlyCafeParser.events(paragraph_html)
 
       assert 4 == Enum.count(events)
     end
 
+    test "returns events from the heading layout", %{index_html: index_html} do
+      events = OnlyCafeParser.events(index_html)
+
+      assert [
+               "Isaak Bonk & The Roast Chicken Ramblers",
+               "\"Cowboy\" Cameron Summers & The Surrey Iron Railway Quartet",
+               "Erica Red & The Easy Gay Coven",
+               "The Only Jazz Jam",
+               "BUCKO"
+             ] == Enum.map(events, &OnlyCafeParser.event_title/1)
+    end
+
+    test "parses heading layout events without a time", %{index_html: index_html} do
+      event = index_html |> OnlyCafeParser.events() |> Enum.at(1)
+
+      assert 12 == OnlyCafeParser.event_date(event).month
+      assert 4 == OnlyCafeParser.event_date(event).day
+      assert nil == OnlyCafeParser.event_time(event)
+      assert OnlyCafeParser.event_id(event) =~ ~r/^only_cafe_\d{4}_12_04$/
+    end
+
     # Google Sites splits text across spans, so this date renders as
     # "Fri day July 1 0 th" - make sure we still parse it as July 10.
-    test "parses a space-split date", %{index_html: index_html} do
-      event = index_html |> OnlyCafeParser.events() |> Enum.at(1)
+    test "parses a space-split date", %{paragraph_html: paragraph_html} do
+      event = paragraph_html |> OnlyCafeParser.events() |> Enum.at(1)
 
       assert "Kriel, Goldstein & Slavin" == OnlyCafeParser.event_title(event)
       assert ~D[2024-07-10] == OnlyCafeParser.event_date(event)

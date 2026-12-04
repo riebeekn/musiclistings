@@ -3,11 +3,13 @@ defmodule MusicListings.Parsing.VenueParsers.OnlyCafeParser do
   Parser for extracting events from https://www.theonlycafe.com/shows
 
   The Only Cafe runs a hand-maintained Google Sites page. Events have no
-  structured markup - each show is three consecutive `<p>` paragraphs (a date
-  line, a performer line, and a time line), e.g. "Thursday July 9th",
-  "Jake B.K. Trio", "7-10 P.M". Google Sites also splits text across spans, so
-  a date can render as "Fri day July 1 0 th" - we strip spaces before parsing
-  the date/time out of it.
+  structured markup - each show is a date line followed by a performer line,
+  sometimes followed by a time line, e.g. "Thursday July 9th", "Jake B.K. Trio",
+  "7-10 P.M". Google Sites gives every text block the `zfr3Q` class, whether
+  it's a paragraph or a heading: the page used to use `<p>` for all three lines,
+  and now uses an `<h2>` date and an `<h3>` performer with no time line.
+  Google Sites also splits text across spans, so a date can render as
+  "Fri day July 1 0 th" - we strip spaces before parsing the date/time out of it.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
@@ -39,7 +41,7 @@ defmodule MusicListings.Parsing.VenueParsers.OnlyCafeParser do
   def events(body) do
     paragraphs =
       body
-      |> Selectors.all_matches(css("p.zfr3Q"))
+      |> Selectors.all_matches(css(".zfr3Q"))
       |> Enum.map(&Selectors.text/1)
       |> Enum.map(&String.trim/1)
       |> Enum.reject(&(&1 == ""))
@@ -51,9 +53,10 @@ defmodule MusicListings.Parsing.VenueParsers.OnlyCafeParser do
       %{
         "date_text" => date_text,
         "title" => Enum.at(paragraphs, index + 1),
-        "time_text" => Enum.at(paragraphs, index + 2)
+        "time_text" => time_text(Enum.at(paragraphs, index + 2))
       }
     end)
+    |> Enum.reject(&(is_nil(&1["title"]) or date_paragraph?(&1["title"])))
   end
 
   @impl true
@@ -61,11 +64,13 @@ defmodule MusicListings.Parsing.VenueParsers.OnlyCafeParser do
 
   @impl true
   def event_id(event) do
-    ParseHelpers.build_id_from_venue_and_datetime(
-      "only_cafe",
-      event_date(event),
-      event_time(event)
-    )
+    case event_time(event) do
+      nil ->
+        ParseHelpers.build_id_from_venue_and_date("only_cafe", event_date(event))
+
+      time ->
+        ParseHelpers.build_id_from_venue_and_datetime("only_cafe", event_date(event), time)
+    end
   end
 
   @impl true
@@ -132,6 +137,20 @@ defmodule MusicListings.Parsing.VenueParsers.OnlyCafeParser do
   defp date_paragraph?(text) do
     squished = squish(text)
     Enum.any?(@months, &String.contains?(squished, &1)) and Regex.match?(~r/\d{1,2}/, squished)
+  end
+
+  # The time line is optional, so only treat the line after the performer as a
+  # time if it looks like one ("7-10 P.M", "8pm", "7:30-10") - otherwise it's
+  # the next show's date or other page text.
+  defp time_text(nil), do: nil
+
+  defp time_text(text) do
+    squished = squish(text)
+
+    if not date_paragraph?(text) and
+         Regex.match?(~r/^\d{1,2}(:\d{2})?(-\d{1,2}(:\d{2})?)?(a\.?m|p\.?m)?\.?$/, squished) do
+      text
+    end
   end
 
   defp meridiem(squished) do
