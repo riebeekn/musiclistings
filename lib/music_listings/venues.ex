@@ -108,11 +108,33 @@ defmodule MusicListings.Venues do
     %Venue{}
     |> Changeset.cast(attrs, @create_attrs)
     |> Changeset.validate_required(@create_attrs)
+    |> validate_google_map_url()
     |> Repo.insert()
   end
 
   def create_venue(_user, _attrs) do
     {:error, :not_allowed}
+  end
+
+  # The venue page puts the URL straight into an <iframe> src. Copying it out of Google's
+  # "Embed a map" snippet brings HTML entities along (`Lee&#39;s` for `Lee's`): in a URL the
+  # `&` starts a new parameter and the `#` a fragment, which truncates `pb` and Google answers
+  # 400. Percent-encode such characters instead (`%27` for an apostrophe).
+  @google_map_embed_prefix "https://www.google.com/maps/embed?pb="
+  @html_entity ~r/&(#\d+|#x[0-9a-f]+|[a-z]+);/i
+  defp validate_google_map_url(changeset) do
+    Changeset.validate_change(changeset, :google_map_url, fn :google_map_url, url ->
+      cond do
+        not String.starts_with?(url, @google_map_embed_prefix) ->
+          [google_map_url: "must be a Google Maps embed URL (#{@google_map_embed_prefix}...)"]
+
+        Regex.match?(@html_entity, url) ->
+          [google_map_url: "contains an HTML entity such as &#39;; percent-encode it (e.g. %27)"]
+
+        true ->
+          []
+      end
+    end)
   end
 
   @doc """

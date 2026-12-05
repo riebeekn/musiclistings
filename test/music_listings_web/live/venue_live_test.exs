@@ -125,7 +125,7 @@ defmodule MusicListingsWeb.VenueLiveTest do
             "country" => "CA",
             "postal_code" => "PC",
             "website" => "WS",
-            "google_map_url" => "MURL",
+            "google_map_url" => "https://www.google.com/maps/embed?pb=!1m14!2sBob%27s%20Bar!5e0",
             "parser_module_name" => "n/a",
             "pull_events?" => false
           }
@@ -145,6 +145,23 @@ defmodule MusicListingsWeb.VenueLiveTest do
       assert view
              |> form("#venue-form", %{"venue" => %{}})
              |> render_submit() =~ "can&#39;t be blank"
+    end
+
+    test "displays an error for a map URL containing an HTML entity", %{conn: conn} do
+      {:ok, view, _html} = live(conn, ~p"/venues/new")
+
+      assert view
+             |> form("#venue-form", %{
+               "venue" => %{
+                 "name" => "Bob's Bar",
+                 "street" => "123 Street",
+                 "postal_code" => "PC",
+                 "website" => "WS",
+                 "google_map_url" =>
+                   "https://www.google.com/maps/embed?pb=!1m14!2sBob&#39;s%20Bar!5e0"
+               }
+             })
+             |> render_submit() =~ "contains an HTML entity"
     end
   end
 end

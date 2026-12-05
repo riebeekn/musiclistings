@@ -127,7 +127,7 @@ defmodule MusicListings.VenuesTest do
       country: "CA",
       postal_code: "PC",
       website: "WS",
-      google_map_url: "MURL",
+      google_map_url: "https://www.google.com/maps/embed?pb=!1m14!2sBob%27s%20Bar!5e0",
       parser_module_name: "n/a",
       pull_events?: false
     }
@@ -149,6 +149,32 @@ defmodule MusicListings.VenuesTest do
                pull_events?: ["can't be blank"],
                street: ["can't be blank"],
                website: ["can't be blank"]
+             }
+    end
+
+    test "rejects a map URL that isn't a Google Maps embed URL" do
+      attrs = %{@valid_attrs | google_map_url: "https://maps.google.com/?q=43.6532,-79.3832"}
+      assert {:error, changeset} = Venues.create_venue(%User{role: :admin}, attrs)
+
+      assert errors_on(changeset) == %{
+               google_map_url: [
+                 "must be a Google Maps embed URL (https://www.google.com/maps/embed?pb=...)"
+               ]
+             }
+    end
+
+    test "rejects a map URL containing an HTML entity" do
+      attrs = %{
+        @valid_attrs
+        | google_map_url: "https://www.google.com/maps/embed?pb=!1m14!2sBob&#39;s%20Bar!5e0"
+      }
+
+      assert {:error, changeset} = Venues.create_venue(%User{role: :admin}, attrs)
+
+      assert errors_on(changeset) == %{
+               google_map_url: [
+                 "contains an HTML entity such as &#39;; percent-encode it (e.g. %27)"
+               ]
              }
     end
   end
