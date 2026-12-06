@@ -133,7 +133,6 @@ Oban still runs inside the web service and handles the scheduled jobs that aren'
 
 - `ParserHealthWorker` - daily; scans recent crawl history for venues whose parser yield has dropped off and emails the findings to `ADMIN_EMAIL`.  This is how a silently broken parser gets noticed.
 - `WeeklyAnalyticsWorker` - Mondays; emails the weekly engagement digest built from the [analytics](#analytics) events - ticket clicks, ticket link impressions and CTR against the prior week and a 4-week average, the top venues and events by ticket clicks, and how many upcoming events carry a ticket link.
-- `PurgeEventsWorker` - purges historical events.  Currently switched off (its crontab entry is commented out).
 
 ### Parsing modules
 
