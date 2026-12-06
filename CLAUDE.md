@@ -222,12 +222,13 @@ IPs and return the rendered HTML.
 
 ## Venues Behind a SiteGround Challenge
 
-**Linsmore Tavern** is hosted on SiteGround, which answers requests from Render's IP with a `202`
-whose body redirects to a proof-of-work challenge (`/.well-known/sgcaptcha/`). The block looks
-IP-based: the same request gets a `200` from a home connection. Headers, retrying on `202`, and a
-home-grown solver were all tried and reverted (`e194eb9`) - the solver found valid solutions, but the
-re-fetched page was just a new challenge. `LinsmoreParser` therefore fetches through Firecrawl
-(`firecrawl: true`), about 1 credit a night. If a nightly crawl reports a `fetch_error` for it, Firecrawl
+**Linsmore Tavern** and **Drums N Flats** are hosted on SiteGround, which answers requests from
+Render's IP with a `202` whose body redirects to a proof-of-work challenge
+(`/.well-known/sgcaptcha/`). The block looks IP-based: the same request gets a `200` from a home
+connection. Headers, retrying on `202`, and a home-grown solver were all tried for Linsmore and
+reverted (`e194eb9`) - the solver found valid solutions, but the re-fetched page was just a new
+challenge. `LinsmoreParser` and `DrumsNFlatsParser` therefore fetch through Firecrawl (`firecrawl:
+true`), about 1 credit each a night. If a nightly crawl reports a `fetch_error` for one, Firecrawl
 got challenged or failed that night.
 
 ## Lee's Palace and The Dance Cave

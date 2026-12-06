@@ -19,6 +19,9 @@ defmodule MusicListings.Parsing.VenueParsers.DrumsNFlatsParser do
   is used as both its ticket and details url.
 
   Shows have no id, so it's built from the date and time.
+
+  The site's host, SiteGround, answers requests from Render's IP with a `202`
+  bot challenge instead of the page, so it's fetched through Firecrawl.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
@@ -41,7 +44,7 @@ defmodule MusicListings.Parsing.VenueParsers.DrumsNFlatsParser do
 
   @impl true
   def retrieve_events_fun do
-    fn url -> HttpClient.get(url) end
+    fn url -> HttpClient.get(url, [], firecrawl: true) end
   end
 
   @impl true
