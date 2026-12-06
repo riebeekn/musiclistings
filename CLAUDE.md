@@ -170,36 +170,6 @@ To add support for a new venue:
 3. When browsing a venue's site be mindful of rate limits and do not hammer the site with requests!
 4. `MusicListings.Crawler.crawl` can be called passing in a list just containing the new venue to check that the crawler executes correctly.
 
-## Venues Render Can't Reach
-
-Some venues' origin servers silently drop Render's egress IP at the TCP layer, so the nightly
-crawl can never reach them — the connection times out before a single HTTP byte is sent
-(`%Req.TransportError{reason: :timeout}`). This is **not** fixable in a parser: no header,
-user-agent, or retry helps, because the origin never completes the TCP handshake. Confirmed from
-an IEx session on Render, where `:gen_tcp.connect` to the origin hangs on IPv4 while a reachable
-host connects instantly.
-
-Currently affected: **Wiggle Room** and **Junction Underground** (both on the same Hostinger box,
-`195.35.15.150`).
-
-These sites *are* reachable from a home/residential connection, so crawl them locally instead.
-Venues are identified by their `parser_module_name`, not their id — ids are assigned per
-environment, so a command written by prod would point at the wrong venue locally:
-
-```bash
-./bin/crawl-venue.sh WiggleRoomParser
-./bin/crawl-venue.sh WiggleRoomParser JunctionUndergroundParser
-```
-
-This runs `mix crawl_venue` with `USE_PROD_DB=true`, which points the dev app at the production
-database via `$PROD_DB_URL` (see `config/dev.exs`) so the results land in prod, and emails a
-"Local Crawl Report" to `$ADMIN_EMAIL` via Brevo (`$BREVO_API_KEY` required) just like the nightly
-crawl does. The nightly crawl summary email prints the exact command for any venue that logged a
-`fetch_error` (a timeout, other transport failure, or non-200 status). Venues that were fetched but
-listed nothing get a `no_events_error` instead and are left out of the command — that's usually a
-seasonal venue or a broken parser, and crawling locally won't help. A parser that crashes on the
-page itself logs a `page_parse_error`.
-
 ## Venues Behind a Cloudflare Challenge
 
 **Massey Hall, Roy Thomson Hall and TD Music Hall** (`*.mhrth.com`) sit behind a Cloudflare Managed
@@ -245,8 +215,7 @@ IPs and return the rendered HTML.
 - Firecrawl's free plan is 1000 credits a month. Out of credits, it answers `402` (code
   `insufficient_credits`) without scraping, which `Firecrawl.get/2` returns as an
   `OutOfCreditsError`. A listing page refused that way is logged as a `firecrawl_credits_error`
-  (not a `fetch_error`, so the venue stays out of the email's crawl-locally command, since a local
-  crawl uses the same account), `MhRthTdmhParser` stops its lookups for the rest of the crawl, and
+  (not a `fetch_error`), `MhRthTdmhParser` stops its lookups for the rest of the crawl, and
   the crawl email lists the affected venues under "Out of Firecrawl credits".
 - A curl-impersonate HTTP client used to fetch these venues. It was removed because it can't get
   through from Render's IP; it's in git history (added in `3f6e020`) if ever needed for local crawls.
@@ -259,7 +228,7 @@ IP-based: the same request gets a `200` from a home connection. Headers, retryin
 home-grown solver were all tried and reverted (`e194eb9`) - the solver found valid solutions, but the
 re-fetched page was just a new challenge. `LinsmoreParser` therefore fetches through Firecrawl
 (`firecrawl: true`), about 1 credit a night. If a nightly crawl reports a `fetch_error` for it, Firecrawl
-got challenged or failed that night; `./bin/crawl-venue.sh LinsmoreParser` is the fallback.
+got challenged or failed that night.
 
 ## Lee's Palace and The Dance Cave
 
@@ -269,7 +238,7 @@ twice. Neither source can be dropped: each has shows the other lacks, and only L
 After each crawl `Curation.remove_redundant_room_listings/0` soft-deletes the Lee's side of any open
 duplicate flag between the two, dismisses the flag, and the crawl email lists the removal. Clearing a
 listing's `deleted_at` restores it for good, since only open flags are acted on. A listing with
-`locked_from_updates` set is left for manual review. `mix curate_events` doesn't remove anything.
+`locked_from_updates` set is left for manual review.
 
 ## Database Operations
 

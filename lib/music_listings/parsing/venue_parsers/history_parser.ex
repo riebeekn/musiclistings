@@ -21,8 +21,6 @@ defmodule MusicListings.Parsing.VenueParsers.HistoryParser do
   @impl true
   defdelegate next_page_url(body, current_url), to: LiveNationParser
 
-  # Events stored while History was on Carbonhouse were keyed on title and date.
-  # `mix rekey_history_events` moves them over to the Live Nation id.
   @impl true
   defdelegate event_id(event), to: LiveNationParser
 

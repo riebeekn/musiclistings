@@ -17,7 +17,6 @@ written in [Elixir](https://elixir-lang.org/) and [Phoenix LiveView](https://hex
   - [Background jobs](#background-jobs)
   - [Parsing modules](#parsing-modules)
   - [Adding a new venue](#adding-a-new-venue)
-  - [Venues Render can't reach](#venues-render-cant-reach)
   - [Venues behind a Cloudflare challenge](#venues-behind-a-cloudflare-challenge)
 - [Analytics](#analytics)
 - [Monitoring](#monitoring)
@@ -42,12 +41,12 @@ Erlang / Elixir versions are pinned in `.tool-versions` ([asdf](https://asdf-vm.
 
 - Copy `.envrc_template` to `.envrc` and update / source the required environment variables (or install [direnv](https://direnv.net/docs/installation.html)):
   - `ADMIN_EMAIL` - the email address the application will send communications to.  The application sends an email summary of the nightly event population runs and also when an event is submitted via the UI.  In development these emails are not actually sent, they are available at [http://localhost:4000/dev/mailbox](http://localhost:4000/dev/mailbox) instead.  See [http://localhost:4000/dev/gallery](http://localhost:4000/dev/gallery) for a preview of the emails.
-  - `PROD_DB_URL` - Render's **external** Postgres connection string.  Only needed for the [helper scripts](#helper-scripts) that talk to the production database (`bin/pull-prod-db.sh`, `bin/crawl-venue.sh`); the app itself doesn't need it.  Requires your IP to be on the Render database's inbound allowlist (see [Terraform](#terraform)).
+  - `PROD_DB_URL` - Render's **external** Postgres connection string.  Only needed for `bin/pull-prod-db.sh` (see [helper scripts](#helper-scripts)); the app itself doesn't need it.  Requires your IP to be on the Render database's inbound allowlist (see [Terraform](#terraform)).
 - Install dependencies and set up the database: `mix setup` (this runs `deps.get`, `ecto.setup` and builds assets).
 - Run the server (`iex -S mix phx.server`).  Now you can visit [`localhost:4000`](http://localhost:4000) from your browser.
 - A fresh local database has venues but no events.  To populate events, either:
   - Run the crawler from `iex`: `MusicListings.Workers.DataRetrievalWorker.perform(%{})` (this crawls every venue and takes a while), or
-  - Crawl a single venue: `mix crawl_venue DanforthMusicHallParser`, or
+  - Crawl a single venue from `iex`: `{:ok, venue} = MusicListings.Venues.fetch_venue_by_parser_module_name("DanforthMusicHallParser"); MusicListings.Crawler.crawl([venue])`, or
   - Pull down the latest production data with `./bin/pull-prod-db.sh` (fastest, requires `PROD_DB_URL`).
 
 ### Tests and code quality
@@ -65,12 +64,10 @@ Both `mix check` and `mix test` should be run and passing before opening a PR.  
 The scripts in `bin/` each document their own usage in a header comment:
 
 - `bin/pull-prod-db.sh` - dumps the production database and restores it into the local dev database, so you can work against real crawl data.
-- `bin/crawl-venue.sh` - crawls the given venues from your machine and writes the results **straight to production**.  See [Venues Render can't reach](#venues-render-cant-reach).
 - `bin/start-ngrok-server.sh` / `bin/stop-ngrok-server.sh` - exposes the local dev server over an ngrok tunnel and prints a QR code, for checking mobile-only behaviour without deploying.
 
 ### Mix tasks
 
-- `mix crawl_venue [VenueName]Parser ...` - crawls the given venues against whichever database the app is pointed at.  Venues are identified by `parser_module_name`, not id.  See [Venues Render can't reach](#venues-render-cant-reach).
 - `mix list_live_nation_venues` - dumps the LiveNation venues that actually have tracked events to a CSV.  LiveNation lists ~800 Toronto venues but only ~50 have events, so this is the shortlist worth writing parsers for.
 
 ## Admin functionality
@@ -151,27 +148,12 @@ Any errors encountered during parsing will be inserted into the `crawl_errors` d
 1. Create a parser at `lib/music_listings/parsing/venue_parsers/[venue_name]_parser.ex` implementing the `VenueParser` behaviour (inherit from a base parser if the venue is on a known platform).
 2. Add the venue to the `venues` table via a migration in `priv/repo/migrations/`.  Populate `google_map_url` with a Google Maps URL that includes a pin marker for the venue.
 3. Add example data files at `test/data/[venue_name]/` and a test at `test/music_listings/parsing/venue_parsers/[venue_name]_parser_test.exs`.
-4. Verify the venue crawls end to end with `mix crawl_venue [VenueName]Parser`.
+4. Verify the venue crawls end to end by passing it to `MusicListings.Crawler.crawl/1` from `iex` (see [Running the app locally](#running-the-app-locally)).
 
 A couple of things worth knowing:
 
 - If a venue's events are recurring and share a duplicate id, build the event id from a combination of the venue name and the event date so that each occurrence is inserted.  `ParseHelpers.build_id_from_venue_and_date/2` and `build_id_from_venue_and_datetime/2` exist for this.
 - Be mindful of rate limits when browsing a venue's site - don't hammer it with requests.
-
-### Venues Render can't reach
-
-Some venues' origin servers silently drop Render's egress IP at the TCP layer, so the nightly crawl can never reach them - the connection times out before a single HTTP byte is sent (`%Req.TransportError{reason: :timeout}`).  This is **not** fixable in a parser: no header, user agent or retry helps, because the origin never completes the TCP handshake.
-
-These sites *are* reachable from a home/residential connection, so they get crawled locally instead:
-
-```
-./bin/crawl-venue.sh WiggleRoomParser
-./bin/crawl-venue.sh WiggleRoomParser JunctionUndergroundParser
-```
-
-That runs `mix crawl_venue` with `USE_PROD_DB=true`, which points the dev app at the production database via `$PROD_DB_URL` (see `config/dev.exs`) so the results land in prod, and mails a "Local Crawl Report" to `$ADMIN_EMAIL` via Brevo (so `$BREVO_API_KEY` must be set) - the same report the nightly crawl sends.  Venues are identified by their `parser_module_name` rather than their id, since ids are assigned per environment.  The nightly crawl summary email prints the exact command to run for any venue that reported "No events found".
-
-Currently affected: **Wiggle Room** and **Junction Underground** (both on the same Hostinger box).
 
 ### Venues behind a Cloudflare challenge
 

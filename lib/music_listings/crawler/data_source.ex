@@ -19,8 +19,7 @@ defmodule MusicListings.Crawler.DataSource do
       or a crash inside the parser's `retrieve_events_fun`.
     * `:firecrawl_credits_error` - the page goes through Firecrawl, and the
       account is out of credits.  Kept apart from `:fetch_error` because the
-      venue's site was never asked, and crawling it locally won't help: that
-      uses the same Firecrawl account.
+      venue's site was never asked.
     * `:page_parse_error` - the page was fetched but the parser's `events/1` or
       `next_page_url/2` blew up on it.
   """

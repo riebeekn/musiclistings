@@ -16,16 +16,13 @@ defmodule MusicListings.Emails.LatestCrawlResults do
   alias MusicListingsSchema.VenueCrawlSummary
   alias MusicListingsUtilities.DateHelpers
 
-  @default_title "Nightly Crawl Report"
+  @report_title "Nightly Crawl Report"
 
   @doc """
   Builds the crawl summary email.
 
   ## Options
 
-    * `:title` - heading and subject prefix.  Defaults to "Nightly Crawl Report";
-      `mix crawl_venue` passes "Local Crawl Report" so a run from a laptop is
-      distinguishable from the nightly one in the inbox.
     * `:added_events` - the events the crawl added.  Looked up from the crawl's
       time window unless passed in - `preview/0` supplies its own so it can
       render without touching the database.
@@ -38,8 +35,6 @@ defmodule MusicListings.Emails.LatestCrawlResults do
     crawl_summary =
       Repo.preload(crawl_summary, crawl_errors: [:venue], venue_crawl_summaries: [:venue])
 
-    title = Keyword.get(opts, :title, @default_title)
-
     added_events =
       Keyword.get(opts, :added_events) || Events.list_events_added_during_crawl(crawl_summary)
 
@@ -49,10 +44,10 @@ defmodule MusicListings.Emails.LatestCrawlResults do
     new()
     |> to_site_admin()
     |> from_noreply()
-    |> subject(subject_line(title, crawl_summary))
+    |> subject(subject_line(crawl_summary))
     |> body(
       mjml(%{
-        title: title,
+        title: @report_title,
         crawl_summary: crawl_summary,
         added_events: added_events,
         review_flags: review_flags,
@@ -61,12 +56,12 @@ defmodule MusicListings.Emails.LatestCrawlResults do
     )
   end
 
-  defp subject_line(title, %{new: new, errors: errors}) when errors > 0 do
-    "#{title} — #{new} new, #{errors} #{pluralize(errors, "error")}"
+  defp subject_line(%{new: new, errors: errors}) when errors > 0 do
+    "#{@report_title} — #{new} new, #{errors} #{pluralize(errors, "error")}"
   end
 
-  defp subject_line(title, %{new: new}) do
-    "#{title} — #{new} new #{pluralize(new, "event")}"
+  defp subject_line(%{new: new}) do
+    "#{@report_title} — #{new} new #{pluralize(new, "event")}"
   end
 
   defp mjml(assigns) do
@@ -75,7 +70,6 @@ defmodule MusicListings.Emails.LatestCrawlResults do
       |> Map.put(:venue_rows, sort_venues(assigns.crawl_summary.venue_crawl_summaries))
       |> Map.put(:error_count, Enum.count(assigns.crawl_summary.crawl_errors))
       |> Map.put(:added_event_count, Enum.count(assigns.added_events))
-      |> Map.put(:unreachable_venues, unreachable_venues(assigns.crawl_summary.crawl_errors))
       |> Map.put(
         :out_of_credits_venues,
         out_of_credits_venues(assigns.crawl_summary.crawl_errors)
@@ -158,8 +152,7 @@ defmodule MusicListings.Emails.LatestCrawlResults do
           <div style="color:#ece9e0;font-size:13px;line-height:1.5;">
             Firecrawl refused requests tonight because the account is out of credits, so these
             venues weren't crawled, or were only partly crawled. Their stored listings were left
-            as they were. Credits reset with the monthly plan; crawling locally won't help, as it
-            uses the same account.
+            as they were. Credits reset with the monthly plan.
           </div>
           <div style="color:#a8a49a;font-size:12px;line-height:1.45;padding-top:8px;">
             {@out_of_credits_venues |> Enum.map_join(" · ", & &1.name)}
@@ -191,23 +184,6 @@ defmodule MusicListings.Emails.LatestCrawlResults do
           </div>
         </mj-text>
       <% end %>
-    <% end %>
-
-    <%= if @unreachable_venues != [] do %>
-      <.h2>Crawl locally</.h2>
-      <.muted>
-        Run this from the project root to re-crawl every venue whose site couldn't be fetched:
-      </.muted>
-      <mj-text padding="6px 0">
-        <div style="border-left:3px solid #d8ff3e;background-color:#1c1c1d;border-radius:6px;padding:12px 14px;">
-          <div style="color:#d8ff3e;font-size:12px;line-height:1.45;word-break:break-word;font-family:'Space Mono','SFMono-Regular',monospace;">
-            {local_crawl_command(@unreachable_venues)}
-          </div>
-          <div style="color:#a8a49a;font-size:11px;line-height:1.45;padding-top:8px;">
-            {@unreachable_venues |> Enum.map_join(" · ", & &1.name)}
-          </div>
-        </div>
-      </mj-text>
     <% end %>
 
     <%= if @title_flags != [] do %>
@@ -288,14 +264,6 @@ defmodule MusicListings.Emails.LatestCrawlResults do
     """
   end
 
-  defp unreachable_venues(crawl_errors) do
-    crawl_errors
-    |> Enum.filter(&(&1.type == :fetch_error))
-    |> Enum.map(& &1.venue)
-    |> Enum.uniq_by(& &1.id)
-    |> Enum.sort_by(& &1.name)
-  end
-
   # Venues Firecrawl refused for want of credits: their listing page (a
   # firecrawl_credits_error), or their follow-up lookups, which roll up into a
   # lookup_error whose lines carry the out of credits message
@@ -309,18 +277,6 @@ defmodule MusicListings.Emails.LatestCrawlResults do
     |> Enum.map(& &1.venue)
     |> Enum.uniq_by(& &1.id)
     |> Enum.sort_by(& &1.name)
-  end
-
-  # A fetch error usually means the venue's origin blocks Render's egress IP (a
-  # timeout) or its bot protection (a 403), and the fix starts by crawling it
-  # from a machine that can reach it - so hand over a single command covering
-  # every venue that couldn't be fetched.  Venues that were fetched but listed
-  # nothing are left out: a seasonal venue won't have more events locally.
-  #
-  # Identify venues by parser_module_name, not id: this command is written by
-  # prod but pasted into a local shell, and venue ids differ between the two.
-  defp local_crawl_command(venues) do
-    "bin/crawl-venue.sh #{Enum.map_join(venues, " ", & &1.parser_module_name)}"
   end
 
   defp sort_venues(venue_crawl_summaries) do

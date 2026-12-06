@@ -120,8 +120,8 @@ IP of the machine running the apply, looked up at plan/apply time via
 - When your home IP changes, external access stops working - the fix is to re-run
   `./tf_apply.sh` from the machine that needs access, which refreshes the entry.
 
-This is what the root README's `PROD_DB_URL` (used by `bin/pull-prod-db.sh` and
-`bin/crawl-venue.sh`) depends on.  The connection string itself comes from the
+This is what the root README's `PROD_DB_URL` (used by `bin/pull-prod-db.sh`) depends
+on.  The connection string itself comes from the
 `db_connection_info` output, which is marked sensitive, so read it with:
 
 ```
