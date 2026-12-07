@@ -136,6 +136,35 @@ defmodule MusicListings.AnalyticsTest do
       assert hd(report.top_events).id == headliner.id
     end
 
+    test "reports the prior week's and each baseline week's top event clicks" do
+      venue = insert(:venue)
+      big = insert(:event, venue: venue)
+      small = insert(:event, venue: venue)
+
+      # prior week [07-18 12:00, 07-25 12:00) - also the last baseline week
+      for _click <- 1..3, do: click(big, ~U[2024-07-20 12:00:00Z])
+      click(small, ~U[2024-07-20 12:00:00Z])
+      # first baseline week [06-27 12:00, 07-04 12:00)
+      click(small, ~U[2024-06-28 12:00:00Z])
+      click(big, ~U[2024-06-28 12:00:00Z])
+      click(small, ~U[2024-06-29 12:00:00Z])
+      # this week - not counted
+      for _click <- 1..5, do: click(big, ~U[2024-07-30 12:00:00Z])
+
+      report = Analytics.weekly_engagement(@reference)
+
+      assert report.prior_week_top_event_clicks == 3
+      # (2 + 0 + 0 + 3) / 4
+      assert report.baseline_top_event_clicks == 1.25
+    end
+
+    test "has no top event clicks when nothing was clicked" do
+      report = Analytics.weekly_engagement(@reference)
+
+      assert report.prior_week_top_event_clicks == 0
+      assert report.baseline_top_event_clicks == 0.0
+    end
+
     test "reports current ticket-link coverage of upcoming events" do
       insert(:event, date: ~D[2099-01-01])
       insert(:event, date: ~D[2099-01-02], ticket_url: nil)

@@ -13,6 +13,8 @@ defmodule MusicListings.Emails.WeeklyAnalyticsTest do
         prior_week: %{clicks: 0, impressions: 0},
         baseline: %{clicks: 0.0, impressions: 0.0},
         baseline_weeks: 4,
+        prior_week_top_event_clicks: 0,
+        baseline_top_event_clicks: 0.0,
         top_venues: [],
         top_events: [],
         ticket_coverage: %{total: 0, with_ticket_link: 0},
@@ -63,12 +65,14 @@ defmodule MusicListings.Emails.WeeklyAnalyticsTest do
       refute email.html_body =~ "-0.3 pts"
     end
 
-    test "shows the top event's share of clicks, and the week without it" do
+    test "shows the top event's share of clicks, and each week without its top event" do
       email =
         [
           this_week: %{clicks: 780, impressions: 7319},
           prior_week: %{clicks: 726, impressions: 6656},
           baseline: %{clicks: 678.0, impressions: 6199.0},
+          prior_week_top_event_clicks: 90,
+          baseline_top_event_clicks: 101.75,
           top_events: [
             %{id: 1, title: "Big Show", date: ~D[2024-08-10], venue_name: "Hall", clicks: 132},
             %{id: 2, title: "Small Show", date: ~D[2024-08-11], venue_name: "Bar", clicks: 10}
@@ -78,8 +82,8 @@ defmodule MusicListings.Emails.WeeklyAnalyticsTest do
         |> WeeklyAnalytics.new_email()
 
       assert email.text_body =~ "The top event, Big Show, drew 132 of the week's 780 clicks (17%)"
-      assert email.text_body =~ "Without it the week had 648 clicks, against 726 the prior week"
-      assert email.text_body =~ "4-week average of 678"
+      assert email.text_body =~ "Without it the week had 648 clicks, against 636 the prior week"
+      assert email.text_body =~ "4-week average of 576, each also without its top event"
     end
 
     test "leaves out the top event's share when there are no clicks" do

@@ -88,6 +88,10 @@ defmodule MusicListings.Analytics do
   - `baseline` - weekly averages over the `baseline_weeks` weeks before this
     week. A single week-over-week comparison is mostly noise at these volumes;
     this gives a steadier reference point.
+  - `prior_week_top_event_clicks` / `baseline_top_event_clicks` - the clicks of
+    the prior week's most-clicked event, and the weekly average of each baseline
+    week's most-clicked event's clicks. The email takes this week's top event
+    out of its click count, so these let it compare like with like.
   - `top_venues` / `top_events` - this week's ticket clicks, joined back to the
     clicked event and its venue (deleted events still count - the click
     happened).
@@ -112,6 +116,8 @@ defmodule MusicListings.Analytics do
           prior_week: ticket_counts(),
           baseline: ticket_counts(),
           baseline_weeks: pos_integer(),
+          prior_week_top_event_clicks: non_neg_integer(),
+          baseline_top_event_clicks: float(),
           top_venues: [%{venue_name: String.t(), clicks: non_neg_integer()}],
           top_events: [
             %{
@@ -146,6 +152,8 @@ defmodule MusicListings.Analytics do
       prior_week: ticket_counts_between(prior_week_start, this_week_start),
       baseline: weekly_average(baseline_start, this_week_start),
       baseline_weeks: @baseline_weeks,
+      prior_week_top_event_clicks: top_event_clicks(prior_week_start, this_week_start),
+      baseline_top_event_clicks: weekly_average_top_event_clicks(baseline_start),
       top_venues: top_venues_by_ticket_clicks(this_week_start, reference),
       top_events: top_events_by_ticket_clicks(this_week_start, reference),
       ticket_coverage: Events.ticket_link_coverage(),
@@ -190,6 +198,32 @@ defmodule MusicListings.Analytics do
   defp weekly_average(from, to) do
     %{clicks: clicks, impressions: impressions} = ticket_counts_between(from, to)
     %{clicks: clicks / @baseline_weeks, impressions: impressions / @baseline_weeks}
+  end
+
+  # Averages each baseline week's top event clicks, rather than taking the top
+  # event of the whole baseline: the email subtracts this week's top event, so
+  # the baseline has to lose one event per week to match.
+  defp weekly_average_top_event_clicks(baseline_start) do
+    total =
+      0..(@baseline_weeks - 1)
+      |> Enum.map(fn week ->
+        from = DateTime.add(baseline_start, 7 * week, :day)
+        top_event_clicks(from, DateTime.add(from, 7, :day))
+      end)
+      |> Enum.sum()
+
+    total / @baseline_weeks
+  end
+
+  defp top_event_clicks(from, to) do
+    from
+    |> ticket_clicks_with_events(to)
+    |> group_by([_click, event], event.id)
+    |> select([click], count(click.id))
+    |> order_by([click], desc: count(click.id))
+    |> limit(1)
+    |> Repo.one()
+    |> Kernel.||(0)
   end
 
   defp top_venues_by_ticket_clicks(from, to) do

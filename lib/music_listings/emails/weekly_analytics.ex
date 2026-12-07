@@ -77,9 +77,7 @@ defmodule MusicListings.Emails.WeeklyAnalytics do
     <.muted :if={@top_event_share}>
       The top event, {@top_event_share.title}, drew {@top_event_share.clicks} of the week's {@report.this_week.clicks} clicks ({format_share(
         @top_event_share.share
-      )}). Without it the week had {@top_event_share.clicks_without} clicks, against {@report.prior_week.clicks} the prior week and a {@report.baseline_weeks}-week average of {round(
-        @report.baseline.clicks
-      )}.
+      )}). Without it the week had {@top_event_share.clicks_without} clicks, against {@top_event_share.prior_without} the prior week and a {@report.baseline_weeks}-week average of {@top_event_share.baseline_without}, each also without its top event.
     </.muted>
 
     <.h2>Ticket link coverage</.h2>
@@ -199,13 +197,17 @@ defmodule MusicListings.Emails.WeeklyAnalytics do
   # The top event's share of the week's clicks, and the week's clicks without it.
   # One big show can draw a sixth of a week's clicks, which makes the headline
   # count read as growth when the rest of the site was flat.
-  defp top_event_share(%{top_events: [top | _rest], this_week: %{clicks: clicks}})
+  # The prior week and the baseline lose their own top events too, so the
+  # comparison isn't this week minus its biggest show against weeks with theirs.
+  defp top_event_share(%{top_events: [top | _rest], this_week: %{clicks: clicks}} = report)
        when clicks > 0 do
     %{
       title: top.title,
       clicks: top.clicks,
       share: top.clicks / clicks,
-      clicks_without: clicks - top.clicks
+      clicks_without: clicks - top.clicks,
+      prior_without: report.prior_week.clicks - report.prior_week_top_event_clicks,
+      baseline_without: round(report.baseline.clicks - report.baseline_top_event_clicks)
     }
   end
 
@@ -281,6 +283,8 @@ defmodule MusicListings.Emails.WeeklyAnalytics do
       prior_week: %{clicks: 61, impressions: 1700},
       baseline: %{clicks: 66.5, impressions: 1745.25},
       baseline_weeks: 4,
+      prior_week_top_event_clicks: 7,
+      baseline_top_event_clicks: 8.25,
       top_venues: [
         %{venue_name: "Massey Hall", clicks: 18},
         %{venue_name: "History", clicks: 11},
