@@ -1,0 +1,47 @@
+name: Security audit
+# New advisories are published without any change to this repo, so the audits that CI runs on
+# each push are also run daily against main.
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+env:
+  MIX_ENV: test
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    name: Audit dependencies and OTP
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Elixir
+        uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          version-file: .tool-versions
+          version-type: strict
+
+      - name: Install dependencies
+        run: mix deps.get
+
+      # Run every audit even if an earlier one fails, so one run reports everything.
+      - name: Check for retired packages and Hex security advisories
+        if: ${{ !cancelled() }}
+        run: mix hex.audit
+
+      - name: Check for dependency security vulnerabilities
+        if: ${{ !cancelled() }}
+        run: mix deps.audit --ignore-file .mix_audit_ignore
+
+      - name: Check for Erlang/OTP security advisories
+        if: ${{ !cancelled() }}
+        run: mix otp.audit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

@@ -223,6 +223,13 @@ jobs:
       # in mix.exs (see `mix help hex.audit`).
       - name: Check for retired packages and advisories
         run: mix hex.audit
+      # Step: Check the OTP version (.tool-versions and the Dockerfile) against Erlang/OTP's
+      # own security advisories, which hex.audit and deps.audit don't cover.
+      # Acknowledge an advisory we can't act on yet in .otp_audit_ignore.
+      - name: Check for Erlang/OTP security advisories
+        run: mix otp.audit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       # Step: Check for un-used packages
       - name: Check for un-used packages
         run: mix deps.unlock --check-unused

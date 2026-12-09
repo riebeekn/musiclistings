@@ -1,0 +1,2 @@
+# Suppressed `mix otp.audit` advisories. One CVE or GHSA id per line.
+# Lines starting with "#" are comments. Inline comments are NOT supported.
