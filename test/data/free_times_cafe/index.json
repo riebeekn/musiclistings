@@ -101,6 +101,21 @@
       "categories": [
         { "id": 17729, "name": "Comedy", "color": "#3899EC", "order_index": 0 }
       ]
+    },
+    {
+      "id": 3999002,
+      "title": "All Day Folk Festival",
+      "start": "2024-08-25",
+      "end": "2024-08-25",
+      "all_day": 1,
+      "time_zone": "America/Toronto",
+      "link": null,
+      "tickets": null,
+      "registration": null,
+      "repeat": { "type": "", "interval": "1", "end": "", "advanced": "" },
+      "categories": [
+        { "id": 17730, "name": "Music", "color": "#3899ec", "order_index": 1 }
+      ]
     }
   ]
 }

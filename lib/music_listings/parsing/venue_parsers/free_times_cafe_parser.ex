@@ -74,20 +74,17 @@ defmodule MusicListings.Parsing.VenueParsers.FreeTimesCafeParser do
   end
 
   @impl true
-  def event_date(event) do
-    event
-    |> start_naive_datetime()
-    |> NaiveDateTime.to_date()
-  end
+  def event_date(event), do: parse_date(event["start"])
 
   @impl true
   def additional_dates(_event), do: []
 
   @impl true
   def event_time(event) do
-    event
-    |> start_naive_datetime()
-    |> NaiveDateTime.to_time()
+    case String.split(event["start"], "T") do
+      [_date, time] -> time |> ensure_seconds() |> Time.from_iso8601!()
+      [_date] -> nil
+    end
   end
 
   @impl true
@@ -168,13 +165,10 @@ defmodule MusicListings.Parsing.VenueParsers.FreeTimesCafeParser do
   # Datetime parsing
   #
   # `start` is a naive Eastern wall-clock string, usually without seconds
-  # (e.g. "2026-07-18T20:00", occasionally "...T20:00:00").  No timezone
-  # conversion is needed - we keep the wall-clock time as-is.
+  # (e.g. "2026-07-18T20:00", occasionally "...T20:00:00").  All-day events
+  # have just a date ("2026-12-30") and so no time.  No timezone conversion
+  # is needed - we keep the wall-clock time as-is.
   # ===========================================================================
-  defp start_naive_datetime(event) do
-    [date, time] = String.split(event["start"], "T")
-    NaiveDateTime.from_iso8601!("#{date}T#{ensure_seconds(time)}")
-  end
 
   defp parse_date(start) when is_binary(start) do
     start

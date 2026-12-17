@@ -28,9 +28,10 @@ defmodule MusicListings.Parsing.VenueParsers.FreeTimesCafeParserTest do
     test "returns only upcoming events in music categories", %{index_json: index_json} do
       events = FreeTimesCafeParser.events(index_json)
 
-      # The fixture has 6 events: 4 upcoming music events (Music, Klezmer, Open Mic,
-      # Jazz), 1 past music event, and 1 upcoming comedy event - both excluded.
-      assert 4 == Enum.count(events)
+      # The fixture has 7 events: 5 upcoming music events (Music, Klezmer, Open Mic,
+      # Jazz, an all-day Music event), 1 past music event, and 1 upcoming comedy
+      # event - both excluded.
+      assert 5 == Enum.count(events)
 
       titles = Enum.map(events, &FreeTimesCafeParser.event_title/1)
       refute "SCARY GOOD COMEDY" in titles
@@ -79,6 +80,10 @@ defmodule MusicListings.Parsing.VenueParsers.FreeTimesCafeParserTest do
     test "returns the event date", %{event: event} do
       assert ~D[2024-08-15] == FreeTimesCafeParser.event_date(event)
     end
+
+    test "returns the date of an all-day event", %{index_json: index_json} do
+      assert ~D[2024-08-25] == index_json |> all_day_event() |> FreeTimesCafeParser.event_date()
+    end
   end
 
   describe "additional_dates/1" do
@@ -99,6 +104,10 @@ defmodule MusicListings.Parsing.VenueParsers.FreeTimesCafeParserTest do
         |> Enum.find(&(&1["id"] == 3_888_888))
 
       assert ~T[20:00:00] == FreeTimesCafeParser.event_time(event)
+    end
+
+    test "returns nil for an all-day event", %{index_json: index_json} do
+      assert nil == index_json |> all_day_event() |> FreeTimesCafeParser.event_time()
     end
   end
 
@@ -143,5 +152,11 @@ defmodule MusicListings.Parsing.VenueParsers.FreeTimesCafeParserTest do
     test "returns nil when the event has no link", %{event: event} do
       assert nil == FreeTimesCafeParser.details_url(event)
     end
+  end
+
+  defp all_day_event(index_json) do
+    index_json
+    |> FreeTimesCafeParser.events()
+    |> Enum.find(&(&1["id"] == 3_999_002))
   end
 end
