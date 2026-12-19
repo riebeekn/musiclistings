@@ -212,6 +212,11 @@ defmodule MusicListingsWeb.EventComponents do
             details_url={showtime.details_url}
             ticket_url={showtime.ticket_url}
           />
+          <.edit_event_link
+            current_user={@current_user}
+            event_id={showtime.event_id}
+            title={@event.title}
+          />
           <.delete_event_link current_user={@current_user} event_id={showtime.event_id} />
         </div>
       <% end %>
@@ -363,6 +368,19 @@ defmodule MusicListingsWeb.EventComponents do
     do: "$#{lo} – $#{hi}"
 
   def format_price(_event, _style), do: ""
+
+  defp edit_event_link(assigns) do
+    ~H"""
+    <.when_admin current_user={@current_user}>
+      <.link
+        navigate={~p"/events/#{@event_id}/#{SEO.slugify(@title)}/edit"}
+        class="font-mono text-[0.7rem] uppercase tracking-wider text-paper-dim transition-colors hover:text-paper"
+      >
+        Edit
+      </.link>
+    </.when_admin>
+    """
+  end
 
   defp delete_event_link(assigns) do
     ~H"""

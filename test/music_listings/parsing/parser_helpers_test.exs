@@ -164,6 +164,22 @@ defmodule MusicListings.Parsing.ParserHelpersTest do
       assert {:ok, ~T[07:30:00]} == ParseHelpers.build_time_from_time_string("07:30")
       assert {:ok, ~T[19:30:00]} == ParseHelpers.build_time_from_time_string("7:30pm")
     end
+
+    test "reads 12am as midnight and 12pm as noon" do
+      for {string, time} <- [
+            {"12:30 AM", ~T[00:30:00]},
+            {"12:30 a.m.", ~T[00:30:00]},
+            {"12am", ~T[00:00:00]},
+            {"12am - 3am", ~T[00:00:00]},
+            {"12:30 PM", ~T[12:30:00]},
+            {"12pm", ~T[12:00:00]},
+            {"12pm - 2am", ~T[12:00:00]},
+            {"12:00", ~T[12:00:00]},
+            {"9pm - 12am", ~T[21:00:00]}
+          ] do
+        assert {:ok, time} == ParseHelpers.build_time_from_time_string(string)
+      end
+    end
   end
 
   describe "fix_encoding/1" do

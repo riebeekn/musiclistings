@@ -74,6 +74,7 @@ defmodule MusicListingsWeb.Router do
 
     live_session :require_admin_user,
       on_mount: [{MusicListingsWeb.UserAuth, :ensure_admin}] do
+      live "/events/:id/:slug/edit", EventLive.Edit, :edit
       live "/submitted_events", SubmittedEventLive.Index, :index
       live "/submitted_events/:id/edit", SubmittedEventLive.Edit, :edit
       live "/feature_flags", FeatureFlagLive.Index, :index

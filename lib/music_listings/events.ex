@@ -412,6 +412,25 @@ defmodule MusicListings.Events do
     {:error, :not_allowed}
   end
 
+  @doc """
+  Updates a listed event (admin only), e.g. when an organizer sends us a correction.
+
+  The next crawl overwrites the changes unless `locked_from_updates?` is set on the event.
+  """
+  @spec update_event(User | nil, pos_integer(), map()) ::
+          {:ok, Event.t()} | {:error, Changeset.t() | :not_allowed | :not_found}
+  def update_event(%User{role: :admin}, event_id, attrs) do
+    with {:ok, event} <- fetch_event(event_id) do
+      event
+      |> Event.changeset(attrs)
+      |> Repo.update()
+    end
+  end
+
+  def update_event(_user, _event_id, _attrs) do
+    {:error, :not_allowed}
+  end
+
   @spec delete_event(User | nil, pos_integer()) :: {:ok, Event} | {:error, :not_allowed}
   def delete_event(%User{role: :admin}, event_id) do
     Event

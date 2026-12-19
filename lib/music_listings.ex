@@ -75,6 +75,10 @@ defmodule MusicListings do
         ) :: {:ok, SubmittedEvent.t()} | {:error, Ecto.Changeset.t()}
   defdelegate submit_event(attrs), to: EventSubmissionService, as: :process_submitted_event
 
+  @spec update_event(User | nil, pos_integer(), map()) ::
+          {:ok, Event.t()} | {:error, Ecto.Changeset.t() | :not_allowed | :not_found}
+  defdelegate update_event(user, event_id, attrs), to: Events
+
   @spec delete_event(User | nil, pos_integer()) :: {:ok, Event} | {:error, :not_allowed}
   defdelegate delete_event(user, event_id), to: Events
 

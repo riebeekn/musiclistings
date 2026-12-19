@@ -2,8 +2,7 @@ defmodule MusicListingsWeb.SubmittedEventLive.Edit do
   use MusicListingsWeb, :live_view
   use Goal
 
-  alias MusicListings.Parsing.ParseHelpers
-  alias MusicListings.Parsing.Price
+  import MusicListingsWeb.EventFormComponents
 
   @impl true
   def mount(_params, _session, socket) do
@@ -93,8 +92,14 @@ defmodule MusicListingsWeb.SubmittedEventLive.Edit do
   defp assign_hints(socket, venue, time, price) do
     socket
     |> assign(:venue_hint, venue_hint(venue))
-    |> assign(:time_hint, time_hint(time))
-    |> assign(:price_hint, price_hint(price))
+    |> assign(
+      :time_hint,
+      time_hint(time, "⚠ Couldn't parse — time will be left blank on approval")
+    )
+    |> assign(
+      :price_hint,
+      price_hint(price, "⚠ Couldn't parse — price will be Unknown on approval")
+    )
   end
 
   defp venue_hint(venue) when venue in [nil, ""], do: nil
@@ -105,38 +110,6 @@ defmodule MusicListingsWeb.SubmittedEventLive.Edit do
       {:error, _reason} -> {:warn, "⚠ No venue matches — approval will fail"}
     end
   end
-
-  defp time_hint(time) when time in [nil, ""], do: nil
-
-  defp time_hint(time) do
-    case ParseHelpers.build_time_from_time_string(time) do
-      {:ok, parsed} -> {:ok, "→ Parses to #{Calendar.strftime(parsed, "%H:%M")}"}
-      {:error, _reason} -> {:warn, "⚠ Couldn't parse — time will be left blank on approval"}
-    end
-  end
-
-  defp price_hint(price) when price in [nil, ""], do: nil
-
-  defp price_hint(price) do
-    parsed = parse_price(price)
-
-    case parsed.format do
-      :unknown -> {:warn, "⚠ Couldn't parse — price will be Unknown on approval"}
-      _format -> {:ok, "→ #{format_price_hint(parsed)}"}
-    end
-  end
-
-  defp parse_price(price) do
-    Price.new(price)
-  rescue
-    _parse_error -> Price.unknown()
-  end
-
-  defp format_price_hint(%Price{format: :free}), do: "Free"
-  defp format_price_hint(%Price{format: :pwyc}), do: "Pay what you can"
-  defp format_price_hint(%Price{format: :fixed, lo: lo}), do: "$#{lo}"
-  defp format_price_hint(%Price{format: :variable, lo: lo}), do: "$#{lo}+"
-  defp format_price_hint(%Price{format: :range, lo: lo, hi: hi}), do: "$#{lo} – $#{hi}"
 
   defparams :show do
     required(:id, :integer, min: 1)
@@ -181,15 +154,4 @@ defmodule MusicListingsWeb.SubmittedEventLive.Edit do
     </div>
     """
   end
-
-  attr :hint, :any, default: nil
-
-  defp field_hint(assigns) do
-    ~H"""
-    <p :if={@hint} class={["-mt-3 text-xs", hint_class(@hint)]}>{elem(@hint, 1)}</p>
-    """
-  end
-
-  defp hint_class({:ok, _message}), do: "text-spotlight"
-  defp hint_class({:warn, _message}), do: "text-ember"
 end

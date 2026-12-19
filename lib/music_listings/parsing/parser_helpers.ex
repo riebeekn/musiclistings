@@ -447,6 +447,7 @@ defmodule MusicListings.Parsing.ParseHelpers do
       |> String.replace("EST", "")
       |> String.replace("EDT", "")
       |> String.replace(":PM", " pm")
+      |> String.replace("a.m.", "am")
       |> String.replace("p.m.", "pm")
       |> String.trim()
       |> String.downcase()
@@ -460,7 +461,7 @@ defmodule MusicListings.Parsing.ParseHelpers do
                  |> String.replace("am", "")
                  |> String.trim(),
                {minute, _remainder} <- Integer.parse(minute_cleaned) do
-            hour = maybe_adjust_for_pm(hour, minute_string)
+            hour = to_24_hour(hour, minute_string)
             Time.new(hour, minute, 0)
           else
             _error -> {:error, :invalid_time}
@@ -474,7 +475,7 @@ defmodule MusicListings.Parsing.ParseHelpers do
           |> Integer.parse()
           |> case do
             {hour, _remainder} ->
-              hour = maybe_adjust_for_pm(hour, hour_string)
+              hour = to_24_hour(hour, hour_string)
               Time.new(hour, 0, 0)
 
             :error ->
@@ -524,16 +525,14 @@ defmodule MusicListings.Parsing.ParseHelpers do
     "#{date}T#{time_with_seconds}-#{offset}"
   end
 
-  defp maybe_adjust_for_pm(hour, minute_string) do
-    if String.contains?(minute_string, "pm") do
-      if hour == 12 do
-        12
-      else
-        hour + 12
-      end
-    else
-      hour
-    end
+  # 12am is midnight.  Only the first am/pm counts for it, as a string can be a whole
+  # range, e.g. "12pm - 2am".
+  defp to_24_hour(12, string) do
+    if Regex.run(~r/[ap]m/, string) == ["am"], do: 0, else: 12
+  end
+
+  defp to_24_hour(hour, string) do
+    if String.contains?(string, "pm"), do: hour + 12, else: hour
   end
 
   # ===========================================================================

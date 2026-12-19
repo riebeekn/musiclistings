@@ -695,6 +695,43 @@ defmodule MusicListings.EventsTest do
     end
   end
 
+  describe "update_event/3" do
+    setup do
+      event = insert(:event, title: "Bob Mintzer", headliner: "Bob Mintzer")
+
+      %{event: event, admin: %User{role: :admin}}
+    end
+
+    test "returns error when not an admin", %{event: event} do
+      for user <- [nil, %User{role: :regular_user}] do
+        assert {:error, :not_allowed} == Events.update_event(user, event.id, %{title: "New"})
+      end
+
+      assert Repo.reload(event).title == "Bob Mintzer"
+    end
+
+    test "returns error when event not found", %{admin: admin} do
+      assert {:error, :not_found} == Events.update_event(admin, -1, %{title: "New"})
+    end
+
+    test "carries a title change over to a matching headliner", %{event: event, admin: admin} do
+      assert {:ok, %Event{title: "Bob Mintzer Trio", headliner: "Bob Mintzer Trio"}} =
+               Events.update_event(admin, event.id, %{title: "Bob Mintzer Trio"})
+    end
+
+    test "keeps a headliner that differs from the title", %{admin: admin} do
+      event = insert(:event, title: "Jazz Night", headliner: "Bob Mintzer")
+
+      assert {:ok, %Event{headliner: "Bob Mintzer"}} =
+               Events.update_event(admin, event.id, %{title: "Jazz Evening"})
+    end
+
+    test "returns a changeset when a required field is blanked", %{event: event, admin: admin} do
+      assert {:error, changeset} = Events.update_event(admin, event.id, %{title: ""})
+      assert errors_on(changeset) == %{title: ["can't be blank"]}
+    end
+  end
+
   describe "delete_event/2" do
     setup do
       venue = insert(:venue)

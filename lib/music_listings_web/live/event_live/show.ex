@@ -320,6 +320,12 @@ defmodule MusicListingsWeb.EventLive.Show do
         /> Venue page
       </a>
       <.when_admin current_user={@current_user}>
+        <.link
+          navigate={~p"/events/#{@event.id}/#{SEO.event_slug(@event)}/edit"}
+          class="inline-flex h-9 items-center justify-center rounded border border-hairline px-4 font-mono text-xs font-medium uppercase tracking-widest text-paper-dim transition-colors hover:border-paper-dim hover:text-paper"
+        >
+          Edit
+        </.link>
         <button
           phx-click="delete-event"
           phx-value-id={@event.id}
