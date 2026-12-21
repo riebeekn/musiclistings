@@ -2,6 +2,10 @@ defmodule MusicListings.Parsing.VenueParsers.MyHouseParser do
   @moduledoc """
   Parser for extracting events from https://myhouseinthejunction.com/live-entertainment
 
+  The site answers plain requests from Render with a Cloudflare challenge (`403`),
+  so the page is fetched through Firecrawl (`firecrawl: true`) - about 1 credit a
+  night.
+
   The site is built with LeadConnector's page builder, and the calendar is a grid of
   hand typed headings, a pair per show, i.e.
 
@@ -17,8 +21,11 @@ defmodule MusicListings.Parsing.VenueParsers.MyHouseParser do
     year either way for a show across a new year from it.  Shows from previous
     months are sometimes left on the page; they're in the past, so the crawler
     drops them.
-  - The time is sometimes missing, e.g. `Saturday November 7`.
+  - The time is sometimes missing, e.g. `Saturday November 7`, or typed without
+    the comma, e.g. `Thursday December 31st 8PM`.
   - Titles carry an emoji (🎤, 🎹), which is removed.
+  - A show not named yet has only an emoji for a title, or none at all.  It's
+    skipped until it has a name.
 
   Nights closed for a private function and the monthly burlesque show are skipped.
 
@@ -40,8 +47,8 @@ defmodule MusicListings.Parsing.VenueParsers.MyHouseParser do
   @source_url "https://myhouseinthejunction.com/live-entertainment"
 
   @calendar_month ~r/^\s*(?<month>[a-z]+)\s+(?<year>20\d{2})\s*$/iu
-  # "Friday November 6, 8PM", "Saturday November 7"
-  @date_line ~r/^\s*(?:[a-z]+day\s+)?(?<month>[a-z]+)\.?\s+(?<day>\d{1,2})(?:st|nd|rd|th)?\s*(?:,\s*(?<time>.*?))?\s*$/iu
+  # "Friday November 6, 8PM", "Saturday November 7", "Thursday December 31st 8PM"
+  @date_line ~r/^\s*(?:[a-z]+day\s+)?(?<month>[a-z]+)\.?\s+(?<day>\d{1,2})(?:st|nd|rd|th)?\s*(?:(?:,|\s+(?=\d))\s*(?<time>.*?))?\s*$/iu
   @skipped_title ~r/\bclosed\b|burlesque/iu
   # Emoji and the joiners / variation selectors that build them
   @symbols ~r/[\p{So}\p{Sk}\x{FE0F}\x{200D}]/u
@@ -51,7 +58,7 @@ defmodule MusicListings.Parsing.VenueParsers.MyHouseParser do
 
   @impl true
   def retrieve_events_fun do
-    fn url -> HttpClient.get(url) end
+    fn url -> HttpClient.get(url, [], firecrawl: true) end
   end
 
   @impl true
@@ -61,10 +68,12 @@ defmodule MusicListings.Parsing.VenueParsers.MyHouseParser do
 
       document
       |> Selectors.all_matches(css("h4"))
-      |> Enum.map(&(&1 |> Selectors.text() |> clean_text()))
-      |> Enum.reject(&(&1 == ""))
+      |> Enum.map(&Selectors.text/1)
+      |> Enum.reject(&(&1 =~ ~r/^\s*$/u))
+      # An emoji-only title is cleaned to "", which still holds its show's place
+      |> Enum.map(&clean_text/1)
       |> pair_shows(calendar_month, [])
-      |> Enum.reject(&(&1.title =~ @skipped_title))
+      |> Enum.reject(&(&1.title == "" or &1.title =~ @skipped_title))
     end
   end
 
@@ -107,14 +116,14 @@ defmodule MusicListings.Parsing.VenueParsers.MyHouseParser do
   @impl true
   def details_url(_event), do: @source_url
 
-  # A date line followed by the show's title
+  # A date line followed by the show's title.  A date line followed by another one
+  # has no title, so it's dropped rather than taking the next show's date as its title.
   defp pair_shows([date_line, title | rest], calendar_month, shows) do
-    case parse_date_line(date_line, calendar_month) do
-      {:ok, date, time} ->
-        pair_shows(rest, calendar_month, [%{date: date, time: time, title: title} | shows])
-
-      :error ->
-        pair_shows([title | rest], calendar_month, shows)
+    with {:ok, date, time} <- parse_date_line(date_line, calendar_month),
+         :error <- parse_date_line(title, calendar_month) do
+      pair_shows(rest, calendar_month, [%{date: date, time: time, title: title} | shows])
+    else
+      _not_a_show -> pair_shows([title | rest], calendar_month, shows)
     end
   end
 

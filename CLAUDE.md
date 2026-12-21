@@ -220,6 +220,10 @@ IPs and return the rendered HTML.
 - A curl-impersonate HTTP client used to fetch these venues. It was removed because it can't get
   through from Render's IP; it's in git history (added in `3f6e020`) if ever needed for local crawls.
 
+**MY HOUSE** (`myhouseinthejunction.com`) also answers Render with a Cloudflare challenge (`403`,
+first seen December 2026), so `MyHouseParser` fetches its one page through Firecrawl, about 1 credit
+a night.
+
 ## Venues Behind a SiteGround Challenge
 
 **Linsmore Tavern** and **Drums N Flats** are hosted on SiteGround, which answers requests from

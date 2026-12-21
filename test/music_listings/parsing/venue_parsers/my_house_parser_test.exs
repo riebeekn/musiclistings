@@ -68,6 +68,35 @@ defmodule MusicListings.Parsing.VenueParsers.MyHouseParserTest do
       assert [~D[2026-12-31], ~D[2027-01-08]] ==
                body |> MyHouseParser.events() |> Enum.map(& &1.date)
     end
+
+    test "skips a show with no name, keeping the show after it" do
+      for untitled <- [["🎹"], [""], []] do
+        rows =
+          ["Saturday December 12, 8PM"] ++
+            untitled ++ ["Wednesday December 16, 6:30PM", "DARCY WINDOVER 🎤"]
+
+        assert [%{date: ~D[2026-12-16], time: ~T[18:30:00], title: "DARCY WINDOVER"}] ==
+                 "DECEMBER 2026" |> calendar(rows) |> MyHouseParser.events()
+      end
+    end
+
+    test "doesn't take the heading after an emoji-only title as the show's name" do
+      rows = ["Saturday December 12, 8PM", "🎹", "Book a Private Event 🥂"]
+
+      assert [] == "DECEMBER 2026" |> calendar(rows) |> MyHouseParser.events()
+    end
+
+    test "reads a date with no comma before the time" do
+      rows = ["Thursday December 31st 8PM", "✨All That Glitters ✨ NEW YEAR'S EVE at MY HOUSE"]
+
+      assert [
+               %{
+                 date: ~D[2026-12-31],
+                 time: ~T[20:00:00],
+                 title: "All That Glitters NEW YEAR'S EVE at MY HOUSE"
+               }
+             ] == "DECEMBER 2026" |> calendar(rows) |> MyHouseParser.events()
+    end
   end
 
   describe "next_page_url/2" do
