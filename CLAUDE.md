@@ -235,6 +235,14 @@ challenge. `LinsmoreParser` and `DrumsNFlatsParser` therefore fetch through Fire
 true`), about 1 credit each a night. If a nightly crawl reports a `fetch_error` for one, Firecrawl
 got challenged or failed that night.
 
+## Venues Behind a Sucuri Challenge
+
+**The Emmet Ray**, **Jazz Bistro** and **Grossman's Tavern** started answering the nightly crawl with
+HTML instead of JSON on December 24, 2026. For the first two it's a Sucuri JavaScript challenge
+("One moment, please...") served as a `200`; Grossman's is likely the same. All three fetch through
+Firecrawl (`firecrawl: true`), about 1 credit a page, which returns the API's JSON as is. If a nightly
+crawl reports a `Jason.DecodeError` for one, Firecrawl got the challenge page that night.
+
 ## Lee's Palace and The Dance Cave
 
 The Dance Cave is upstairs at Lee's Palace. Lee's calendar (`LeesPalaceParser`) lists both rooms and

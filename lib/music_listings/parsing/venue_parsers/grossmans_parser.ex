@@ -4,16 +4,22 @@ defmodule MusicListings.Parsing.VenueParsers.GrossmansParser do
 
   The site runs The Events Calendar, read through its REST API - see
   `EventsCalendarApiParser`.
+
+  The site answers our requests with an HTML page (likely a bot challenge)
+  instead of the JSON, so it's fetched through Firecrawl.
   """
   @behaviour MusicListings.Parsing.VenueParser
 
+  alias MusicListings.HttpClient
   alias MusicListings.Parsing.VenueParsers.BaseParsers.EventsCalendarApiParser
 
   @impl true
   def source_url, do: EventsCalendarApiParser.source_url("https://grossmanstavern.com")
 
   @impl true
-  defdelegate retrieve_events_fun, to: EventsCalendarApiParser
+  def retrieve_events_fun do
+    fn url -> HttpClient.get(url, [], firecrawl: true) end
+  end
 
   @impl true
   defdelegate events(body), to: EventsCalendarApiParser
