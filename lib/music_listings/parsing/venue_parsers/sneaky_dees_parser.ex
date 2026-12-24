@@ -1,6 +1,6 @@
 defmodule MusicListings.Parsing.VenueParsers.SneakyDeesParser do
   @moduledoc """
-  Parser for extracting events from https://www.sneakydees.com/events-copy
+  Parser for extracting events from https://www.sneakydees.com/events
   """
   @behaviour MusicListings.Parsing.VenueParser
 
@@ -13,7 +13,7 @@ defmodule MusicListings.Parsing.VenueParsers.SneakyDeesParser do
   alias MusicListings.Parsing.Selectors
 
   @impl true
-  def source_url, do: "https://www.sneakydees.com/events-copy"
+  def source_url, do: "https://www.sneakydees.com/events"
 
   @impl true
   def retrieve_events_fun do

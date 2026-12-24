@@ -24,7 +24,7 @@ defmodule MusicListings.Parsing.VenueParsers.SneakyDeesParserTest do
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "https://www.sneakydees.com/events-copy" == SneakyDeesParser.source_url()
+      assert "https://www.sneakydees.com/events" == SneakyDeesParser.source_url()
     end
   end
 
@@ -32,7 +32,7 @@ defmodule MusicListings.Parsing.VenueParsers.SneakyDeesParserTest do
     test "returns only Live Music events", %{index_html: index_html} do
       events = SneakyDeesParser.events(index_html)
 
-      assert 8 == Enum.count(events)
+      assert 11 == Enum.count(events)
     end
   end
 
