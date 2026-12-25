@@ -8,6 +8,9 @@ defmodule MusicListings.Parsing.VenueParsers.BaseParsers.ToLiveParser do
   alias MusicListings.Parsing.Price
   alias MusicListingsUtilities.DateHelpers
 
+  @weekly_day ~r/\bevery\s+(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i
+  @weekdays ~w(monday tuesday wednesday thursday friday saturday sunday)
+
   def retrieve_events_fun do
     fn url ->
       headers = [
@@ -55,6 +58,9 @@ defmodule MusicListings.Parsing.VenueParsers.BaseParsers.ToLiveParser do
     DateHelpers.to_eastern_date(datetime)
   end
 
+  # An event only has the start and end of its run, so it's taken to be on every day
+  # between them, unless its description says it's weekly, e.g. "A free weekly
+  # concert series every Thursday at noon".
   def additional_dates(event) do
     end_date_string = event["fields"]["eventEndDateTime"]
 
@@ -72,12 +78,23 @@ defmodule MusicListings.Parsing.VenueParsers.BaseParsers.ToLiveParser do
         [_opening_date | remaining_dates] =
           Date.range(est_start_date, est_end_date) |> Enum.to_list()
 
-        remaining_dates
+        on_weekly_day(remaining_dates, event["fields"]["tileDescription"])
       else
         []
       end
     else
       []
+    end
+  end
+
+  defp on_weekly_day(dates, description) do
+    case Regex.run(@weekly_day, description || "", capture: :all_but_first) do
+      [weekday] ->
+        day_of_week = Enum.find_index(@weekdays, &(&1 == String.downcase(weekday))) + 1
+        Enum.filter(dates, &(Date.day_of_week(&1) == day_of_week))
+
+      nil ->
+        dates
     end
   end
 

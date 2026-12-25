@@ -38,9 +38,10 @@ defmodule MusicListings.Parsing.VenueParsers.BaseParsers.ShowpassParser do
     |> Enum.filter(&listable?/1)
   end
 
+  # An event with a set date has `date_time_to_be_determined` as either null or false
   defp listable?(event) do
     event["show_on_calendar"] != false and
-      is_nil(event["date_time_to_be_determined"]) and
+      event["date_time_to_be_determined"] in [nil, false] and
       is_binary(event["starts_on"])
   end
 
