@@ -28,6 +28,7 @@ defmodule MusicListings.Emails.ParserPullbackTest do
         recent_yield: 0,
         drop_pct: 1.0,
         recent_errors: 0,
+        recent_failures: %{},
         last_crawled_at: ~U[2024-07-31 09:00:00Z]
       },
       overrides
@@ -97,6 +98,26 @@ defmodule MusicListings.Emails.ParserPullbackTest do
       # drop_pct 0.72 -> "72%"
       assert email.html_body =~ "72%"
       assert is_binary(email.text_body) and email.text_body != ""
+    end
+
+    test "breaks down a flagged venue's errors" do
+      report =
+        base_report(%{
+          evaluated_count: 1,
+          flagged: [
+            flagged_venue(%{
+              recent_errors: 4,
+              recent_failures: %{fetch_error: 1, no_events_error: 2}
+            })
+          ]
+        })
+
+      email = ParserPullback.new_email(report)
+
+      assert email.html_body =~ "2 no events"
+      assert email.html_body =~ "1 fetch failed"
+      assert email.html_body =~ "4 events failed"
+      refute email.html_body =~ "page unreadable"
     end
 
     test "lists venues still building a baseline when any are awaiting" do

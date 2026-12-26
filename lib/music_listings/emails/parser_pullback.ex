@@ -8,6 +8,14 @@ defmodule MusicListings.Emails.ParserPullback do
 
   alias MusicListingsUtilities.DateHelpers
 
+  # What went wrong with a whole crawl, see `MusicListings.ParserHealth`
+  @failure_labels [
+    no_events_error: "no events",
+    fetch_error: "fetch failed",
+    page_parse_error: "page unreadable",
+    firecrawl_credits_error: "out of credits"
+  ]
+
   def new_email(report) do
     new()
     |> to_site_admin()
@@ -76,10 +84,10 @@ defmodule MusicListings.Emails.ParserPullback do
           <span style="color:#ff5a36;font-weight:700;">−{percent(v.drop_pct)}</span>
         </:col>
         <:col :let={v} label="Errors">
-          <%= if v.recent_errors > 0 do %>
-            <span style="color:#ff5a36;">{v.recent_errors}</span>
-          <% else %>
+          <%= if error_lines(v) == [] do %>
             <span style="color:#a8a49a;">0</span>
+          <% else %>
+            <div :for={line <- error_lines(v)} style="color:#ff5a36;">{line}</div>
           <% end %>
         </:col>
         <:col :let={v} label="Last crawl">
@@ -90,11 +98,25 @@ defmodule MusicListings.Emails.ParserPullback do
         "Typical" is the median upcoming-event yield over the last {@report.lookback_days} days;
         "Recent" is the mean of the last {@report.recent_crawls} crawls. A venue is flagged when
         Recent falls to a fraction of Typical — worth checking the parser, especially where Errors
-        is 0 (a silent break the crawl report won't catch).
+        is 0 (a silent break the crawl report won't catch). "Errors" covers the same crawls: how
+        many failed to load or came back with no events, plus any events that failed to parse.
       </.muted>
     <% end %>
     """
   end
+
+  # i.e. ["2 no events", "1 fetch failed", "3 events failed"]
+  defp error_lines(venue) do
+    failures =
+      for {type, label} <- @failure_labels, count = venue.recent_failures[type] do
+        "#{count} #{label}"
+      end
+
+    failures ++ event_error_lines(venue.recent_errors)
+  end
+
+  defp event_error_lines(0), do: []
+  defp event_error_lines(count), do: ["#{count} #{pluralize(count, "event")} failed"]
 
   defp round_count(value), do: round(value)
 
@@ -117,6 +139,7 @@ defmodule MusicListings.Emails.ParserPullback do
           recent_yield: 0,
           drop_pct: 1.0,
           recent_errors: 0,
+          recent_failures: %{no_events_error: 2, fetch_error: 1},
           last_crawled_at: DateTime.utc_now()
         },
         %{
@@ -126,6 +149,7 @@ defmodule MusicListings.Emails.ParserPullback do
           recent_yield: 5,
           drop_pct: 0.72,
           recent_errors: 2,
+          recent_failures: %{},
           last_crawled_at: DateTime.utc_now()
         }
       ]

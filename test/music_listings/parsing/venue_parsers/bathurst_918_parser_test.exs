@@ -6,51 +6,57 @@ defmodule MusicListings.Parsing.VenueParsers.Bathurst918ParserTest do
   alias MusicListings.Parsing.VenueParsers.Bathurst918Parser
 
   setup do
-    index_html =
-      "#{File.cwd!()}/test/data/bathurst_918/index.html"
+    index_json =
+      "#{File.cwd!()}/test/data/bathurst_918/index.json"
       |> Path.expand()
       |> File.read!()
 
-    events = Bathurst918Parser.events(index_html)
+    events = Bathurst918Parser.events(index_json)
 
-    event = Enum.find(events, &(&1.date == ~D[2026-11-27]))
+    event = Enum.find(events, &(&1["event_date"] == "2026-11-27"))
 
-    %{index_html: index_html, events: events, event: event}
+    %{index_json: index_json, events: events, event: event}
   end
 
   describe "source_url/0" do
-    test "returns expected value" do
-      assert "https://www.918bathurst.com/events" == Bathurst918Parser.source_url()
+    test "queries the events from today on" do
+      uri = URI.parse(Bathurst918Parser.source_url())
+
+      assert "https://lnljbwdkcimjnjxnvyun.supabase.co/rest/v1/events" ==
+               "#{uri.scheme}://#{uri.host}#{uri.path}"
+
+      query = URI.decode_query(uri.query)
+
+      assert "gte.2024-08-01" == query["event_date"]
+      assert "event_date.asc" == query["order"]
     end
   end
 
   describe "events/1" do
-    test "returns the events in the upcoming events grid", %{events: events} do
-      assert [
-               {~D[2026-11-12], "Storytime - Chapter Love"},
-               {~D[2026-11-13], "Liana Zhen-Ai & Astrid Sonne \"Normal Dreams\""},
-               {~D[2026-11-15], "LIELOS By Levram"},
-               {~D[2026-11-20], "Swash & Serif Typography Conference"},
-               {~D[2026-11-27], "Westelaken - In it for the Lack - Album Release"},
-               {~D[2026-12-11],
-                "Hope for the Holidays: A Celebration of KLASSE Theatricals 1st Season"},
-               {~D[2026-12-21], "Jennifer Castle Winter Solstice Show"}
-             ] == Enum.map(events, &{&1.date, &1.title})
+    test "returns the listed events", %{events: events} do
+      titles = Enum.map(events, &Bathurst918Parser.event_title/1)
+
+      assert "Westelaken - In it for the Lack - Album Release" in titles
+      assert "Serenades: Mozart and Tchaikovsky" in titles
     end
 
-    test "ignores the calendar's card for the selected day", %{events: events} do
-      # Nov 12 is in both the selected day's panel and the grid
-      assert 1 == Enum.count(events, &(&1.title == "Storytime - Chapter Love"))
-    end
+    test "skips private bookings and multi-day exhibitions", %{
+      index_json: index_json,
+      events: events
+    } do
+      all_events = Jason.decode!(index_json)
 
-    test "returns no events for a page that hasn't rendered its listing" do
-      assert [] == Bathurst918Parser.events(~s(<html><body><div id="root"></div></body></html>))
+      assert Enum.any?(all_events, & &1["is_private"])
+      assert Enum.any?(all_events, & &1["end_date"])
+
+      refute Enum.any?(events, & &1["is_private"])
+      refute Enum.any?(events, &(&1["event_date"] == "2026-10-12"))
     end
   end
 
   describe "next_page_url/2" do
-    test "returns nil", %{index_html: index_html} do
-      assert nil == Bathurst918Parser.next_page_url(index_html, nil)
+    test "returns nil", %{index_json: index_json} do
+      assert nil == Bathurst918Parser.next_page_url(index_json, nil)
     end
   end
 
@@ -103,8 +109,12 @@ defmodule MusicListings.Parsing.VenueParsers.Bathurst918ParserTest do
   end
 
   describe "event_time/1" do
-    test "returns nil, as the time is only in the event's popup", %{event: event} do
-      assert nil == Bathurst918Parser.event_time(event)
+    test "returns the show time", %{event: event} do
+      assert ~T[20:00:00] == Bathurst918Parser.event_time(event)
+    end
+
+    test "returns nil when there is no time", %{event: event} do
+      assert nil == Bathurst918Parser.event_time(%{event | "event_time" => nil})
     end
   end
 
@@ -112,6 +122,17 @@ defmodule MusicListings.Parsing.VenueParsers.Bathurst918ParserTest do
     test "returns the event price", %{event: event} do
       assert %Price{format: :fixed, lo: Decimal.new("20.00"), hi: Decimal.new("20.00")} ==
                Bathurst918Parser.price(event)
+    end
+
+    test "prefers the venue's own wording", %{event: event} do
+      assert %Price{format: :range, lo: Decimal.new("15"), hi: Decimal.new("25")} ==
+               Bathurst918Parser.price(%{event | "price_display" => "$15 - $25"})
+    end
+
+    test "is free when there is no amount", %{event: event} do
+      for price <- [0, nil] do
+        assert %Price{format: :free} == Bathurst918Parser.price(%{event | "price" => price})
+      end
     end
   end
 
@@ -122,8 +143,20 @@ defmodule MusicListings.Parsing.VenueParsers.Bathurst918ParserTest do
   end
 
   describe "ticket_url/1" do
-    test "returns nil, as the ticket link is only in the event's popup", %{event: event} do
-      assert nil == Bathurst918Parser.ticket_url(event)
+    test "returns the event link", %{event: event} do
+      assert "https://dandelion.events/e/g8hg7" == Bathurst918Parser.ticket_url(event)
+    end
+
+    test "strips tracking params", %{events: events} do
+      event = Enum.find(events, &(&1["event_date"] == "2026-12-30"))
+
+      assert "https://events.humanitix.com/belt-choir-seasons-of-love" ==
+               Bathurst918Parser.ticket_url(event)
+    end
+
+    test "returns nil when there is no link", %{event: event} do
+      assert nil == Bathurst918Parser.ticket_url(%{event | "event_link" => nil})
+      assert nil == Bathurst918Parser.ticket_url(%{event | "event_link" => ""})
     end
   end
 

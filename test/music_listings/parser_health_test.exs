@@ -4,6 +4,7 @@ defmodule MusicListings.ParserHealthTest do
   import MusicListings.Factory
 
   alias MusicListings.ParserHealth
+  alias MusicListingsSchema.CrawlError
   alias MusicListingsSchema.VenueCrawlSummary
 
   @reference ~U[2024-08-01 12:00:00Z]
@@ -22,6 +23,15 @@ defmodule MusicListings.ParserHealthTest do
       duplicate: 0,
       ignored: 0,
       errors: errors
+    })
+  end
+
+  defp crawl_error(%{venue_id: venue_id, crawl_summary_id: crawl_summary_id}, type) do
+    Repo.insert!(%CrawlError{
+      venue_id: venue_id,
+      crawl_summary_id: crawl_summary_id,
+      type: type,
+      error: "Something went wrong"
     })
   end
 
@@ -45,6 +55,27 @@ defmodule MusicListings.ParserHealthTest do
       assert flagged.recent_yield == 0.0
       assert flagged.drop_pct == 1.0
       assert flagged.recent_errors == 0
+      assert flagged.recent_failures == %{}
+    end
+
+    test "counts the recent crawls that failed or found no events" do
+      venue = insert(:venue)
+      other_venue = insert(:venue)
+
+      for days_ago <- 5..17, do: crawl(venue, days_ago, 20)
+      # Before the recent crawls, so not counted
+      venue |> crawl(4, 0) |> crawl_error(:fetch_error)
+
+      venue |> crawl(3, 0) |> crawl_error(:fetch_error)
+      venue |> crawl(2, 0) |> crawl_error(:no_events_error)
+      latest = crawl(venue, 1, 0)
+      crawl_error(latest, :no_events_error)
+      # Neither a single event's failure nor another venue's is counted
+      crawl_error(latest, :parse_error)
+      crawl_error(%{latest | venue_id: other_venue.id}, :fetch_error)
+
+      assert [flagged] = ParserHealth.pullback_report(@reference).flagged
+      assert flagged.recent_failures == %{fetch_error: 1, no_events_error: 2}
     end
 
     test "does not flag a venue crawling within its normal range" do

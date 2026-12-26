@@ -9,6 +9,10 @@ defmodule MusicListings.ParserHealth do
   site, that yield collapses toward zero — often with no `errors`, which is the
   case the nightly crawl email does not surface.
 
+  Those `errors` only count events that failed to parse.  A crawl that got no events
+  at all (the fetch failed, the page couldn't be read, or it had nothing on it) is
+  recorded as a `CrawlError` instead, and reported as `recent_failures`.
+
   `pullback_report/1` compares each active venue's recent yield against its own
   historical baseline and flags meaningful drops. The thresholds below are
   deliberately conservative to keep the signal low-noise; tune as needed.
@@ -16,6 +20,7 @@ defmodule MusicListings.ParserHealth do
   import Ecto.Query
 
   alias MusicListings.Repo
+  alias MusicListingsSchema.CrawlError
   alias MusicListingsSchema.CrawlSummary
   alias MusicListingsSchema.Venue
   alias MusicListingsSchema.VenueCrawlSummary
@@ -31,6 +36,8 @@ defmodule MusicListings.ParserHealth do
   @min_baseline_yield 4
   # Flag when recent yield falls to this fraction (or less) of the baseline.
   @drop_ratio 0.4
+  # The errors recorded against a venue's whole crawl, rather than a single event.
+  @failure_types [:fetch_error, :firecrawl_credits_error, :page_parse_error, :no_events_error]
 
   @type flagged_venue :: %{
           venue_name: String.t(),
@@ -39,6 +46,7 @@ defmodule MusicListings.ParserHealth do
           recent_yield: number(),
           drop_pct: float(),
           recent_errors: non_neg_integer(),
+          recent_failures: %{atom() => pos_integer()},
           last_crawled_at: DateTime.t()
         }
 
@@ -60,11 +68,13 @@ defmodule MusicListings.ParserHealth do
   def pullback_report(reference \\ DateHelpers.now()) do
     window_start = DateTime.add(reference, -@lookback_days, :day)
 
+    failures = fetch_failures(window_start, reference)
+
     evaluated =
       window_start
       |> fetch_rows(reference)
       |> Enum.group_by(& &1.venue_id)
-      |> Enum.map(fn {venue_id, rows} -> {venue_id, analyze(rows)} end)
+      |> Enum.map(fn {venue_id, rows} -> {venue_id, analyze(rows, failures)} end)
       |> Enum.reject(fn {_venue_id, analysis} -> is_nil(analysis) end)
 
     evaluated_ids = MapSet.new(evaluated, fn {venue_id, _analysis} -> venue_id end)
@@ -108,6 +118,7 @@ defmodule MusicListings.ParserHealth do
           cs.completed_at >= ^window_start and cs.completed_at <= ^reference,
       select: %{
         venue_id: vcs.venue_id,
+        crawl_summary_id: vcs.crawl_summary_id,
         venue_name: v.name,
         venue_website: v.website,
         yield: vcs.new + vcs.updated + vcs.duplicate,
@@ -118,13 +129,27 @@ defmodule MusicListings.ParserHealth do
     |> Repo.all()
   end
 
+  # The types of crawl-wide failure, keyed by the venue and crawl they happened in.
+  defp fetch_failures(window_start, reference) do
+    from(ce in CrawlError,
+      join: cs in CrawlSummary,
+      on: cs.id == ce.crawl_summary_id,
+      where:
+        ce.type in ^@failure_types and cs.completed_at >= ^window_start and
+          cs.completed_at <= ^reference,
+      select: {{ce.venue_id, ce.crawl_summary_id}, ce.type}
+    )
+    |> Repo.all()
+    |> Enum.group_by(&elem(&1, 0), &elem(&1, 1))
+  end
+
   defp fetch_active_venues do
     from(v in Venue, where: v.pull_events?, select: %{id: v.id, name: v.name})
     |> Repo.all()
   end
 
   # Returns nil when a venue has too little history to judge.
-  defp analyze(rows) do
+  defp analyze(rows, failures) do
     sorted = Enum.sort_by(rows, & &1.crawled_at, DateTime)
     {baseline, recent} = Enum.split(sorted, -@recent_crawls)
 
@@ -139,12 +164,19 @@ defmodule MusicListings.ParserHealth do
         recent_yield: recent_yield,
         drop_pct: drop_pct(baseline_yield, recent_yield),
         recent_errors: recent |> Enum.map(& &1.errors) |> Enum.sum(),
+        recent_failures: count_failures(recent, failures),
         last_crawled_at: List.last(sorted).crawled_at,
         flagged?:
           baseline_yield >= @min_baseline_yield and
             recent_yield <= baseline_yield * @drop_ratio
       }
     end
+  end
+
+  defp count_failures(rows, failures) do
+    rows
+    |> Enum.flat_map(&Map.get(failures, {&1.venue_id, &1.crawl_summary_id}, []))
+    |> Enum.frequencies()
   end
 
   defp drop_pct(baseline, _recent) when baseline <= 0, do: 0.0
