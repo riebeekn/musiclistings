@@ -70,12 +70,12 @@ defmodule MusicListings.Parsing.VenueParsers.BerczyTavernParser do
   @impl true
   def additional_dates(_event), do: []
 
-  # i.e. "7:00pm – 10:30pm"
+  # i.e. "7:00pm to 10:30pm", or "7:00pm – 10:30pm" as the site used to have it
   @impl true
   def event_time(event) do
     event
     |> Selectors.text(css("span"))
-    |> String.split("–")
+    |> String.split(~r/–|-|\bto\b/u)
     |> List.first()
     |> ParseHelpers.time_from_time_string()
   end

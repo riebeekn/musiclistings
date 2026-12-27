@@ -87,6 +87,17 @@ defmodule MusicListings.Parsing.VenueParsers.BerczyTavernParserTest do
       assert ~T[19:00:00] == BerczyTavernParser.event_time(evening_event)
     end
 
+    test "returns the start time when the range is written with a to", %{index_html: index_html} do
+      times =
+        index_html
+        |> String.replace(" – ", " to ")
+        |> BerczyTavernParser.events()
+        |> Enum.map(&BerczyTavernParser.event_time/1)
+
+      assert [~T[11:30:00], ~T[19:00:00]] == Enum.take(times, 2)
+      refute Enum.any?(times, &is_nil/1)
+    end
+
     test "returns a time for every set", %{events: events} do
       refute Enum.any?(events, &is_nil(BerczyTavernParser.event_time(&1)))
     end
