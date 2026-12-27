@@ -10,8 +10,8 @@ defmodule MusicListings.Parsing.VenueParsers.ContxtByTraneParser do
 
     * every entry is an all-day event, so the start time only exists as a
       prefix on the title ("7pm Afro Brasilica", "1-4pm Listening Room")
-    * it doubles as the venue's ops calendar, so it also carries dining hours,
-      private bookings, brunches, film nights and workshops that we filter out
+    * it doubles as the venue's ops calendar, so it also carries dining and café
+      hours, private bookings, brunches, film nights and workshops that we filter out
   """
   @behaviour MusicListings.Parsing.VenueParser
 
@@ -41,6 +41,8 @@ defmodule MusicListings.Parsing.VenueParsers.ContxtByTraneParser do
   # Calendar entries that are venue operations rather than shows.
   @non_event_terms [
     "dining",
+    "café times",
+    "cafe times",
     "private event",
     "film night",
     "workshop",

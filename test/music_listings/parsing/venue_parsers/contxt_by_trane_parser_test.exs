@@ -53,6 +53,16 @@ defmodule MusicListings.Parsing.VenueParsers.ContxtByTraneParserTest do
       refute "Film Night - Superfly" in titles
     end
 
+    test "drops the café's opening hours" do
+      items =
+        for title <- ["Café Times", "11am-4pm Café Times", "Cafe Times", "7pm Café Trio"] do
+          %{"id" => title, "summary" => title, "start" => %{"date" => "2027-01-08"}}
+        end
+
+      assert ["Café Trio"] ==
+               %{"items" => items} |> Jason.encode!() |> ContxtByTraneParser.events() |> titles()
+    end
+
     test "drops shows held at other venues", %{events: events} do
       titles = titles(events)
 
