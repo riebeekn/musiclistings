@@ -13,17 +13,19 @@ defmodule MusicListings.Parsing.VenueParsers.StLawrenceArtsCentreParserTest do
 
     index_html = File.read!(index_file_path) |> Jason.decode!()
 
-    event =
+    entry =
       single_event_file_path
       |> File.read!()
       |> Jason.decode!()
+
+    [event | _later_showings] = StLawrenceArtsCentreParser.events(%{"items" => [entry]})
 
     %{index_html: index_html, event: event}
   end
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CstLawrenceArtsCentre&locale=en-US&include=1&limit=1000&order=-sys.createdAt" ==
+      assert "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CstLawrenceArtsCentre&locale=en-US&include=3&limit=1000&order=-sys.createdAt" ==
                StLawrenceArtsCentreParser.source_url()
     end
   end
@@ -32,7 +34,7 @@ defmodule MusicListings.Parsing.VenueParsers.StLawrenceArtsCentreParserTest do
     test "returns expected events", %{index_html: index_html} do
       events = StLawrenceArtsCentreParser.events(index_html)
 
-      assert 21 = Enum.count(events)
+      assert 23 = Enum.count(events)
     end
   end
 

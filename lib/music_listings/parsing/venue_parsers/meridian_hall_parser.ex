@@ -9,7 +9,7 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianHallParser do
   @impl true
   def source_url,
     do:
-      "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CmeridianHall&locale=en-US&include=1&limit=1000&order=-sys.createdAt"
+      "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CmeridianHall&locale=en-US&include=3&limit=1000&order=-sys.createdAt"
 
   @impl true
   defdelegate retrieve_events_fun, to: ToLiveParser

@@ -1,0 +1,3705 @@
+{
+ "items": [
+  {
+   "metadata": {
+    "tags": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "bestSellersTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeBestSellers"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeEvent"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "concertTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageBestSellers"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageToLiveFeaturedEvents"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "filmAndOrchestraPage"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreBestSellers"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreFilmsExhibitions"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreMusicOther"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "homePageToLivePresents"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "meridianHall"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "theatreSpaceMeridianHall"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "toLivePresents"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "toLivePresentsTileRowModel"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "toLivePresentsTileStack"
+      }
+     }
+    ],
+    "concepts": []
+   },
+   "sys": {
+    "space": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Space",
+      "id": "nmxu5kj1b6ch"
+     }
+    },
+    "id": "7FcH7DLnC3UrkixXSry0Jz",
+    "type": "Entry",
+    "createdAt": "2026-12-15T16:00:05.188Z",
+    "updatedAt": "2026-12-15T16:00:05.188Z",
+    "environment": {
+     "sys": {
+      "id": "master",
+      "type": "Link",
+      "linkType": "Environment"
+     }
+    },
+    "publishedVersion": 13,
+    "revision": 1,
+    "contentType": {
+     "sys": {
+      "type": "Link",
+      "linkType": "ContentType",
+      "id": "tileModel"
+     }
+    },
+    "locale": "en-US"
+   },
+   "fields": {
+    "id": "How To Train Your Dragon 2027",
+    "billingName": "How To Train Your Dragon – In Concert",
+    "tileDescription": "Back by popular demand, experience this captivating film in HD with its thrilling musical score performed live to picture!",
+    "subTitle": "meridian hall, toronto, film in concert, how to train your dragon",
+    "image": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "375ZOlNCZ7P7sTl5IEgpbj"
+     }
+    },
+    "squareImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "375ZOlNCZ7P7sTl5IEgpbj"
+     }
+    },
+    "rectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "15P9f7hS9Eu5hid0VJmCyy"
+     }
+    },
+    "longRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "1hl2opdshZ6CvxH5ShEgPm"
+     }
+    },
+    "bannerRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "vzOKo7cFRiaHoWOJAU7Qt"
+     }
+    },
+    "label1": "On Sale",
+    "label2": "TO Live Presents",
+    "ctaLabel": "Buy Tickets",
+    "ctaLabelUrl1": "External:https://www.ticketmaster.ca/how-to-train-your-dragon-in-tickets/artist/3134042?venueId=131106&brand=tolive",
+    "ctaLabel1HideAfterDate": true,
+    "ctaLabel2HideAfterDate": false,
+    "dateTime": "2027-04-09T19:00-05:00",
+    "eventEndDateTime": "2027-04-10T19:00-05:00",
+    "detailPageCarousel": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "6TEMdYbf2ZM77w93BUr2H1"
+     }
+    },
+    "tabContainer": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "58ZdI5FVPke7tONxJaZtnD"
+     }
+    },
+    "detailPageBottomCommonContainer": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "204zewy4qf9cRH6yTgXbyq"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "lJWRvOOYdDtJHvIYRuQ9D"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "7mghBHdVyMgZCs8ec7aa4h"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5dJ1artltjYWnpHIADkVqn"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5pF0bAONXVyt81b2dQP2Dd"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "3pOSJZUSO8JTAYMn5oM4AF"
+      }
+     }
+    ],
+    "showComingSoon": false,
+    "eventStatus": "Active",
+    "sortOrder": 9,
+    "showAfterExpired": false,
+    "accessibilityLabelBackgroundColor": "Grey",
+    "accessibilityLabelTextColor": "Black",
+    "accessibilityLabelBackgroundColor2": "Grey",
+    "accessibilityLabelTextColor2": "Black",
+    "hideFromSearch": false,
+    "hideFromFilterResults": false,
+    "hideFromTileStack": false,
+    "hideFromTileRow": false
+   }
+  },
+  {
+   "metadata": {
+    "tags": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeEvent"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "concertTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreMusicOther"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "meridianHall"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "theatreSpaceMeridianHall"
+      }
+     }
+    ],
+    "concepts": []
+   },
+   "sys": {
+    "space": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Space",
+      "id": "nmxu5kj1b6ch"
+     }
+    },
+    "id": "6dIdsn4qgx3bYFn8GBBZM",
+    "type": "Entry",
+    "createdAt": "2026-09-09T21:35:18.493Z",
+    "updatedAt": "2026-09-09T21:35:18.493Z",
+    "environment": {
+     "sys": {
+      "id": "master",
+      "type": "Link",
+      "linkType": "Environment"
+     }
+    },
+    "publishedVersion": 24,
+    "revision": 1,
+    "contentType": {
+     "sys": {
+      "type": "Link",
+      "linkType": "ContentType",
+      "id": "tileModel"
+     }
+    },
+    "locale": "en-US"
+   },
+   "fields": {
+    "id": "Wicked 2027",
+    "billingName": "Wicked Part One In Concert: Film With Live Orchestra",
+    "tileDescription": "Be swept away to Oz with a new, gravity-defying live-concert experience of the global cinematic phenomenon, Wicked.",
+    "subTitle": "meridian hall, toronto, Wicked Part One In Concert: Film With Live Orchestra, wicked, galinda, elphaba, ariana grande, Wicked, Part One, Live Film, In Concert, Orchestra",
+    "image": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "4EKkDhU9EKHwvWRWohAnuL"
+     }
+    },
+    "squareImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "4EKkDhU9EKHwvWRWohAnuL"
+     }
+    },
+    "rectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "4CTjR7c8cRpjYFDWDy7sSd"
+     }
+    },
+    "longRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "5FoClfcrIg8Ex5qNt8KPz6"
+     }
+    },
+    "bannerRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "KIy1sYPtciclA0IH4Jd9C"
+     }
+    },
+    "label1": "On Sale",
+    "ctaLabel": "1 pm Tickets",
+    "ctaLabelUrl1": "External:https://www.ticketmaster.ca/event/10006523F33F4472?brand=tolive",
+    "ctaLabel1HideAfterDate": true,
+    "ctaLabel2": "7:30 pm Tickets",
+    "ctaLabelUrl2": "External:https://www.ticketmaster.ca/event/10006523F343448D?brand=tolive",
+    "ctaLabel2HideAfterDate": true,
+    "dateTime": "2027-05-29T13:00-04:00",
+    "detailPageCarousel": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "2RCKnMjh7vLCFRutVn9BcG"
+     }
+    },
+    "tabContainer": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "4dyBKy1a2kDiYnB4dL2FQV"
+     }
+    },
+    "detailPageBottomCommonContainer": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "lJWRvOOYdDtJHvIYRuQ9D"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "7mghBHdVyMgZCs8ec7aa4h"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5dJ1artltjYWnpHIADkVqn"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5pF0bAONXVyt81b2dQP2Dd"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "169NxMOs3kIyp6rbGbcHKg"
+      }
+     }
+    ],
+    "showComingSoon": false,
+    "eventStatus": "Active",
+    "showAfterExpired": false,
+    "accessibilityLabelBackgroundColor": "Grey",
+    "accessibilityLabelTextColor": "Black",
+    "accessibilityLabelBackgroundColor2": "Grey",
+    "accessibilityLabelTextColor2": "Black",
+    "hideFromSearch": false,
+    "hideFromFilterResults": false,
+    "hideFromTileStack": false,
+    "hideFromTileRow": false
+   }
+  },
+  {
+   "metadata": {
+    "tags": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeEvent"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "concertTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreFilmsExhibitions"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreMusicOther"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "meridianHall"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "theatreSpaceMeridianHall"
+      }
+     }
+    ],
+    "concepts": []
+   },
+   "sys": {
+    "space": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Space",
+      "id": "nmxu5kj1b6ch"
+     }
+    },
+    "id": "2uOKrHToTAKfxYM9Wzg4Tg",
+    "type": "Entry",
+    "createdAt": "2026-03-24T17:00:10.388Z",
+    "updatedAt": "2026-06-12T17:14:47.892Z",
+    "environment": {
+     "sys": {
+      "id": "master",
+      "type": "Link",
+      "linkType": "Environment"
+     }
+    },
+    "publishedVersion": 34,
+    "revision": 5,
+    "contentType": {
+     "sys": {
+      "type": "Link",
+      "linkType": "ContentType",
+      "id": "tileModel"
+     }
+    },
+    "locale": "en-US"
+   },
+   "fields": {
+    "id": "NieR Orchestra 2026",
+    "billingName": "NieR:Orchestra Concert 12026 [ YoRHa ]",
+    "tileDescription": "AWR Music Productions and SQUARE ENIX are proud to present NieR:Orchestra Concert 12026 [ YoRHa ]! From the team that shattered the paradigm with NieR:Orchestra Concert 12024 [ YoRHa ], experience the music and vision anew. ",
+    "subTitle": "NieR:Orchestra Concert 12026 [ YoRHa ], FILMharmonique, Nier, Square ENIX, AWR, Orchestra, Orchestral, Video game music, Emi Evans, J’Nique Nicole , GFN Productions",
+    "image": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "1cC0bQuB3JdMuiHpSCySUw"
+     }
+    },
+    "squareImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "1cC0bQuB3JdMuiHpSCySUw"
+     }
+    },
+    "rectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "18AuMINYj7VZCaDjs9EaIv"
+     }
+    },
+    "longRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "770K1xSYVkHPgzMgD1CLGJ"
+     }
+    },
+    "bannerRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "3WwzjVvD9TCk7mnPxUNjdB"
+     }
+    },
+    "label1": "On Sale",
+    "ctaLabel": "Buy Tickets",
+    "ctaLabelUrl1": "External:https://www.ticketmaster.ca/nier-orchestra-concert-tickets/artist/2693556?venueId=131106",
+    "ctaLabel1HideAfterDate": true,
+    "ctaLabel2HideAfterDate": false,
+    "dateTime": "2027-02-12T19:30-04:00",
+    "detailPageCarousel": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "4j2eTZk4D2cEjngsndsw5V"
+     }
+    },
+    "tabContainer": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "7AOrKj2nhNumUMSYow2e9d"
+     }
+    },
+    "detailPageBottomCommonContainer": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "lJWRvOOYdDtJHvIYRuQ9D"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "7mghBHdVyMgZCs8ec7aa4h"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5dJ1artltjYWnpHIADkVqn"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5pF0bAONXVyt81b2dQP2Dd"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "4pi3OQ3fYdmUd2Txwc2ube"
+      }
+     }
+    ],
+    "showComingSoon": false,
+    "eventStatus": "Active",
+    "showAfterExpired": false,
+    "accessibilityLabelBackgroundColor": "Grey",
+    "accessibilityLabelTextColor": "Black",
+    "accessibilityLabelBackgroundColor2": "Grey",
+    "accessibilityLabelTextColor2": "Black",
+    "hideFromSearch": false,
+    "hideFromFilterResults": false,
+    "hideFromTileStack": false,
+    "hideFromTileRow": false
+   }
+  },
+  {
+   "metadata": {
+    "tags": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeEvent"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "classical"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "classicalMusicTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "concertTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "event"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageClassicalMusic"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreMusicOther"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "meridianHall"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "theatreSpaceMeridianHall"
+      }
+     }
+    ],
+    "concepts": []
+   },
+   "sys": {
+    "space": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Space",
+      "id": "nmxu5kj1b6ch"
+     }
+    },
+    "id": "1kVUsS537SBbt6NcdDAHzm",
+    "type": "Entry",
+    "createdAt": "2026-01-23T14:39:35.836Z",
+    "updatedAt": "2026-01-27T16:36:52.641Z",
+    "environment": {
+     "sys": {
+      "id": "master",
+      "type": "Link",
+      "linkType": "Environment"
+     }
+    },
+    "publishedVersion": 34,
+    "revision": 2,
+    "contentType": {
+     "sys": {
+      "type": "Link",
+      "linkType": "ContentType",
+      "id": "tileModel"
+     }
+    },
+    "locale": "en-US"
+   },
+   "fields": {
+    "id": "LOTR Two Towers 2026",
+    "billingName": "The Lord of the Rings: The Two Towers in Concert",
+    "tileDescription": "Journey back to Middle-earth and experience Academy Award-winning composer Howard Shore’s epic score performed live to the motion picture in HD!\n",
+    "subTitle": "Lord of the rings, Fellowship of the Ring, Howard Shore, Middle-earth, filmharmonique, gfn productions",
+    "image": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "3bWTCxqbTm7a1fu1DszooU"
+     }
+    },
+    "squareImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "3bWTCxqbTm7a1fu1DszooU"
+     }
+    },
+    "rectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "2C1FsGPJayS5pIU78JhZ3j"
+     }
+    },
+    "longRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "5DYZc8zA5QErslM4dDSfs6"
+     }
+    },
+    "bannerRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "5DF47KbaO6P8v8yYrEZMFn"
+     }
+    },
+    "label1": "On Sale",
+    "ctaLabel": "Buy Tickets",
+    "ctaLabelUrl1": "External:https://www.ticketmaster.ca/the-lord-of-the-rings---the-two-towers-tickets/artist/22764?startDate=2027-01-22&endDate=2027-01-23",
+    "ctaLabel1HideAfterDate": true,
+    "ctaLabel2HideAfterDate": false,
+    "dateTime": "2027-01-22T19:30-05:00",
+    "eventEndDateTime": "2027-01-23T19:30-05:00",
+    "detailPageCarousel": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "3xQTAHbrqsFfUmpkKmn90f"
+     }
+    },
+    "tabContainer": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "7MwtTFnLbhWp6xCpvze8Z4"
+     }
+    },
+    "detailPageBottomCommonContainer": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "lJWRvOOYdDtJHvIYRuQ9D"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "7mghBHdVyMgZCs8ec7aa4h"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5dJ1artltjYWnpHIADkVqn"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5pF0bAONXVyt81b2dQP2Dd"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "4FuGvv5kYaCAwdDSPkqOH3"
+      }
+     }
+    ],
+    "showComingSoon": false,
+    "eventStatus": "Active",
+    "showAfterExpired": false,
+    "accessibilityLabelBackgroundColor": "Grey",
+    "accessibilityLabelTextColor": "Black",
+    "accessibilityLabelBackgroundColor2": "Grey",
+    "accessibilityLabelTextColor2": "Black",
+    "hideFromSearch": false,
+    "hideFromFilterResults": false,
+    "hideFromTileStack": false,
+    "hideFromTileRow": false
+   }
+  },
+  {
+   "metadata": {
+    "tags": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeEvent"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "concertTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreMusicOther"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "meridianHall"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "theatreSpaceMeridianHall"
+      }
+     }
+    ],
+    "concepts": []
+   },
+   "sys": {
+    "space": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Space",
+      "id": "nmxu5kj1b6ch"
+     }
+    },
+    "id": "NmYjH4l51fhhzlHYdmoLM",
+    "type": "Entry",
+    "createdAt": "2026-12-14T16:33:34.978Z",
+    "updatedAt": "2026-12-14T16:33:48.455Z",
+    "environment": {
+     "sys": {
+      "id": "master",
+      "type": "Link",
+      "linkType": "Environment"
+     }
+    },
+    "publishedVersion": 24,
+    "revision": 2,
+    "contentType": {
+     "sys": {
+      "type": "Link",
+      "linkType": "ContentType",
+      "id": "tileModel"
+     }
+    },
+    "locale": "en-US"
+   },
+   "fields": {
+    "id": "Martik Live 2027",
+    "billingName": "Martik Live in Toronto",
+    "tileDescription": "Get ready for an unforgettable Valentine’s evening filled with love, romance, nostalgia, and the timeless magic of Persian music!",
+    "subTitle": "meridian hall, toronto, Martik Live in Toronto, concert, persian, martik, valentine",
+    "image": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "4ta55RhraXiGZg8oGoEDFe"
+     }
+    },
+    "squareImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "4ta55RhraXiGZg8oGoEDFe"
+     }
+    },
+    "rectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "40nxHaVeSXMEFuAJo4ZeuJ"
+     }
+    },
+    "longRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "50Axd3puY7eZoiRvIZuigZ"
+     }
+    },
+    "bannerRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "4TeuBBLBaeHetiBywvnZbQ"
+     }
+    },
+    "label1": "On Sale",
+    "ctaLabel": "Buy Tickets",
+    "ctaLabelUrl1": "External:https://www.ticketmaster.ca/event/10006588CC238532?brand=tolive",
+    "ctaLabel1HideAfterDate": true,
+    "ctaLabel2HideAfterDate": false,
+    "dateTime": "2027-02-14T20:00-05:00",
+    "detailPageCarousel": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "64CkwxHQSHXSITOmBR2MpZ"
+     }
+    },
+    "tabContainer": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "ltnZOkPvoWq2PPHruDnm6"
+     }
+    },
+    "detailPageBottomCommonContainer": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "lJWRvOOYdDtJHvIYRuQ9D"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "7mghBHdVyMgZCs8ec7aa4h"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5dJ1artltjYWnpHIADkVqn"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5pF0bAONXVyt81b2dQP2Dd"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "6HYgy4XESzaUvUunYOuRfd"
+      }
+     }
+    ],
+    "showComingSoon": false,
+    "eventStatus": "Active",
+    "showAfterExpired": false,
+    "accessibilityLabelBackgroundColor": "Grey",
+    "accessibilityLabelTextColor": "Black",
+    "accessibilityLabelBackgroundColor2": "Grey",
+    "accessibilityLabelTextColor2": "Black",
+    "hideFromSearch": false,
+    "hideFromFilterResults": false,
+    "hideFromTileStack": false,
+    "hideFromTileRow": false
+   }
+  },
+  {
+   "metadata": {
+    "tags": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeEvent"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "concertTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreDance"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreMusicOther"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "meridianArtsCentre"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "theatreSpaceGreenwinTheatre"
+      }
+     }
+    ],
+    "concepts": []
+   },
+   "sys": {
+    "space": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Space",
+      "id": "nmxu5kj1b6ch"
+     }
+    },
+    "id": "2D4hpxRt0ac7Yg38Qh1B1G",
+    "type": "Entry",
+    "createdAt": "2026-09-03T19:00:44.812Z",
+    "updatedAt": "2026-09-03T19:00:44.812Z",
+    "environment": {
+     "sys": {
+      "id": "master",
+      "type": "Link",
+      "linkType": "Environment"
+     }
+    },
+    "publishedVersion": 26,
+    "revision": 1,
+    "contentType": {
+     "sys": {
+      "type": "Link",
+      "linkType": "ContentType",
+      "id": "tileModel"
+     }
+    },
+    "locale": "en-US"
+   },
+   "fields": {
+    "id": "NOVA 2026",
+    "billingName": "NOVA: After The Music",
+    "tileDescription": "A contemporary dance production inspired by the Nova Music Festival and the events of October 7, 2023.",
+    "subTitle": "meridian arts centre, Miriam Green Theatre, toronto, NOVA: After The Music, Jewish Voices in Music, Nova, Dance, October 7, remembrance, trauma, healing, growth ",
+    "image": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "lR0AnfAAAyuHrld7fre7Z"
+     }
+    },
+    "squareImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "lR0AnfAAAyuHrld7fre7Z"
+     }
+    },
+    "rectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "3rNy5QcXfQiUhvv9dqj0dk"
+     }
+    },
+    "longRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "243mINJLSU1jKusZcDqTmq"
+     }
+    },
+    "bannerRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "JsqjFlY3P1T6MlzRRlQiz"
+     }
+    },
+    "label1": "On Sale",
+    "ctaLabel": "Buy Tickets",
+    "ctaLabelUrl1": "External:https://www.ticketmaster.ca/search?q=NOVA%3A%20After%20The%20Music%20Toronto",
+    "ctaLabel1HideAfterDate": false,
+    "ctaLabel2HideAfterDate": false,
+    "dateTime": "2026-12-03T20:00-04:00",
+    "eventEndDateTime": "2026-12-05T20:00-04:00",
+    "detailPageCarousel": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "4k2SdXqjgwS2Z8cRDhjlxo"
+     }
+    },
+    "tabContainer": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "5yQ5OkpREiFxpFVOWTgQPt"
+     }
+    },
+    "detailPageBottomCommonContainer": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "oBKH5GdIUk79IYTZZ3iLQ"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "R7modMXSo1LczqNWylfQk"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5dJ1artltjYWnpHIADkVqn"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5pF0bAONXVyt81b2dQP2Dd"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "3KcMNMWZU7xtf6RRAnTWMq"
+      }
+     }
+    ],
+    "showComingSoon": false,
+    "eventStatus": "Active",
+    "showAfterExpired": false,
+    "accessibilityLabelBackgroundColor": "Grey",
+    "accessibilityLabelTextColor": "Black",
+    "accessibilityLabelBackgroundColor2": "Grey",
+    "accessibilityLabelTextColor2": "Black",
+    "hideFromSearch": false,
+    "hideFromFilterResults": false,
+    "hideFromTileStack": false,
+    "hideFromTileRow": false
+   }
+  },
+  {
+   "metadata": {
+    "tags": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "cardTypeEvent"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "classical"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "concertTileStack"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "eventsPageToLiveFeaturedEvents"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreComedyCircusAndMagic"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreConcerts"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreDance"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "genreMusicOther"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "homePageToLivePresents"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "stLawrenceArtsCentre"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "theatreSpaceBlumaAppelTheatre"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "toLivePresents"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "toLivePresentsTileRowModel"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Tag",
+       "id": "toLivePresentsTileStack"
+      }
+     }
+    ],
+    "concepts": []
+   },
+   "sys": {
+    "space": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Space",
+      "id": "nmxu5kj1b6ch"
+     }
+    },
+    "id": "1SmCEyhSLSUwmDfFsipmww",
+    "type": "Entry",
+    "createdAt": "2026-11-24T14:57:48.136Z",
+    "updatedAt": "2026-11-24T14:58:58.640Z",
+    "environment": {
+     "sys": {
+      "id": "master",
+      "type": "Link",
+      "linkType": "Environment"
+     }
+    },
+    "publishedVersion": 33,
+    "revision": 2,
+    "contentType": {
+     "sys": {
+      "type": "Link",
+      "linkType": "ContentType",
+      "id": "tileModel"
+     }
+    },
+    "locale": "en-US"
+   },
+   "fields": {
+    "id": "Orpheus Eurydice 2027",
+    "billingName": "Orpheus & Eurydice",
+    "tileDescription": "Set to Gluck’s celebrated score, this spectacular opera production brings together soaring vocals, striking theatrical design, and extraordinary acrobatics to reimagine a timeless story of love and loss.",
+    "subTitle": "st. lawrence centre for the arts, bluma appel theatre, toronto, Luminato, Circa, Canadian Opera Company, Opera Queensland",
+    "image": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "IekA3Xip4V3sthk3YxKB4"
+     }
+    },
+    "squareImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "IekA3Xip4V3sthk3YxKB4"
+     }
+    },
+    "rectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "19cfcbUZA8elL9Ktgpw3Vw"
+     }
+    },
+    "longRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "57265IcCKQ7JfIPPrW1DLZ"
+     }
+    },
+    "bannerRectangleImage": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Asset",
+      "id": "2giFvTezqsPiwzXN2yQnuA"
+     }
+    },
+    "label1": "On Sale",
+    "label2": "TO Live Presents",
+    "ctaLabel": "Buy Tickets",
+    "ctaLabelUrl1": "External:https://www.ticketmaster.ca/bluma-appel-theatre-tickets-toronto/venue/131122?startDate=2027-06-04&endDate=2027-06-09",
+    "ctaLabel1HideAfterDate": true,
+    "ctaLabel2HideAfterDate": false,
+    "dateTime": "2027-06-04T19:00-05:00",
+    "eventEndDateTime": "2027-06-09T19:00-05:00",
+    "detailPageCarousel": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "515ol6ANGVOIbArcYXV5Xr"
+     }
+    },
+    "tabContainer": {
+     "sys": {
+      "type": "Link",
+      "linkType": "Entry",
+      "id": "426PlTApn4SJJckBe65gq"
+     }
+    },
+    "detailPageBottomCommonContainer": [
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "6mql4s8N5PIuKcpxoiaa5Y"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5Bbs5koYQCdE4xN82FIhOr"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "6SvlSfBItj7FBLwghSLk9l"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "6JMoIVJ60VfABAKhgLG20r"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5dJ1artltjYWnpHIADkVqn"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5pF0bAONXVyt81b2dQP2Dd"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "5M1KYpLcKRvEE9CUpF3Gwh"
+      }
+     },
+     {
+      "sys": {
+       "type": "Link",
+       "linkType": "Entry",
+       "id": "7in2N3xnBO6bgJSgf7l4mg"
+      }
+     }
+    ],
+    "showComingSoon": false,
+    "eventStatus": "Active",
+    "showAfterExpired": false,
+    "accessibilityLabelBackgroundColor": "Grey",
+    "accessibilityLabelTextColor": "Black",
+    "accessibilityLabelBackgroundColor2": "Grey",
+    "accessibilityLabelTextColor2": "Black",
+    "hideFromSearch": false,
+    "hideFromFilterResults": false,
+    "hideFromTileStack": false,
+    "hideFromTileRow": false
+   }
+  }
+ ],
+ "includes": {
+  "Entry": [
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "58ZdI5FVPke7tONxJaZtnD",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:31:06.187Z",
+     "updatedAt": "2026-12-14T16:31:06.187Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 3,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabContainerModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "How To Train Your Dragon – In Concert 2027 Tab Container",
+     "tabs": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "13PVHG56x0sOegvZfLoZy2"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "13PVHG56x0sOegvZfLoZy2",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:31:06.199Z",
+     "updatedAt": "2026-12-14T16:31:06.199Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 5,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "How To Train Your Dragon – In Concert 2027 About Event",
+     "tabLabel": "About Event Tab",
+     "tabContents": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "7bahIYiMj6jJ8d8USrplKC"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "3FCNyIY4xUp8OcY0TMS5wO"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "5nf7UMJVHuOVCBZVjYqDsq"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "2GgklEPoRKgjP5KusvFP7O"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "7bahIYiMj6jJ8d8USrplKC",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:31:06.211Z",
+     "updatedAt": "2026-12-14T16:31:06.211Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 8,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "How To Train Your Dragon 2027 About Event",
+     "title": "About Event",
+     "mainDescription": "Back after selling out Meridian Hall in 2025, *How to Train Your Dragon* is a winner with audiences and critics alike! DreamWorks’ captivating and original story combines humour, fire-breathing action, and epic adventure!\\\n\\\nHiccup is a young viking who defies tradition when he befriends one of his deadliest foes, a ferocious dragon he calls Toothless. Together, these unlikely heroes must fight against all odds to save both their worlds.\\\n\\\n*How To Train Your Dragon – In Concert* features this acclaimed film presented in HD, with composer John Powell’s Academy Award-nominated score performed live to picture by a full symphony orchestra in a thrilling experience for all ages.",
+     "subDescription": "*How To Train Your Dragon © 2010 DreamWorks Animation LLC.All Rights Reserved.*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "3FCNyIY4xUp8OcY0TMS5wO",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:31:06.223Z",
+     "updatedAt": "2026-12-14T16:31:06.223Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 8,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "How To Train Your Dragon 2027 Performances",
+     "title": "Event Dates & Times",
+     "mainDescription": "Friday, April 9, 2027: 7:30 pm\\\nSaturday, April 10, 2027: 2 pm",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5nf7UMJVHuOVCBZVjYqDsq",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:31:06.237Z",
+     "updatedAt": "2026-12-14T16:31:06.237Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 4,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "How To Train Your Dragon 2027 Ticket Pricing",
+     "title": "Ticket Pricing",
+     "mainDescription": "\\\n*additional fees may apply*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "2GgklEPoRKgjP5KusvFP7O",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:31:06.250Z",
+     "updatedAt": "2026-12-14T16:31:06.250Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 2,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "How To Train Your Dragon 2027 Event Info",
+     "title": "Event Info",
+     "mainDescription": "*How to Train Your Dragon* is rated PG by the Motion Picture Association (MPA) for sequences of intense action and some scary images, and brief mild language.",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "4dyBKy1a2kDiYnB4dL2FQV",
+     "type": "Entry",
+     "createdAt": "2026-09-09T21:35:18.882Z",
+     "updatedAt": "2026-09-09T21:35:18.882Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 2,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabContainerModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Wicked 2027 Tab Container",
+     "tabs": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "660o2gVqmc0Yig4GwF93bD"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "660o2gVqmc0Yig4GwF93bD",
+     "type": "Entry",
+     "createdAt": "2026-09-09T21:35:18.906Z",
+     "updatedAt": "2026-09-09T21:35:18.906Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 6,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Wicked 2027 About Event Tab",
+     "tabLabel": "About Event",
+     "tabContents": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "7CtVGE1OlfBvPNsvNtfkXx"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "1Mxuvznf7oggCqCCe8Zfhq"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "3jPcvRAUsFpXuZclbzlH9t"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "3MMgnQg8OXMMLDLJkSaiYp"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "7CtVGE1OlfBvPNsvNtfkXx",
+     "type": "Entry",
+     "createdAt": "2026-09-09T21:35:18.922Z",
+     "updatedAt": "2026-09-09T21:35:18.922Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 4,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Wicked 2027 About Event",
+     "title": "About Event",
+     "mainDescription": "This thrilling event features a full orchestra performing the entire soundtrack for *Wicked: Part One*, with music and lyrics by Stephen Schwartz and a score by John Powell and Stephen Schwartz.",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "1Mxuvznf7oggCqCCe8Zfhq",
+     "type": "Entry",
+     "createdAt": "2026-09-09T21:35:18.982Z",
+     "updatedAt": "2026-09-09T21:35:18.982Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 4,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Wicked 2027 Performances",
+     "title": "Event Dates & Times",
+     "mainDescription": "Saturday, May 29, 2027: 1 pm & 7:30 pm",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "3jPcvRAUsFpXuZclbzlH9t",
+     "type": "Entry",
+     "createdAt": "2026-09-09T21:35:18.994Z",
+     "updatedAt": "2026-09-09T21:35:18.994Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 4,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Wicked 2027 Ticket Pricing",
+     "title": "Ticket Pricing",
+     "mainDescription": "$69 - $200\\\n*additional fees may apply*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "3MMgnQg8OXMMLDLJkSaiYp",
+     "type": "Entry",
+     "createdAt": "2026-09-09T21:35:19.090Z",
+     "updatedAt": "2026-09-09T21:35:19.090Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 3,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Wicked 2027 Event Info",
+     "title": "Event Info",
+     "mainDescription": "Run time: 2 hours",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "7AOrKj2nhNumUMSYow2e9d",
+     "type": "Entry",
+     "createdAt": "2026-03-23T16:00:10.918Z",
+     "updatedAt": "2026-03-24T20:14:13.301Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 6,
+     "revision": 4,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabContainerModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": " NieR Orchestra 2026 Tab Container",
+     "tabs": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "5YyrhDFvRxb5Z0CG5XDv4T"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5YyrhDFvRxb5Z0CG5XDv4T",
+     "type": "Entry",
+     "createdAt": "2026-03-23T16:00:10.920Z",
+     "updatedAt": "2026-03-24T20:14:13.312Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 12,
+     "revision": 5,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": " NieR Orchestra 2026 About Event Tab",
+     "tabLabel": "About Event",
+     "tabContents": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "2GYPWFAfBueoCr2UcXx8Ff"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "S1Z1AFAKECYfi0eeVZJFk"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "6sWhbMB3m7VgDK6lddnsqz"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "5WfUOiwCFl0QCmMLevONG3"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "2GYPWFAfBueoCr2UcXx8Ff",
+     "type": "Entry",
+     "createdAt": "2026-03-23T17:45:57.348Z",
+     "updatedAt": "2026-06-09T15:33:11.321Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 21,
+     "revision": 7,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": " NieR Orchestra 2026  About Event",
+     "title": "About Event",
+     "mainDescription": "Conducted by Eric Roth, this concert will feature an immersive performance which brings together the power the FILMharmonique Orchestra and Choir, the intensity of original NieR vocalists J’Nique Nicole and Emi Evans, stunning visuals on a giant screen, and a new narrated story, inviting you into an expanded musical world of the NieR series.\\\n\\\nThe concert features recorded recitations by Yui Ishikawa (No.2), Reina Tanaka (No.4), Mio Hanana (No.21), and Chihira Mochida (No.16), presenting episodes related to the “Pearl Harbor Descent Operation,” the prequel story to NieR:Automata. The story unfolds, richly integrated with the music.\\\n\\\nDirector Yoko Taro and composer Keiichi Okabe will be in attendance for this concert, providing a rare opportunity to celebrate the music and artistry of NieR alongside its creators.\\\n\\\nJoin us for this awesome new experience of the expanding universe of NieR live in concert.\n",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "S1Z1AFAKECYfi0eeVZJFk",
+     "type": "Entry",
+     "createdAt": "2026-03-23T16:00:10.922Z",
+     "updatedAt": "2026-06-09T15:38:59.419Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 15,
+     "revision": 5,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": " NieR Orchestra 2026 Performance",
+     "title": "Event Dates & Time",
+     "mainDescription": "Thursday, February 11, 2027: 7:30 pm\\\nFriday, February 12, 2027: 7:30 pm",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "6sWhbMB3m7VgDK6lddnsqz",
+     "type": "Entry",
+     "createdAt": "2026-03-23T16:00:10.927Z",
+     "updatedAt": "2026-03-24T20:14:13.326Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 11,
+     "revision": 4,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": " NieR Orchestra 2026 Ticket Pricing",
+     "title": "Ticket Pricing",
+     "mainDescription": "$109.99 - $184.99\\\n*additional fees may apply*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5WfUOiwCFl0QCmMLevONG3",
+     "type": "Entry",
+     "createdAt": "2026-03-23T16:00:10.930Z",
+     "updatedAt": "2026-03-24T20:14:13.329Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 11,
+     "revision": 4,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "NieR Orchestra 2026 Event Info",
+     "title": "Event Info",
+     "mainDescription": "Run time: 2 hours 30 minutes, including a 20-minute intermission",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "7MwtTFnLbhWp6xCpvze8Z4",
+     "type": "Entry",
+     "createdAt": "2026-01-19T17:54:20.359Z",
+     "updatedAt": "2026-01-22T15:01:39.007Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 9,
+     "revision": 6,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabContainerModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "LOTR Two Towers 2026 Tab Container",
+     "tabs": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "2DZeGLNA543YWbn7KJcyou"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "2DZeGLNA543YWbn7KJcyou",
+     "type": "Entry",
+     "createdAt": "2026-01-19T17:54:20.364Z",
+     "updatedAt": "2026-01-22T15:01:39.010Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 13,
+     "revision": 6,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "LOTR Two Towers 2026 About Event Tab",
+     "tabLabel": "About Event",
+     "tabContents": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "74FhCIUzN9lyYZa8jH8ZD8"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "BS7peoJcb800BS7KB4m6V"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "0HwQxjNhnZ23sZsl5Dfwn"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "M3TbfhlXcdHRN9RQSYAbM"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "74FhCIUzN9lyYZa8jH8ZD8",
+     "type": "Entry",
+     "createdAt": "2026-01-19T17:54:20.370Z",
+     "updatedAt": "2026-01-22T15:01:39.016Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 16,
+     "revision": 6,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "LOTR Two Towers 2026 About Event",
+     "title": "About Event",
+     "mainDescription": "Join the FILMharmonique Orchestra, the Amadeus Choir, and Toronto Children's Chorus for a thrilling journey back to Middle-earth and experience Academy Award-winning composer  Howard Shore’s epic score performed live to the motion picture in HD!\n",
+     "subDescription": "*Producer / Presenter: GFN Productions & FILMharmonique Orchestra\\\nLanguage: English with English subtitles\\\n\\\n© The Lord of the Rings, the characters, names and places therein are trademarks of (TM) The Saul Zaentz Co., d/b/a Tolkien Enterprises under license to New Line Productions, Inc. All rights reserved.*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "BS7peoJcb800BS7KB4m6V",
+     "type": "Entry",
+     "createdAt": "2026-01-19T17:54:20.374Z",
+     "updatedAt": "2026-01-22T15:01:39.020Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 21,
+     "revision": 6,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "LOTR Two Towers 2026 Performances",
+     "title": "Event Date & Time",
+     "mainDescription": "Friday, January 22, 2027: 7:30 pm\\\nSaturday, January 23, 2027: 1 pm\\\nSaturday, January 23, 2027: 7:30 pm",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "0HwQxjNhnZ23sZsl5Dfwn",
+     "type": "Entry",
+     "createdAt": "2026-01-19T17:54:20.378Z",
+     "updatedAt": "2026-01-22T15:01:39.024Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 13,
+     "revision": 6,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "LOTR Two Towers 2026 Ticket Pricing",
+     "title": "Ticket Pricing",
+     "mainDescription": "$99.99 - $199.99\\\n*additional fees may apply*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "M3TbfhlXcdHRN9RQSYAbM",
+     "type": "Entry",
+     "createdAt": "2026-01-19T17:54:20.383Z",
+     "updatedAt": "2026-01-22T15:01:39.027Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 9,
+     "revision": 6,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "LOTR Two Towers 2026 Event Info",
+     "title": "Event Info ",
+     "mainDescription": "Rated AA: Passed as suitable only for exhibition to persons of 14 years and over.\\\n\\\nDuration: The first act is 81 minutes, followed by a 20-minute intermission. The second act is 99 minutes. ",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "ltnZOkPvoWq2PPHruDnm6",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:33:35.044Z",
+     "updatedAt": "2026-12-14T16:33:35.044Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 3,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabContainerModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Martik Live 2027 Tab Container",
+     "tabs": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "2Qjcw938WjSgbcuU22zrZ8"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "2Qjcw938WjSgbcuU22zrZ8",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:33:35.054Z",
+     "updatedAt": "2026-12-14T16:33:35.054Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 6,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Martik Live 2027 About Event Tab",
+     "tabLabel": "About Event",
+     "tabContents": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "55Qx50P3PTfI3TdXovD5pO"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "sv8cSmre6FTLnAiI0XCmF"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "6d1ISx846AzeQlD6n6Kuys"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "5KwU77aYkehwhAbp4KSwW7"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "55Qx50P3PTfI3TdXovD5pO",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:33:35.065Z",
+     "updatedAt": "2026-12-14T16:33:35.065Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 10,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Martik Live 2027 About Event",
+     "title": "About Event",
+     "mainDescription": "Legendary Persian singer Martik takes the stage in Toronto for a spectacular live concert.\\\n\\\nWith a musical career spanning over five decades, Martik has captured the hearts of generations with his iconic voice and timeless melodies, creating the soundtrack to countless memories and love stories.\\\n\\\nCelebrate Valentine’s Day with an extraordinary evening of music, romance, and nostalgia in one of Canada’s premier performing arts venues.",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "sv8cSmre6FTLnAiI0XCmF",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:33:35.077Z",
+     "updatedAt": "2026-12-14T16:33:35.077Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 7,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Martik Live 2027 Performances",
+     "title": "Event Dates & Times",
+     "mainDescription": "Sunday, February 14, 2027: 8 pm",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "6d1ISx846AzeQlD6n6Kuys",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:33:35.089Z",
+     "updatedAt": "2026-12-14T16:33:35.089Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 6,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Martik Live 2027 Ticket Pricing",
+     "title": "Ticket Pricing",
+     "mainDescription": "$69 - $300\\\n*additional fees may apply*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5KwU77aYkehwhAbp4KSwW7",
+     "type": "Entry",
+     "createdAt": "2026-12-14T16:33:35.099Z",
+     "updatedAt": "2026-12-14T16:33:35.099Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 4,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Martik Live 2027 Event Info",
+     "title": "Event Info",
+     "mainDescription": "Run time: 2 hours",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5yQ5OkpREiFxpFVOWTgQPt",
+     "type": "Entry",
+     "createdAt": "2026-09-03T19:00:44.867Z",
+     "updatedAt": "2026-09-03T19:00:44.867Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 2,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabContainerModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "NOVA 2026 Tab Container",
+     "tabs": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "3tUqkZZM16HM2kxqb3iImU"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "3tUqkZZM16HM2kxqb3iImU",
+     "type": "Entry",
+     "createdAt": "2026-09-03T19:00:44.877Z",
+     "updatedAt": "2026-09-03T19:00:44.877Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 6,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "NOVA 2026 About Event Tab",
+     "tabLabel": "About Event",
+     "tabContents": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "4DTFoa5umNsCiedbwt3eyp"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "r7Op0MIGKeczRR8ovCUup"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "5qHNuIOD6HUUKt4Oa1MYZA"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "5t6mjxseeEq7fc2A58dQno"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "4DTFoa5umNsCiedbwt3eyp",
+     "type": "Entry",
+     "createdAt": "2026-09-03T19:00:44.890Z",
+     "updatedAt": "2026-09-03T19:00:44.890Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 4,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "NOVA 2026 About Event",
+     "title": "About Event",
+     "mainDescription": "*NOVA: After The Music* is a powerful new dance production inspired by the story of a survivor of the Nova Music Festival, transforming one person's experience into an immersive journey of music, movement, memory, and resilience. Through contemporary dance and theatrical storytelling, the production honours those who were lost while celebrating the strength and enduring spirit of those who remain.",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "r7Op0MIGKeczRR8ovCUup",
+     "type": "Entry",
+     "createdAt": "2026-09-03T19:00:44.901Z",
+     "updatedAt": "2026-09-03T19:00:44.901Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 9,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "NOVA 2026 Performances",
+     "title": "Event Dates & Times",
+     "mainDescription": "Thursday, December 3, 2026: 8 pm\\\nFriday, December 4, 2026: 8 pm\\\nSaturday, December, 2026: 8 pm\\\n\\\nPre-show experience available as an add on, and that will start at 6:45 pm.",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5qHNuIOD6HUUKt4Oa1MYZA",
+     "type": "Entry",
+     "createdAt": "2026-09-03T19:00:44.915Z",
+     "updatedAt": "2026-09-03T19:00:44.915Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 5,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "NOVA 2026 Ticket Pricing",
+     "title": "Ticket Pricing",
+     "mainDescription": "$55 - $75\\\n*additional fees may apply*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5t6mjxseeEq7fc2A58dQno",
+     "type": "Entry",
+     "createdAt": "2026-09-03T19:00:44.926Z",
+     "updatedAt": "2026-09-03T19:00:44.926Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 8,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "NOVA 2026 Event Info",
+     "title": "Event Info",
+     "mainDescription": "Run time: 1 hour\\\n\\\n__Content advisory: this show will include references to loud or sudden sounds, sirens, simulated gunfire, screaming, and themes related to violence, loss, trauma, and October 7.__",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "426PlTApn4SJJckBe65gq",
+     "type": "Entry",
+     "createdAt": "2026-11-24T14:57:48.191Z",
+     "updatedAt": "2026-11-24T14:57:48.191Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 3,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabContainerModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Orpheus & Eurydice 2027 Tab Container",
+     "tabs": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "663kfHYubl1nD2XhYSVZ4j"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "663kfHYubl1nD2XhYSVZ4j",
+     "type": "Entry",
+     "createdAt": "2026-11-24T14:57:48.201Z",
+     "updatedAt": "2026-11-24T14:57:48.201Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 8,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "tabModel"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Orpheus & Eurydice 2027 About Event Tab",
+     "tabLabel": "About Event",
+     "tabContents": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "2K1RzDj3RTBtL1lH8Nuk7d"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "3SrKD0jNGtns7IQ1ReZxt"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "5Ieg5XwG1Zb04CiL5yY97Q"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "3QKKKXSWKc4d51exc7pBta"
+       }
+      },
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "7awanydsetEPLb0P3T723K"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "2K1RzDj3RTBtL1lH8Nuk7d",
+     "type": "Entry",
+     "createdAt": "2026-11-24T14:57:48.211Z",
+     "updatedAt": "2026-11-24T14:57:48.211Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 3,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Orpheus & Eurydice Trailer ",
+     "title": "Trailer",
+     "content": [
+      {
+       "sys": {
+        "type": "Link",
+        "linkType": "Entry",
+        "id": "3mZz14Bzj4CROSHLBO9lX6"
+       }
+      }
+     ],
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "3SrKD0jNGtns7IQ1ReZxt",
+     "type": "Entry",
+     "createdAt": "2026-11-24T14:57:48.250Z",
+     "updatedAt": "2026-11-24T14:57:48.250Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 18,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Orpheus & Eurydice About Event 2027",
+     "title": "About Event",
+     "mainDescription": "How far would you go to save the one you love?\\\n\\\nHeartbroken after the death of his beloved wife Eurydice, Orpheus is given one extraordinary chance to bring her back from the underworld. There’s just one condition: he must not look back at her until they reach the world above. One glance could cost him everything. But can he resist the temptation?\\\n\\\nComing to Luminato Festival from Australia, *Orpheus & Eurydice* reimagines Gluck’s much-loved opera in a thrilling production that brings together exceptional opera and daring physical performance. Originally created by Opera Queensland, the production features more than 30 artists from the Canadian Opera Company under the baton of Johannes Debus, alongside performers from internationally renowned Circa.\\\n\\\nGluck’s celebrated score and soaring operatic voices remain at the heart of the production, while Circa’s extraordinary acrobatic performances bring a striking physical dimension to Orpheus’ journey. Through the interplay of music, movement, and visual design, this production pushes the boundaries of opera while honouring the emotional power of a timeless classic.\\\n\\\n★★★★ “Circa were astonishing, and their incredible athleticism genuinely has to be seen to be believed.” —*Limelight Magazine*\n\\\n\\\n“This opera is a triumph.” —*Courier Mail*\n\\\n\\\n★ ★ ★ ★ ★  “Haunting, dizzying and gasp-inducing.” —*The Guardian*\n",
+     "subDescription": "\\\n*Opera Queensland production in association with Circa*\n\\\n*Presented by Luminato Festival and Canadian Opera Company in association with TO Live*\n",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "5Ieg5XwG1Zb04CiL5yY97Q",
+     "type": "Entry",
+     "createdAt": "2026-11-24T14:57:48.260Z",
+     "updatedAt": "2026-11-24T14:57:48.260Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 13,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Orpheus & Eurydice Dates & Times",
+     "title": "Event Dates & Times",
+     "mainDescription": "Friday, June 4, 2027: 8 pm\\\nSunday, June 6, 2027: 3 pm\\\nTuesday, June 8, 2027: 7:30 pm\\\nWednesday, June 9, 2027: 7:30 pm",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "3QKKKXSWKc4d51exc7pBta",
+     "type": "Entry",
+     "createdAt": "2026-11-24T14:57:48.270Z",
+     "updatedAt": "2026-11-24T14:57:48.270Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 5,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Orpheus & Eurydice 2027 Ticket Pricing",
+     "title": "Ticket Pricing",
+     "mainDescription": "$69 - $199\\\n*additional fees may apply*",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   },
+   {
+    "metadata": {
+     "tags": [],
+     "concepts": []
+    },
+    "sys": {
+     "space": {
+      "sys": {
+       "type": "Link",
+       "linkType": "Space",
+       "id": "nmxu5kj1b6ch"
+      }
+     },
+     "id": "7awanydsetEPLb0P3T723K",
+     "type": "Entry",
+     "createdAt": "2026-11-24T14:57:48.279Z",
+     "updatedAt": "2026-11-24T14:57:48.279Z",
+     "environment": {
+      "sys": {
+       "id": "master",
+       "type": "Link",
+       "linkType": "Environment"
+      }
+     },
+     "publishedVersion": 6,
+     "revision": 1,
+     "contentType": {
+      "sys": {
+       "type": "Link",
+       "linkType": "ContentType",
+       "id": "fullWidthTextComponent"
+      }
+     },
+     "locale": "en-US"
+    },
+    "fields": {
+     "id": "Orpheus & Eurydice 2027 Event Info",
+     "title": "Event Info",
+     "mainDescription": "Run time: 80 minutes, no intermission\\\n\\\n__This performance is in Italian with English surtitles.__",
+     "theme": "None",
+     "layoutColumns": "half",
+     "contentOnTheLeft": false
+    }
+   }
+  ]
+ }
+}

@@ -13,17 +13,19 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianHallParserTest do
 
     index_html = File.read!(index_file_path) |> Jason.decode!()
 
-    event =
+    entry =
       single_event_file_path
       |> File.read!()
       |> Jason.decode!()
+
+    [event | _later_showings] = MeridianHallParser.events(%{"items" => [entry]})
 
     %{index_html: index_html, event: event}
   end
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CmeridianHall&locale=en-US&include=1&limit=1000&order=-sys.createdAt" ==
+      assert "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CmeridianHall&locale=en-US&include=3&limit=1000&order=-sys.createdAt" ==
                MeridianHallParser.source_url()
     end
   end
@@ -32,7 +34,7 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianHallParserTest do
     test "returns expected events", %{index_html: index_html} do
       events = MeridianHallParser.events(index_html)
 
-      assert 48 = Enum.count(events)
+      assert 62 = Enum.count(events)
     end
   end
 
@@ -44,14 +46,14 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianHallParserTest do
 
   describe "event_id/1" do
     test "returns event id", %{event: event} do
-      assert "meridian_hall_2025_02_13_18_00_00" ==
+      assert "meridian_hall_2025_02_13_18_00_00_2025-02-13" ==
                MeridianHallParser.event_id(event)
     end
   end
 
   describe "ignored_event_id/1" do
     test "returns ignored event id", %{event: event} do
-      assert "meridian_hall_2025_02_13_18_00_00" ==
+      assert "meridian_hall_2025_02_13_18_00_00_2025-02-13" ==
                MeridianHallParser.ignored_event_id(event)
     end
   end
@@ -79,14 +81,14 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianHallParserTest do
   end
 
   describe "additional_dates/1" do
-    test "returns a list of additional dates", %{event: event} do
-      assert [~D[2025-02-14], ~D[2025-02-15]] == MeridianHallParser.additional_dates(event)
+    test "returns none, as each date is an event of its own", %{event: event} do
+      assert [] == MeridianHallParser.additional_dates(event)
     end
   end
 
   describe "event_time/1" do
     test "returns the event start time", %{event: event} do
-      assert ~T[18:00:00] == MeridianHallParser.event_time(event)
+      assert ~T[19:00:00] == MeridianHallParser.event_time(event)
     end
   end
 

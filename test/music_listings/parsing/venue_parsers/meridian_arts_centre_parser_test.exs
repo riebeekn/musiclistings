@@ -13,17 +13,19 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianArtsCentreParserTest do
 
     index_html = File.read!(index_file_path) |> Jason.decode!()
 
-    event =
+    entry =
       single_event_file_path
       |> File.read!()
       |> Jason.decode!()
+
+    [event | _later_showings] = MeridianArtsCentreParser.events(%{"items" => [entry]})
 
     %{index_html: index_html, event: event}
   end
 
   describe "source_url/0" do
     test "returns expected value" do
-      assert "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CmeridianArtsCentre&locale=en-US&include=1&limit=1000&order=-sys.createdAt" ==
+      assert "https://cdn.contentful.com/spaces/nmxu5kj1b6ch/environments/master/entries?metadata.tags.sys.id%5Ball%5D=genreConcerts%2CmeridianArtsCentre&locale=en-US&include=3&limit=1000&order=-sys.createdAt" ==
                MeridianArtsCentreParser.source_url()
     end
   end
@@ -32,7 +34,7 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianArtsCentreParserTest do
     test "returns expected events", %{index_html: index_html} do
       events = MeridianArtsCentreParser.events(index_html)
 
-      assert 56 = Enum.count(events)
+      assert 60 = Enum.count(events)
     end
   end
 
@@ -44,14 +46,14 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianArtsCentreParserTest do
 
   describe "event_id/1" do
     test "returns event id", %{event: event} do
-      assert "meridian_arts_centre_2024_10_04_20_00_00" ==
+      assert "meridian_arts_centre_2024_10_04_20_00_00_2024-10-04" ==
                MeridianArtsCentreParser.event_id(event)
     end
   end
 
   describe "ignored_event_id/1" do
     test "returns ignored event id", %{event: event} do
-      assert "meridian_arts_centre_2024_10_04_20_00_00" ==
+      assert "meridian_arts_centre_2024_10_04_20_00_00_2024-10-04" ==
                MeridianArtsCentreParser.ignored_event_id(event)
     end
   end
@@ -79,8 +81,8 @@ defmodule MusicListings.Parsing.VenueParsers.MeridianArtsCentreParserTest do
   end
 
   describe "additional_dates/1" do
-    test "returns a list of additional dates", %{event: event} do
-      assert [~D[2024-10-05]] == MeridianArtsCentreParser.additional_dates(event)
+    test "returns none, as each date is an event of its own", %{event: event} do
+      assert [] == MeridianArtsCentreParser.additional_dates(event)
     end
   end
 
