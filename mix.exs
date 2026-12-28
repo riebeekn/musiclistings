@@ -10,6 +10,10 @@ defmodule MusicListings.MixProject do
       start_permanent: Mix.env() == :prod,
       aliases: aliases(),
       deps: deps(),
+      # Don't resolve to releases less than a week old, so a compromised or broken version has
+      # time to be caught.  Matches the Dependabot cooldown.  Hex lifts it for a package whose
+      # locked version has a security advisory.
+      hex: [cooldown: "7d"],
       test_coverage: [tool: ExCoveralls],
       # Docs
       name: "Music Listings",

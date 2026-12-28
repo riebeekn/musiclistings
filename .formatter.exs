@@ -7,5 +7,9 @@
     sort_import: true,
     sort_require: true
   ],
-  inputs: ["*.{heex,ex,exs}", "{config,lib,test}/**/*.{heex,ex,exs}", "priv/*/seeds.exs"]
+  inputs: [
+    "*.{heex,ex,exs}",
+    "{config,credo_checks,lib,test}/**/*.{heex,ex,exs}",
+    "priv/*/seeds.exs"
+  ]
 ]

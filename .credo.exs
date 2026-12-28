@@ -41,7 +41,7 @@
       # If you create your own checks, you must specify the source files for
       # them here, so they can be loaded by Credo before running the analysis.
       #
-      requires: [],
+      requires: ["credo_checks/**/*.ex"],
       #
       # If you want to enforce a style guide and need a more traditional linting
       # experience, you can change `strict` to `true` below:
@@ -186,6 +186,17 @@
           {Credo.Check.Refactor.VariableRebinding, []},
           {Credo.Check.Warning.LeakyEnvironment, []},
           {Credo.Check.Warning.UnsafeToAtom, []},
+
+          #
+          # Project checks (credo_checks/)
+          #
+          {MusicListings.CredoChecks.DirectMeeseeksUsage,
+           [
+             files: %{
+               included: ["lib/"],
+               excluded: ["lib/music_listings/parsing/selectors.ex"]
+             }
+           ]},
 
           #
           # Soundcheck LiveView checks (https://github.com/leonqadirie/soundcheck).

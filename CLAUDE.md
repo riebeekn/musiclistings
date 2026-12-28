@@ -8,12 +8,12 @@ This is **MusicListings**, a Phoenix LiveView application that aggregates music 
 
 ## Tech Stack
 
-- **Elixir** ~> 1.14
-- **Phoenix Framework** ~> 1.7.14
-- **Phoenix LiveView** ~> 1.1
+- **Elixir** 1.20 on **Erlang/OTP** 29 (exact versions in `.tool-versions`)
+- **Phoenix Framework** ~> 1.8
+- **Phoenix LiveView** 1.2
 - **PostgreSQL** database with Ecto
 - **Tailwind CSS** for styling
-- **Oban** for background jobs (though crawling now uses Render Cron)
+- **Oban** for the scheduled parser health and weekly analytics jobs (crawling uses Render Cron)
 - **Deployment**: Render
 
 ## Common Development Commands
@@ -331,9 +331,9 @@ Check a flag once per request and reuse the boolean — don't call `FunWithFlags
 2. **Memory Management**: Crawling builds payloads in memory - be mindful of venue count
 3. **HTTP Client**: Configurable via `config :music_listings, :http_client`
 4. **LiveView Hooks**: Venue filter persistence uses JavaScript hooks in `assets/js/app.js`
-5. **HTML in Parsers**: Parsers never call Meeseeks directly - no `Meeseeks.parse/one/all/text/data`,
-   `Meeseeks.Result`, or matching on `%Meeseeks.Document{}`. Use `MusicListings.Parsing.Selectors`
-   (add a function there if it's missing one), importing `Meeseeks.CSS` only for `css/1`.
+5. **HTML in Parsers**: Use `MusicListings.Parsing.Selectors` rather than Meeseeks directly (add a
+   function there if it's missing one), importing `Meeseeks.CSS` only for `css/1`. Enforced by a
+   Credo check in `credo_checks/`.
 
 ## Development Workflow
 
